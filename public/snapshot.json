@@ -3041,7 +3041,7 @@
               "pos": 11,
               "x": 0.1,
               "y": 0.5,
-              "rating": 6.3,
+              "rating": 6.1,
               "goals": null
             },
             {
@@ -3050,7 +3050,7 @@
               "pos": 32,
               "x": 0.292,
               "y": 0.875,
-              "rating": 7.9,
+              "rating": 7.8,
               "goals": null
             },
             {
@@ -3059,7 +3059,7 @@
               "pos": 34,
               "x": 0.292,
               "y": 0.625,
-              "rating": 6.5,
+              "rating": 6.8,
               "goals": null
             },
             {
@@ -3068,7 +3068,7 @@
               "pos": 36,
               "x": 0.292,
               "y": 0.375,
-              "rating": 6,
+              "rating": 6.1,
               "goals": null
             },
             {
@@ -3086,7 +3086,7 @@
               "pos": 64,
               "x": 0.485,
               "y": 0.7,
-              "rating": 7.1,
+              "rating": 7.2,
               "goals": null
             },
             {
@@ -3095,7 +3095,7 @@
               "pos": 66,
               "x": 0.485,
               "y": 0.3,
-              "rating": 7.5,
+              "rating": 7.6,
               "goals": null
             },
             {
@@ -3191,7 +3191,7 @@
               "pos": 11,
               "x": 0.1,
               "y": 0.5,
-              "rating": 5.7,
+              "rating": 5.9,
               "goals": null
             },
             {
@@ -3200,7 +3200,7 @@
               "pos": 32,
               "x": 0.292,
               "y": 0.875,
-              "rating": 6.5,
+              "rating": 6.6,
               "goals": null
             },
             {
@@ -3218,7 +3218,7 @@
               "pos": 36,
               "x": 0.292,
               "y": 0.375,
-              "rating": 6.8,
+              "rating": 6.9,
               "goals": null
             },
             {
@@ -3254,7 +3254,7 @@
               "pos": 83,
               "x": 0.678,
               "y": 0.837,
-              "rating": 7.8,
+              "rating": 7.7,
               "goals": null
             },
             {
@@ -3263,7 +3263,7 @@
               "pos": 85,
               "x": 0.678,
               "y": 0.5,
-              "rating": 7.7,
+              "rating": 6.9,
               "goals": null
             },
             {
@@ -3272,7 +3272,7 @@
               "pos": 87,
               "x": 0.678,
               "y": 0.163,
-              "rating": 6.7,
+              "rating": 6.8,
               "goals": null
             },
             {
@@ -3333,7 +3333,7 @@
           "id": "737066",
           "name": "Erling Haaland",
           "team": "Manchester City",
-          "rating": 8.05,
+          "rating": 8.07,
           "goals": 1,
           "assists": 0,
           "minutes": 90
@@ -3342,7 +3342,7 @@
           "id": "942381",
           "name": "Jurriën Timber",
           "team": "Arsenal",
-          "rating": 7.9,
+          "rating": 7.77,
           "goals": 1,
           "assists": 0,
           "minutes": 90
@@ -3351,25 +3351,16 @@
           "id": "965764",
           "name": "Iliman Ndiaye",
           "team": "Manchester City",
-          "rating": 7.77,
+          "rating": 7.7,
           "goals": 0,
           "assists": 0,
           "minutes": 77
         },
         {
-          "id": "1137705",
-          "name": "Enzo Fernández",
-          "team": "Manchester City",
-          "rating": 7.65,
-          "goals": 1,
-          "assists": 0,
-          "minutes": 67
-        },
-        {
           "id": "1561552",
           "name": "Ayyoub Bouaddi",
           "team": "Manchester City",
-          "rating": 7.61,
+          "rating": 7.62,
           "goals": 0,
           "assists": 1,
           "minutes": 90
@@ -3387,7 +3378,7 @@
           "id": "850354",
           "name": "Bruno Guimarães",
           "team": "Arsenal",
-          "rating": 7.49,
+          "rating": 7.57,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -3396,10 +3387,19 @@
           "id": "749736",
           "name": "Kai Havertz",
           "team": "Arsenal",
-          "rating": 7.28,
+          "rating": 7.26,
           "goals": 1,
           "assists": 0,
           "minutes": 90
+        },
+        {
+          "id": "574645",
+          "name": "Mikel Merino",
+          "team": "Arsenal",
+          "rating": 7.23,
+          "goals": 0,
+          "assists": 1,
+          "minutes": 58
         }
       ],
       "starMen": {
@@ -6019,25 +6019,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
@@ -6050,15 +6050,15 @@
       "awayAbbr": "LAL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "startsIn": "11/29/2026, 9:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T21:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 93,
-        "away": 101
+        "home": 95,
+        "away": 103
       },
-      "minute": "2:02",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6069,25 +6069,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         }
       ]
     },
@@ -6100,15 +6100,15 @@
       "awayAbbr": "BOS",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "startsIn": "11/29/2026, 9:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T21:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 113,
-        "away": 94
+        "home": 126,
+        "away": 105
       },
-      "minute": "5:25",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6119,25 +6119,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
@@ -6150,15 +6150,15 @@
       "awayAbbr": "PHX",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "startsIn": "11/29/2026, 10:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T22:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 53,
-        "away": 52
+        "home": 112,
+        "away": 105
       },
-      "minute": "0.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6169,25 +6169,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
@@ -6200,15 +6200,15 @@
       "awayAbbr": "ORL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "startsIn": "11/29/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 4,
-        "away": 9
+        "home": 101,
+        "away": 108
       },
-      "minute": "7:47",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6219,25 +6219,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
@@ -6250,15 +6250,15 @@
       "awayAbbr": "ATL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "startsIn": "11/29/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 8
+        "home": 108,
+        "away": 132
       },
-      "minute": "9:12",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6269,25 +6269,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
@@ -6300,15 +6300,15 @@
       "awayAbbr": "DEN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "startsIn": "11/29/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 6,
-        "away": 2
+        "home": 118,
+        "away": 105
       },
-      "minute": "8:54",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6319,25 +6319,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+          "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+          "published": "2026-11-30T04:24:38Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         }
       ]
     },
@@ -6350,15 +6350,15 @@
       "awayAbbr": "NO",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "startsIn": "11/29/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-29T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 11,
-        "away": 5
+        "home": 112,
+        "away": 109
       },
-      "minute": "8:25",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6369,25 +6369,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+          "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+          "published": "2026-11-30T04:24:38Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+          "description": "Ja Morant had 24 points and 10 assists, including two key ones in the clutch, to lead the Blazers to a comeback win in his first action in nearly a month.",
+          "published": "2026-11-30T03:00:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753379_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally"
         }
       ]
     },
@@ -6400,69 +6400,44 @@
       "awayAbbr": "LAC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "startsIn": "11/30/2026, 1:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-30T01:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 105,
+        "away": 103
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.65,
-          "a": 2.3
-        }
-      },
-      "fair": {
-        "h": 1.72,
-        "d": null,
-        "a": 2.39
-      },
-      "open": {
-        "h": 1.69,
-        "d": null,
-        "a": 2.21
-      },
-      "movement": [
-        1.69,
-        1.65
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 215.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
+          "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+          "description": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+          "published": "2026-11-30T04:24:38Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
         },
         {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         }
       ]
     },
@@ -6475,90 +6450,15 @@
       "awayAbbr": "MIN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "startsIn": "11/30/2026, 2:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-11-30T02:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 98,
+        "away": 116
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 4.01,
-          "a": 1.26
-        }
-      },
-      "fair": {
-        "h": 4.18,
-        "d": null,
-        "a": 1.31
-      },
-      "open": {
-        "h": 3.84,
-        "d": null,
-        "a": 1.28
-      },
-      "movement": [
-        3.84,
-        4.01
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
-      "real": true,
-      "sample": false,
-      "totals": {
-        "line": 220.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
-      "newsItems": [
-        {
-          "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-          "description": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
-          "published": "2026-11-29T22:07:37Z",
-          "image": null,
-          "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
-        },
-        {
-          "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-          "description": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-          "published": "2026-11-29T19:12:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change"
-        },
-        {
-          "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-11-29T15:51:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873093",
-      "leagueId": "nfl",
-      "home": "Los Angeles Chargers",
-      "away": "New England Patriots",
-      "homeAbbr": "LAC",
-      "awayAbbr": "NE",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "startsIn": "11/29/2026, 9:05:00 PM",
-      "commenceISO": "2026-11-29T21:05Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 10,
-        "away": 28
-      },
-      "minute": "1:49",
       "prices": {},
       "fair": null,
       "open": null,
@@ -6569,46 +6469,46 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+          "description": "— Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+          "published": "2026-11-30T04:01:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910059"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+          "description": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+          "published": "2026-11-30T03:34:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game"
         },
         {
-          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+          "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+          "description": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+          "published": "2026-11-30T03:00:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
         }
       ]
     },
     {
-      "id": "esp-401873092",
+      "id": "esp-401873086",
       "leagueId": "nfl",
-      "home": "Arizona Cardinals",
-      "away": "Washington Commanders",
-      "homeAbbr": "ARI",
-      "awayAbbr": "WSH",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-      "startsIn": "11/29/2026, 9:25:00 PM",
-      "commenceISO": "2026-11-29T21:25Z",
-      "live": true,
-      "status": "inplay",
+      "home": "Cleveland Browns",
+      "away": "Las Vegas Raiders",
+      "homeAbbr": "CLE",
+      "awayAbbr": "LV",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-11-30T01:20Z",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 7,
-        "away": 7
+        "home": 13,
+        "away": 16
       },
-      "minute": "4:58",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -6619,75 +6519,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873091",
-      "leagueId": "nfl",
-      "home": "San Francisco 49ers",
-      "away": "Seattle Seahawks",
-      "homeAbbr": "SF",
-      "awayAbbr": "SEA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "startsIn": "11/29/2026, 9:25:00 PM",
-      "commenceISO": "2026-11-29T21:25Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 3,
-        "away": 17
-      },
-      "minute": "9:29",
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
-        },
-        {
-          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6719,25 +6569,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-          "description": "Quarterback Joe Burrow downplayed a potential ankle injury that he picked up in the closing minutes of the Bengals' 19-9 victory over the Saints.",
-          "published": "2026-11-29T22:31:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753244_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6769,25 +6619,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
-          "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
-          "description": "— Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants' rally for a 34-30 victory over the Indianapolis Colts.",
-          "published": "2026-11-29T22:07:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873088.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/recap?gameId=401873088"
+          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6819,25 +6669,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
-          "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
-          "description": "— Xavier Gipson scored two touchdowns Sunday, the second being a go-ahead 67-yard punt return midway through the fourth quarter to fuel the New York Giants' rally for a 34-30 victory over the Indianapolis Colts.",
-          "published": "2026-11-29T22:07:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873088.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/recap?gameId=401873088"
+          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6869,25 +6719,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6919,25 +6769,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -6969,99 +6819,174 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873093",
+      "leagueId": "nfl",
+      "home": "Los Angeles Chargers",
+      "away": "New England Patriots",
+      "homeAbbr": "LAC",
+      "awayAbbr": "NE",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-11-29T21:05Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 10,
+        "away": 35
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
+        },
+        {
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
+        },
+        {
+          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         }
       ]
     },
     {
-      "id": "esp-401873086",
+      "id": "esp-401873092",
       "leagueId": "nfl",
-      "home": "Cleveland Browns",
-      "away": "Las Vegas Raiders",
-      "homeAbbr": "CLE",
-      "awayAbbr": "LV",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-      "startsIn": "11/30/2026, 1:20:00 AM",
-      "commenceISO": "2026-11-30T01:20Z",
+      "home": "Arizona Cardinals",
+      "away": "Washington Commanders",
+      "homeAbbr": "ARI",
+      "awayAbbr": "WSH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-11-29T21:25Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 17,
+        "away": 27
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.38,
-          "a": 3.16
-        }
-      },
-      "fair": {
-        "h": 1.44,
-        "d": null,
-        "a": 3.29
-      },
-      "open": {
-        "h": 1.77,
-        "d": null,
-        "a": 2.1
-      },
-      "movement": [
-        1.77,
-        1.38
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 37.5,
-        "over": {
-          "o": 1.96,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.05
-      },
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873091",
+      "leagueId": "nfl",
+      "home": "San Francisco 49ers",
+      "away": "Seattle Seahawks",
+      "homeAbbr": "SF",
+      "awayAbbr": "SEA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-11-29T21:25Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 20,
+        "away": 17
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
+        },
+        {
+          "headline": "Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game",
+          "description": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that ",
+          "published": "2026-11-30T03:59:20Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753404_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks"
+        },
+        {
+          "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         }
       ]
@@ -7094,25 +7019,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -7144,25 +7069,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -7194,25 +7119,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -7244,25 +7169,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
-        },
-        {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -7294,24 +7219,24 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "T.J. Watt breaks down tumultuous week with Steelers, win over Broncos",
+          "description": "T.J. Watt breaks down tumultuous week with Steelers, win over Broncos",
+          "published": "2026-11-30T03:56:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/ss_20261129_225418836_3769250/ss_20261129_225418836_3769250.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50641399/tj-watt-breaks-tumultuous-week-steelers-win-broncos"
         },
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
         }
       ]
@@ -7333,14 +7258,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.59,
-          "a": 2.43
+          "h": 1.57,
+          "a": 2.47
         }
       },
       "fair": {
-        "h": 1.65,
+        "h": 1.64,
         "d": null,
-        "a": 2.53
+        "a": 2.57
       },
       "open": {
         "h": 1.52,
@@ -7349,7 +7274,7 @@
       },
       "movement": [
         1.52,
-        1.59
+        1.57
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -7369,25 +7294,25 @@
       },
       "newsItems": [
         {
-          "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-          "description": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-          "published": "2026-11-29T23:00:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751682_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
-        },
-        {
-          "headline": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "description": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-          "published": "2026-11-29T23:12:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+          "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+          "description": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+          "published": "2026-11-30T04:24:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb"
         },
         {
           "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
           "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-          "published": "2026-11-29T22:44:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753282_608x342_16-9.jpg",
+          "published": "2026-11-30T04:24:46Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
+        },
+        {
+          "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
+          "description": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
+          "published": "2026-11-30T04:25:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
         }
       ]
     },
@@ -8656,7 +8581,7 @@
               "pos": 37,
               "x": 0.292,
               "y": 0.21,
-              "rating": 7.4,
+              "rating": 7.6,
               "goals": null
             },
             {
@@ -8674,7 +8599,7 @@
               "pos": 64,
               "x": 0.485,
               "y": 0.625,
-              "rating": 6.8,
+              "rating": 6.9,
               "goals": null
             },
             {
@@ -8683,7 +8608,7 @@
               "pos": 66,
               "x": 0.485,
               "y": 0.375,
-              "rating": 8.4,
+              "rating": 8.3,
               "goals": null
             },
             {
@@ -8778,7 +8703,7 @@
               "pos": 11,
               "x": 0.1,
               "y": 0.5,
-              "rating": 5.5,
+              "rating": 5.7,
               "goals": null
             },
             {
@@ -8787,7 +8712,7 @@
               "pos": 33,
               "x": 0.292,
               "y": 0.79,
-              "rating": 5.9,
+              "rating": 5.8,
               "goals": null
             },
             {
@@ -8796,7 +8721,7 @@
               "pos": 35,
               "x": 0.292,
               "y": 0.5,
-              "rating": 5.5,
+              "rating": 5.4,
               "goals": null
             },
             {
@@ -8805,7 +8730,7 @@
               "pos": 37,
               "x": 0.292,
               "y": 0.21,
-              "rating": 5.8,
+              "rating": 5.7,
               "goals": null
             },
             {
@@ -8814,7 +8739,7 @@
               "pos": 62,
               "x": 0.485,
               "y": 0.875,
-              "rating": 5.5,
+              "rating": 6.5,
               "goals": null
             },
             {
@@ -8850,7 +8775,7 @@
               "pos": 84,
               "x": 0.678,
               "y": 0.7,
-              "rating": 6.9,
+              "rating": 6.8,
               "goals": null
             },
             {
@@ -8931,19 +8856,10 @@
           "id": "1525065",
           "name": "Rodrigo Mora",
           "team": "Roma",
-          "rating": 8.43,
+          "rating": 8.42,
           "goals": 0,
           "assists": 1,
           "minutes": 88
-        },
-        {
-          "id": "1016132",
-          "name": "Manu Koné",
-          "team": "Roma",
-          "rating": 8.35,
-          "goals": 0,
-          "assists": 1,
-          "minutes": 90
         },
         {
           "id": "660301",
@@ -8955,10 +8871,19 @@
           "minutes": 45
         },
         {
+          "id": "1016132",
+          "name": "Manu Koné",
+          "team": "Roma",
+          "rating": 8.3,
+          "goals": 0,
+          "assists": 1,
+          "minutes": 90
+        },
+        {
           "id": "768474",
           "name": "Mile Svilar",
           "team": "Roma",
-          "rating": 8.07,
+          "rating": 8.09,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -8967,7 +8892,7 @@
           "id": "958464",
           "name": "Leonardo Balerdi",
           "team": "Roma",
-          "rating": 8.07,
+          "rating": 8.05,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -8985,7 +8910,7 @@
           "id": "1282008",
           "name": "Santiago Castro",
           "team": "Roma",
-          "rating": 7.84,
+          "rating": 7.85,
           "goals": 1,
           "assists": 0,
           "minutes": 45
@@ -9303,7 +9228,7 @@
         "away": {
           "name": "Juventus",
           "formation": "3-5-2",
-          "rating": 6.3,
+          "rating": 6.2,
           "coach": "Luciano Spalletti",
           "xi": [
             {
@@ -9312,7 +9237,7 @@
               "pos": 11,
               "x": 0.1,
               "y": 0.5,
-              "rating": 6.1,
+              "rating": 6,
               "goals": null
             },
             {
@@ -9375,7 +9300,7 @@
               "pos": 77,
               "x": 0.613,
               "y": 0.305,
-              "rating": 6.4,
+              "rating": 6.3,
               "goals": null
             },
             {
@@ -9485,7 +9410,7 @@
           "id": "1336582",
           "name": "Máximo Perrone",
           "team": "Como",
-          "rating": 7.67,
+          "rating": 7.68,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -9494,7 +9419,7 @@
           "id": "1413963",
           "name": "Jacobo Ramón",
           "team": "Como",
-          "rating": 7.62,
+          "rating": 7.63,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -9503,7 +9428,7 @@
           "id": "1076647",
           "name": "Lucas Da Cunha",
           "team": "Como",
-          "rating": 7.61,
+          "rating": 7.6,
           "goals": 0,
           "assists": 0,
           "minutes": 70
@@ -12288,7 +12213,7 @@
         "home": {
           "name": "Lyon",
           "formation": "4-3-3",
-          "rating": 6.5,
+          "rating": 6.4,
           "coach": "Carlos Vicens",
           "xi": [
             {
@@ -12315,7 +12240,7 @@
               "pos": 34,
               "x": 0.357,
               "y": 0.625,
-              "rating": 4.9,
+              "rating": 5,
               "goals": null
             },
             {
@@ -12333,7 +12258,7 @@
               "pos": 38,
               "x": 0.357,
               "y": 0.125,
-              "rating": 6.3,
+              "rating": 5.3,
               "goals": null
             },
             {
@@ -12360,7 +12285,7 @@
               "pos": 77,
               "x": 0.613,
               "y": 0.21,
-              "rating": 7.4,
+              "rating": 7.2,
               "goals": null
             },
             {
@@ -12387,7 +12312,7 @@
               "pos": 107,
               "x": 0.87,
               "y": 0.21,
-              "rating": 7.8,
+              "rating": 7.9,
               "goals": null
             }
           ],
@@ -12450,7 +12375,7 @@
               "pos": 11,
               "x": 0.1,
               "y": 0.5,
-              "rating": 6.7,
+              "rating": 6.8,
               "goals": null
             },
             {
@@ -12468,7 +12393,7 @@
               "pos": 35,
               "x": 0.292,
               "y": 0.5,
-              "rating": 7.5,
+              "rating": 7.4,
               "goals": null
             },
             {
@@ -12495,7 +12420,7 @@
               "pos": 64,
               "x": 0.485,
               "y": 0.625,
-              "rating": 7.5,
+              "rating": 7.4,
               "goals": null
             },
             {
@@ -12522,7 +12447,7 @@
               "pos": 84,
               "x": 0.678,
               "y": 0.7,
-              "rating": 6.8,
+              "rating": 6.7,
               "goals": null
             },
             {
@@ -12594,15 +12519,6 @@
       },
       "topPlayers": [
         {
-          "id": "1207992",
-          "name": "Vanderson",
-          "team": "Monaco",
-          "rating": 8.11,
-          "goals": 1,
-          "assists": 0,
-          "minutes": 77
-        },
-        {
           "id": "1250492",
           "name": "Matthis Abline",
           "team": "Monaco",
@@ -12610,6 +12526,15 @@
           "goals": 1,
           "assists": 0,
           "minutes": 81
+        },
+        {
+          "id": "1207992",
+          "name": "Vanderson",
+          "team": "Monaco",
+          "rating": 8.05,
+          "goals": 1,
+          "assists": 0,
+          "minutes": 77
         },
         {
           "id": "982677",
@@ -12624,7 +12549,7 @@
           "id": "887704",
           "name": "Keito Nakamura",
           "team": "Lyon",
-          "rating": 7.75,
+          "rating": 7.86,
           "goals": 1,
           "assists": 0,
           "minutes": 86
@@ -12633,7 +12558,7 @@
           "id": "1436305",
           "name": "Lamine Camara",
           "team": "Monaco",
-          "rating": 7.65,
+          "rating": 7.71,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -12642,7 +12567,7 @@
           "id": "598355",
           "name": "Denis Zakaria",
           "team": "Monaco",
-          "rating": 7.52,
+          "rating": 7.43,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -12651,7 +12576,7 @@
           "id": "1523208",
           "name": "Sadibou Sané",
           "team": "Monaco",
-          "rating": 7.45,
+          "rating": 7.38,
           "goals": 0,
           "assists": 0,
           "minutes": 90
@@ -12660,7 +12585,7 @@
           "id": "1060604",
           "name": "Abner",
           "team": "Lyon",
-          "rating": 7.35,
+          "rating": 7.16,
           "goals": 0,
           "assists": 1,
           "minutes": 90
@@ -12668,9 +12593,9 @@
       ],
       "starMen": {
         "name": {
-          "firstName": "",
-          "lastName": "Vanderson",
-          "fullName": "Vanderson"
+          "firstName": "Matthis",
+          "lastName": "Abline",
+          "fullName": "Matthis Abline"
         },
         "team": "Monaco",
         "rating": {
@@ -15521,26 +15446,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.33,
-          "d": 3.7,
-          "a": 3.13
+          "h": 2.45,
+          "d": 3.64,
+          "a": 2.97
         }
       },
       "fair": {
-        "h": 2.37,
-        "d": 3.77,
-        "a": 3.19
+        "h": 2.5,
+        "d": 3.71,
+        "a": 3.03
       },
       "open": {
-        "h": 2.33,
-        "d": 3.7,
-        "a": 3.13
+        "h": 2.45,
+        "d": 3.64,
+        "a": 2.97
       },
       "movement": [
-        2.33
+        2.45
       ],
       "totals": {
         "line": 2.5,
@@ -15844,26 +15769,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.61,
-          "d": 4.65,
-          "a": 5.18
+          "h": 1.59,
+          "d": 4.66,
+          "a": 5.35
         }
       },
       "fair": {
-        "h": 1.66,
-        "d": 4.79,
-        "a": 5.33
+        "h": 1.64,
+        "d": 4.8,
+        "a": 5.51
       },
       "open": {
-        "h": 1.61,
-        "d": 4.65,
-        "a": 5.18
+        "h": 1.59,
+        "d": 4.66,
+        "a": 5.35
       },
       "movement": [
-        1.61
+        1.59
       ],
       "totals": {
         "line": 2.5,
@@ -15987,26 +15912,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 3.89,
+          "h": 3.9,
           "d": 3.58,
-          "a": 2.03
+          "a": 2.02
         }
       },
       "fair": {
-        "h": 4,
-        "d": 3.68,
-        "a": 2.09
+        "h": 4.02,
+        "d": 3.69,
+        "a": 2.08
       },
       "open": {
-        "h": 3.89,
+        "h": 3.9,
         "d": 3.58,
-        "a": 2.03
+        "a": 2.02
       },
       "movement": [
-        3.89
+        3.9
       ],
       "totals": {
         "line": 2.5,
@@ -16130,23 +16055,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.34,
-          "d": 5.85,
-          "a": 9
+          "d": 5.8,
+          "a": 8.87
         }
       },
       "fair": {
         "h": 1.38,
-        "d": 6.02,
-        "a": 9.25
+        "d": 5.98,
+        "a": 9.15
       },
       "open": {
         "h": 1.34,
-        "d": 5.85,
-        "a": 9
+        "d": 5.8,
+        "a": 8.87
       },
       "movement": [
         1.34
@@ -16337,26 +16262,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.7,
-          "d": 4.31,
-          "a": 4.8
+          "h": 1.71,
+          "d": 4.29,
+          "a": 4.7
         }
       },
       "fair": {
-        "h": 1.75,
-        "d": 4.43,
-        "a": 4.94
+        "h": 1.76,
+        "d": 4.42,
+        "a": 4.84
       },
       "open": {
-        "h": 1.7,
-        "d": 4.31,
-        "a": 4.8
+        "h": 1.71,
+        "d": 4.29,
+        "a": 4.7
       },
       "movement": [
-        1.7
+        1.71
       ],
       "totals": {
         "line": 2.5,
@@ -16480,7 +16405,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2,
@@ -16623,38 +16548,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.21,
-          "d": 3.7,
-          "a": 3.26
+          "h": 2.22,
+          "d": 3.64,
+          "a": 3.28
         }
       },
       "fair": {
-        "h": 2.28,
-        "d": 3.81,
-        "a": 3.36
+        "h": 2.29,
+        "d": 3.75,
+        "a": 3.38
       },
       "open": {
-        "h": 2.21,
-        "d": 3.7,
-        "a": 3.26
+        "h": 2.22,
+        "d": 3.64,
+        "a": 3.28
       },
       "movement": [
-        2.21
+        2.22
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.68,
+          "o": 1.69,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.2,
           "b": "SportyBet"
         },
-        "fairOver": 1.76
+        "fairOver": 1.77
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "fotmobId": "5795535",
@@ -16830,38 +16755,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 3.9,
-          "d": 3.75,
-          "a": 1.97
+          "h": 3.88,
+          "d": 3.76,
+          "a": 1.98
         }
       },
       "fair": {
-        "h": 4.02,
+        "h": 3.99,
         "d": 3.87,
-        "a": 2.03
+        "a": 2.04
       },
       "open": {
-        "h": 3.9,
-        "d": 3.75,
-        "a": 1.97
+        "h": 3.88,
+        "d": 3.76,
+        "a": 1.98
       },
       "movement": [
-        3.9
+        3.88
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.77,
+          "o": 1.75,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.05,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.86
+        "fairOver": 1.83
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "fotmobId": "5795537",
@@ -16973,38 +16898,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.29,
-          "d": 3.95,
+          "h": 2.3,
+          "d": 3.94,
           "a": 2.93
         }
       },
       "fair": {
-        "h": 2.36,
-        "d": 4.07,
+        "h": 2.37,
+        "d": 4.06,
         "a": 3.02
       },
       "open": {
-        "h": 2.29,
-        "d": 3.95,
+        "h": 2.3,
+        "d": 3.94,
         "a": 2.93
       },
       "movement": [
-        2.29
+        2.3
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.48,
+          "o": 1.47,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.7,
           "b": "SportyBet"
         },
-        "fairOver": 1.55
+        "fairOver": 1.54
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "fotmobId": "5795543",
@@ -17116,26 +17041,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.74,
-          "d": 4.02,
-          "a": 4.81
+          "h": 1.75,
+          "d": 3.96,
+          "a": 4.83
         }
       },
       "fair": {
-        "h": 1.79,
-        "d": 4.15,
-        "a": 4.96
+        "h": 1.8,
+        "d": 4.08,
+        "a": 4.98
       },
       "open": {
-        "h": 1.74,
-        "d": 4.02,
-        "a": 4.81
+        "h": 1.75,
+        "d": 3.96,
+        "a": 4.83
       },
       "movement": [
-        1.74
+        1.75
       ],
       "totals": {
         "line": 2.5,
@@ -17323,7 +17248,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.7,
@@ -17398,7 +17323,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.21,
@@ -17541,7 +17466,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.52,
@@ -17616,7 +17541,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 3.64,
@@ -17691,7 +17616,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.75,
@@ -17898,26 +17823,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.23,
-          "d": 7.46,
-          "a": 10.87
+          "h": 1.22,
+          "d": 7.63,
+          "a": 11.29
         }
       },
       "fair": {
-        "h": 1.28,
-        "d": 7.75,
-        "a": 11.29
+        "h": 1.27,
+        "d": 7.93,
+        "a": 11.73
       },
       "open": {
-        "h": 1.23,
-        "d": 7.46,
-        "a": 10.87
+        "h": 1.22,
+        "d": 7.63,
+        "a": 11.29
       },
       "movement": [
-        1.23
+        1.22
       ],
       "totals": {
         "line": 2.5,
@@ -17973,38 +17898,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.97,
-          "d": 4.19,
-          "a": 3.42
+          "h": 2,
+          "d": 4.1,
+          "a": 3.37
         }
       },
       "fair": {
-        "h": 2.05,
-        "d": 4.35,
-        "a": 3.55
+        "h": 2.08,
+        "d": 4.27,
+        "a": 3.51
       },
       "open": {
-        "h": 1.97,
-        "d": 4.19,
-        "a": 3.42
+        "h": 2,
+        "d": 4.1,
+        "a": 3.37
       },
       "movement": [
-        1.97
+        2
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.34,
+          "o": 1.32,
           "b": "SportyBet"
         },
         "under": {
-          "o": 3.2,
+          "o": 3.3,
           "b": "SportyBet"
         },
-        "fairOver": 1.42
+        "fairOver": 1.4
       },
       "news": "Real odds via SportyBet feed (UEFA Champions League).",
       "fotmobId": "6106292",
@@ -18048,7 +17973,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.78,
@@ -18191,7 +18116,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.63,
@@ -18334,7 +18259,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.7,
@@ -18409,26 +18334,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2,
+          "h": 2.01,
           "d": 3.37,
-          "a": 4.51
+          "a": 4.43
         }
       },
       "fair": {
-        "h": 2.04,
-        "d": 3.43,
-        "a": 4.59
+        "h": 2.05,
+        "d": 3.44,
+        "a": 4.52
       },
       "open": {
-        "h": 2,
+        "h": 2.01,
         "d": 3.37,
-        "a": 4.51
+        "a": 4.43
       },
       "movement": [
-        2
+        2.01
       ],
       "totals": {
         "line": 2.5,
@@ -18668,8 +18593,6 @@
           ],
           "subs": [],
           "missing": [
-            "Abdelkabir Abqar",
-            "Sebastián Boselli",
             "Daniel Carvajal",
             "Djené",
             "Christantus Uche",
@@ -18736,26 +18659,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 6.57,
-          "d": 5.47,
-          "a": 1.44
+          "h": 5.77,
+          "d": 5.38,
+          "a": 1.49
         }
       },
       "fair": {
-        "h": 6.76,
-        "d": 5.63,
-        "a": 1.48
+        "h": 5.94,
+        "d": 5.54,
+        "a": 1.54
       },
       "open": {
-        "h": 6.57,
-        "d": 5.47,
-        "a": 1.44
+        "h": 5.77,
+        "d": 5.38,
+        "a": 1.49
       },
       "movement": [
-        6.57
+        5.77
       ],
       "totals": {
         "line": 2.5,
@@ -18879,23 +18802,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.42,
-          "d": 5.88,
-          "a": 6.5
+          "d": 5.86,
+          "a": 6.54
         }
       },
       "fair": {
         "h": 1.46,
-        "d": 6.05,
-        "a": 6.68
+        "d": 6.02,
+        "a": 6.72
       },
       "open": {
         "h": 1.42,
-        "d": 5.88,
-        "a": 6.5
+        "d": 5.86,
+        "a": 6.54
       },
       "movement": [
         1.42
@@ -19022,26 +18945,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.98,
-          "d": 3.48,
-          "a": 4.03
+          "h": 1.99,
+          "d": 3.49,
+          "a": 3.98
         }
       },
       "fair": {
-        "h": 2.06,
-        "d": 3.62,
-        "a": 4.19
+        "h": 2.07,
+        "d": 3.63,
+        "a": 4.14
       },
       "open": {
-        "h": 1.98,
-        "d": 3.48,
-        "a": 4.03
+        "h": 1.99,
+        "d": 3.49,
+        "a": 3.98
       },
       "movement": [
-        1.98
+        1.99
       ],
       "totals": {
         "line": 2.5,
@@ -19097,7 +19020,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.31,
@@ -19240,7 +19163,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.84,
@@ -19315,26 +19238,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.78,
-          "d": 4.29,
-          "a": 4.09
+          "h": 1.79,
+          "d": 4.28,
+          "a": 4.05
         }
       },
       "fair": {
-        "h": 1.85,
-        "d": 4.46,
-        "a": 4.25
+        "h": 1.86,
+        "d": 4.45,
+        "a": 4.21
       },
       "open": {
-        "h": 1.78,
-        "d": 4.29,
-        "a": 4.09
+        "h": 1.79,
+        "d": 4.28,
+        "a": 4.05
       },
       "movement": [
-        1.78
+        1.79
       ],
       "totals": {
         "line": 2.5,
@@ -19522,26 +19445,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.12,
-          "d": 10.76,
-          "a": 19.44
+          "h": 1.11,
+          "d": 10.9,
+          "a": 19.5
         }
       },
       "fair": {
         "h": 1.16,
-        "d": 11.16,
-        "a": 20.16
+        "d": 11.38,
+        "a": 20.36
       },
       "open": {
-        "h": 1.12,
-        "d": 10.76,
-        "a": 19.44
+        "h": 1.11,
+        "d": 10.9,
+        "a": 19.5
       },
       "movement": [
-        1.12
+        1.11
       ],
       "totals": {
         "line": 2.5,
@@ -19729,26 +19652,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.17,
-          "d": 3.49,
-          "a": 3.43
+          "h": 2.15,
+          "d": 3.5,
+          "a": 3.45
         }
       },
       "fair": {
-        "h": 2.25,
-        "d": 3.63,
-        "a": 3.56
+        "h": 2.24,
+        "d": 3.64,
+        "a": 3.59
       },
       "open": {
-        "h": 2.17,
-        "d": 3.49,
-        "a": 3.43
+        "h": 2.15,
+        "d": 3.5,
+        "a": 3.45
       },
       "movement": [
-        2.17
+        2.15
       ],
       "totals": {
         "line": 2.5,
@@ -19872,26 +19795,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4.73,
-          "d": 4.33,
+          "h": 4.76,
+          "d": 4.35,
           "a": 1.67
         }
       },
       "fair": {
-        "h": 4.92,
-        "d": 4.51,
-        "a": 1.74
+        "h": 4.94,
+        "d": 4.52,
+        "a": 1.73
       },
       "open": {
-        "h": 4.73,
-        "d": 4.33,
+        "h": 4.76,
+        "d": 4.35,
         "a": 1.67
       },
       "movement": [
-        4.73
+        4.76
       ],
       "totals": {
         "line": 2.5,
@@ -19947,23 +19870,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.2,
-          "d": 8.18,
-          "a": 11.49
+          "d": 8.19,
+          "a": 11.86
         }
       },
       "fair": {
         "h": 1.25,
-        "d": 8.53,
-        "a": 11.98
+        "d": 8.52,
+        "a": 12.33
       },
       "open": {
         "h": 1.2,
-        "d": 8.18,
-        "a": 11.49
+        "d": 8.19,
+        "a": 11.86
       },
       "movement": [
         1.2
@@ -20022,22 +19945,22 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.16,
-          "d": 3.93,
+          "d": 3.92,
           "a": 3.11
         }
       },
       "fair": {
-        "h": 2.24,
+        "h": 2.25,
         "d": 4.08,
         "a": 3.23
       },
       "open": {
         "h": 2.16,
-        "d": 3.93,
+        "d": 3.92,
         "a": 3.11
       },
       "movement": [
@@ -20097,7 +20020,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.3,
@@ -20172,26 +20095,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.97,
-          "d": 3.95,
-          "a": 3.59
+          "h": 1.95,
+          "d": 3.97,
+          "a": 3.64
         }
       },
       "fair": {
-        "h": 2.05,
-        "d": 4.11,
-        "a": 3.73
+        "h": 2.03,
+        "d": 4.13,
+        "a": 3.78
       },
       "open": {
-        "h": 1.97,
-        "d": 3.95,
-        "a": 3.59
+        "h": 1.95,
+        "d": 3.97,
+        "a": 3.64
       },
       "movement": [
-        1.97
+        1.95
       ],
       "totals": {
         "line": 2.5,
@@ -20247,7 +20170,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.59,
@@ -20322,26 +20245,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.53,
-          "d": 3.61,
-          "a": 2.72
+          "h": 2.55,
+          "d": 3.56,
+          "a": 2.73
         }
       },
       "fair": {
-        "h": 2.63,
-        "d": 3.75,
-        "a": 2.83
+        "h": 2.65,
+        "d": 3.7,
+        "a": 2.84
       },
       "open": {
-        "h": 2.53,
-        "d": 3.61,
-        "a": 2.72
+        "h": 2.55,
+        "d": 3.56,
+        "a": 2.73
       },
       "movement": [
-        2.53
+        2.55
       ],
       "totals": {
         "line": 2.5,
@@ -20397,7 +20320,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.16,
@@ -20472,26 +20395,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4.62,
-          "d": 4.18,
+          "h": 4.58,
+          "d": 4.2,
           "a": 1.71
         }
       },
       "fair": {
-        "h": 4.81,
-        "d": 4.35,
+        "h": 4.77,
+        "d": 4.37,
         "a": 1.78
       },
       "open": {
-        "h": 4.62,
-        "d": 4.18,
+        "h": 4.58,
+        "d": 4.2,
         "a": 1.71
       },
       "movement": [
-        4.62
+        4.58
       ],
       "totals": {
         "line": 2.5,
@@ -20547,11 +20470,11 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 3.7,
-          "d": 4.3,
+          "d": 4.29,
           "a": 1.86
         }
       },
@@ -20562,7 +20485,7 @@
       },
       "open": {
         "h": 3.7,
-        "d": 4.3,
+        "d": 4.29,
         "a": 1.86
       },
       "movement": [
@@ -20622,38 +20545,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.11,
-          "d": 3.65,
-          "a": 3.41
+          "h": 2.25,
+          "d": 3.64,
+          "a": 3.12
         }
       },
       "fair": {
-        "h": 2.2,
-        "d": 3.8,
-        "a": 3.55
+        "h": 2.34,
+        "d": 3.78,
+        "a": 3.24
       },
       "open": {
-        "h": 2.11,
-        "d": 3.65,
-        "a": 3.41
+        "h": 2.25,
+        "d": 3.64,
+        "a": 3.12
       },
       "movement": [
-        2.11
+        2.25
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.64,
+          "o": 1.69,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.2,
+          "o": 2.15,
           "b": "SportyBet"
         },
-        "fairOver": 1.75
+        "fairOver": 1.79
       },
       "news": "Real odds via SportyBet feed (Bundesliga).",
       "fotmobId": "5881254",
@@ -20697,38 +20620,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4.29,
-          "d": 3.98,
-          "a": 1.87
+          "h": 4.3,
+          "d": 4.03,
+          "a": 1.85
         }
       },
       "fair": {
-        "h": 4.37,
-        "d": 4.06,
-        "a": 1.91
+        "h": 4.39,
+        "d": 4.12,
+        "a": 1.89
       },
       "open": {
-        "h": 4.29,
-        "d": 3.98,
-        "a": 1.87
+        "h": 4.3,
+        "d": 4.03,
+        "a": 1.85
       },
       "movement": [
-        4.29
+        4.3
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.62,
+          "o": 1.59,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.45,
           "b": "SportyBet"
         },
-        "fairOver": 1.69
+        "fairOver": 1.65
       },
       "news": "Real odds via SportyBet feed (Serie A).",
       "fotmobId": "5749765",
@@ -21023,38 +20946,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 5,
-          "d": 3.88,
-          "a": 1.78
+          "h": 4.88,
+          "d": 3.89,
+          "a": 1.79
         }
       },
       "fair": {
-        "h": 5.1,
-        "d": 3.96,
-        "a": 1.81
+        "h": 4.98,
+        "d": 3.97,
+        "a": 1.83
       },
       "open": {
-        "h": 5,
-        "d": 3.88,
-        "a": 1.78
+        "h": 4.88,
+        "d": 3.89,
+        "a": 1.79
       },
       "movement": [
-        5
+        4.88
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.89,
+          "o": 1.9,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.96,
+          "o": 1.94,
           "b": "SportyBet"
         },
-        "fairOver": 1.96
+        "fairOver": 1.98
       },
       "news": "Real odds via SportyBet feed (Serie A).",
       "fotmobId": "5749761",
@@ -21169,7 +21092,6 @@
           ],
           "subs": [],
           "missing": [
-            "Harry Winks",
             "Joseph Liteta",
             "Mattia Felici"
           ]
@@ -21350,31 +21272,31 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4.67,
-          "d": 4.15,
-          "a": 1.71
+          "h": 4.54,
+          "d": 4.07,
+          "a": 1.74
         }
       },
       "fair": {
-        "h": 4.86,
-        "d": 4.32,
-        "a": 1.78
+        "h": 4.72,
+        "d": 4.24,
+        "a": 1.81
       },
       "open": {
-        "h": 4.67,
-        "d": 4.15,
-        "a": 1.71
+        "h": 4.54,
+        "d": 4.07,
+        "a": 1.74
       },
       "movement": [
-        4.67
+        4.54
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.63,
           "b": "SportyBet"
         },
         "under": {
@@ -21493,26 +21415,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 6.85,
-          "d": 5.21,
+          "h": 6.93,
+          "d": 5.22,
           "a": 1.42
         }
       },
       "fair": {
-        "h": 7.14,
+        "h": 7.21,
         "d": 5.43,
         "a": 1.48
       },
       "open": {
-        "h": 6.85,
-        "d": 5.21,
+        "h": 6.93,
+        "d": 5.22,
         "a": 1.42
       },
       "movement": [
-        6.85
+        6.93
       ],
       "totals": {
         "line": 2.5,
@@ -21568,26 +21490,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 5.13,
-          "d": 5.24,
+          "h": 5.1,
+          "d": 5.26,
           "a": 1.53
         }
       },
       "fair": {
-        "h": 5.33,
-        "d": 5.45,
+        "h": 5.3,
+        "d": 5.47,
         "a": 1.59
       },
       "open": {
-        "h": 5.13,
-        "d": 5.24,
+        "h": 5.1,
+        "d": 5.26,
         "a": 1.53
       },
       "movement": [
-        5.13
+        5.1
       ],
       "totals": {
         "line": 2.5,
@@ -21596,10 +21518,10 @@
           "b": "SportyBet"
         },
         "under": {
-          "o": 4,
+          "o": 3.9,
           "b": "SportyBet"
         },
-        "fairOver": 1.31
+        "fairOver": 1.32
       },
       "news": "Real odds via SportyBet feed (Serie A).",
       "fotmobId": "5749773",
@@ -21643,26 +21565,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.37,
-          "d": 5.37,
-          "a": 8.16
+          "h": 1.38,
+          "d": 5.31,
+          "a": 8.03
         }
       },
       "fair": {
-        "h": 1.42,
-        "d": 5.58,
-        "a": 8.48
+        "h": 1.43,
+        "d": 5.51,
+        "a": 8.33
       },
       "open": {
-        "h": 1.37,
-        "d": 5.37,
-        "a": 8.16
+        "h": 1.38,
+        "d": 5.31,
+        "a": 8.03
       },
       "movement": [
-        1.37
+        1.38
       ],
       "totals": {
         "line": 2.5,
@@ -21786,38 +21708,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.27,
+          "h": 2.28,
           "d": 3.23,
-          "a": 3.45
+          "a": 3.43
         }
       },
       "fair": {
-        "h": 2.36,
+        "h": 2.37,
         "d": 3.36,
-        "a": 3.59
+        "a": 3.57
       },
       "open": {
-        "h": 2.27,
+        "h": 2.28,
         "d": 3.23,
-        "a": 3.45
+        "a": 3.43
       },
       "movement": [
-        2.27
+        2.28
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2.2,
+          "o": 2.15,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.66,
+          "o": 1.67,
           "b": "SportyBet"
         },
-        "fairOver": 2.33
+        "fairOver": 2.29
       },
       "news": "Real odds via SportyBet feed (Serie A).",
       "fotmobId": "5749774",
@@ -21861,7 +21783,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.93,
@@ -21936,26 +21858,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.44,
-          "d": 4.76,
-          "a": 7.27
+          "h": 1.45,
+          "d": 4.69,
+          "a": 7.25
         }
       },
       "fair": {
-        "h": 1.5,
-        "d": 4.96,
-        "a": 7.58
+        "h": 1.51,
+        "d": 4.88,
+        "a": 7.55
       },
       "open": {
-        "h": 1.44,
-        "d": 4.76,
-        "a": 7.27
+        "h": 1.45,
+        "d": 4.69,
+        "a": 7.25
       },
       "movement": [
-        1.44
+        1.45
       ],
       "totals": {
         "line": 2.5,
@@ -22079,23 +22001,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.24,
-          "d": 6.67,
-          "a": 12.25
+          "d": 6.7,
+          "a": 12.32
         }
       },
       "fair": {
         "h": 1.29,
-        "d": 6.92,
-        "a": 12.72
+        "d": 6.95,
+        "a": 12.77
       },
       "open": {
         "h": 1.24,
-        "d": 6.67,
-        "a": 12.25
+        "d": 6.7,
+        "a": 12.32
       },
       "movement": [
         1.24
@@ -22154,7 +22076,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 5.72,
@@ -22229,7 +22151,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.61,
@@ -22304,38 +22226,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.45,
-          "d": 5.01,
-          "a": 6.58
+          "h": 1.42,
+          "d": 5.18,
+          "a": 7.12
         }
       },
       "fair": {
-        "h": 1.51,
-        "d": 5.22,
-        "a": 6.85
+        "h": 1.47,
+        "d": 5.38,
+        "a": 7.39
       },
       "open": {
-        "h": 1.45,
-        "d": 5.01,
-        "a": 6.58
+        "h": 1.42,
+        "d": 5.18,
+        "a": 7.12
       },
       "movement": [
-        1.45
+        1.42
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.53,
+          "o": 1.52,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.45,
+          "o": 2.5,
           "b": "SportyBet"
         },
-        "fairOver": 1.62
+        "fairOver": 1.61
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "fotmobId": "5803009",
@@ -22379,38 +22301,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.31,
-          "d": 5.98,
-          "a": 9.32
+          "h": 1.3,
+          "d": 6.06,
+          "a": 9.56
         }
       },
       "fair": {
-        "h": 1.36,
-        "d": 6.21,
-        "a": 9.67
+        "h": 1.35,
+        "d": 6.3,
+        "a": 9.93
       },
       "open": {
-        "h": 1.31,
-        "d": 5.98,
-        "a": 9.32
+        "h": 1.3,
+        "d": 6.06,
+        "a": 9.56
       },
       "movement": [
-        1.31
+        1.3
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.5,
+          "o": 1.49,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.55,
           "b": "SportyBet"
         },
-        "fairOver": 1.59
+        "fairOver": 1.58
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "fotmobId": "5803012",
@@ -22454,7 +22376,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.45,
@@ -22529,26 +22451,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.13,
-          "d": 3.46,
-          "a": 3.56
+          "h": 2.12,
+          "d": 3.47,
+          "a": 3.58
         }
       },
       "fair": {
-        "h": 2.21,
-        "d": 3.6,
-        "a": 3.7
+        "h": 2.2,
+        "d": 3.61,
+        "a": 3.72
       },
       "open": {
-        "h": 2.13,
-        "d": 3.46,
-        "a": 3.56
+        "h": 2.12,
+        "d": 3.47,
+        "a": 3.58
       },
       "movement": [
-        2.13
+        2.12
       ],
       "totals": {
         "line": 2.5,
@@ -22604,38 +22526,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4.01,
-          "d": 3.7,
-          "a": 1.92
+          "h": 3.94,
+          "d": 3.69,
+          "a": 1.94
         }
       },
       "fair": {
-        "h": 4.17,
-        "d": 3.85,
-        "a": 2
+        "h": 4.1,
+        "d": 3.84,
+        "a": 2.02
       },
       "open": {
-        "h": 4.01,
-        "d": 3.7,
-        "a": 1.92
+        "h": 3.94,
+        "d": 3.69,
+        "a": 1.94
       },
       "movement": [
-        4.01
+        3.94
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.75,
+          "o": 1.76,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.05,
           "b": "SportyBet"
         },
-        "fairOver": 1.85
+        "fairOver": 1.86
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "fotmobId": "5803017",
@@ -22679,23 +22601,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2,
-          "d": 3.71,
-          "a": 3.71
+          "d": 3.73,
+          "a": 3.69
         }
       },
       "fair": {
         "h": 2.08,
-        "d": 3.86,
-        "a": 3.86
+        "d": 3.88,
+        "a": 3.83
       },
       "open": {
         "h": 2,
-        "d": 3.71,
-        "a": 3.71
+        "d": 3.73,
+        "a": 3.69
       },
       "movement": [
         2
@@ -22703,14 +22625,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.68,
+          "o": 1.63,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.78
+        "fairOver": 1.72
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "fotmobId": "5803014",
@@ -22754,7 +22676,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -22829,38 +22751,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 3.63,
-          "d": 3.71,
-          "a": 2.02
+          "h": 3.45,
+          "d": 3.61,
+          "a": 2.11
         }
       },
       "fair": {
-        "h": 3.78,
-        "d": 3.86,
-        "a": 2.1
+        "h": 3.59,
+        "d": 3.76,
+        "a": 2.2
       },
       "open": {
-        "h": 3.63,
-        "d": 3.71,
-        "a": 2.02
+        "h": 3.45,
+        "d": 3.61,
+        "a": 2.11
       },
       "movement": [
-        3.63
+        3.45
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.7,
+          "o": 1.75,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.05,
           "b": "SportyBet"
         },
-        "fairOver": 1.81
+        "fairOver": 1.85
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "fotmobId": "5803019",
@@ -22904,7 +22826,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 3.18,
@@ -22979,38 +22901,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.41,
-          "d": 3.58,
-          "a": 2.74
+          "h": 2.3,
+          "d": 3.67,
+          "a": 2.83
         }
       },
       "fair": {
-        "h": 2.55,
-        "d": 3.79,
-        "a": 2.9
+        "h": 2.44,
+        "d": 3.89,
+        "a": 3
       },
       "open": {
-        "h": 2.41,
-        "d": 3.58,
-        "a": 2.74
+        "h": 2.3,
+        "d": 3.67,
+        "a": 2.83
       },
       "movement": [
-        2.41
+        2.3
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.73,
+          "o": 1.66,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.2,
           "b": "SportyBet"
         },
-        "fairOver": 1.82
+        "fairOver": 1.75
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836970",
@@ -23054,26 +22976,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.48,
-          "d": 3.42,
-          "a": 2.74
+          "h": 2.4,
+          "d": 3.47,
+          "a": 2.82
         }
       },
       "fair": {
-        "h": 2.63,
-        "d": 3.63,
-        "a": 2.91
+        "h": 2.54,
+        "d": 3.68,
+        "a": 2.99
       },
       "open": {
-        "h": 2.48,
-        "d": 3.42,
-        "a": 2.74
+        "h": 2.4,
+        "d": 3.47,
+        "a": 2.82
       },
       "movement": [
-        2.48
+        2.4
       ],
       "totals": {
         "line": 2.5,
@@ -23129,38 +23051,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.27,
-          "d": 6.13,
-          "a": 9.37
+          "h": 1.23,
+          "d": 6.49,
+          "a": 10.77
         }
       },
       "fair": {
-        "h": 1.34,
-        "d": 6.48,
-        "a": 9.91
+        "h": 1.3,
+        "d": 6.88,
+        "a": 11.42
       },
       "open": {
-        "h": 1.27,
-        "d": 6.13,
-        "a": 9.37
+        "h": 1.23,
+        "d": 6.49,
+        "a": 10.77
       },
       "movement": [
-        1.27
+        1.23
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.42,
+          "o": 1.4,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.8,
+          "o": 2.9,
           "b": "SportyBet"
         },
-        "fairOver": 1.51
+        "fairOver": 1.48
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836975",
@@ -23204,38 +23126,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.96,
-          "d": 3.52,
-          "a": 2.28
+          "h": 2.83,
+          "d": 3.56,
+          "a": 2.35
         }
       },
       "fair": {
-        "h": 3.14,
-        "d": 3.73,
-        "a": 2.42
+        "h": 3,
+        "d": 3.77,
+        "a": 2.49
       },
       "open": {
-        "h": 2.96,
-        "d": 3.52,
-        "a": 2.28
+        "h": 2.83,
+        "d": 3.56,
+        "a": 2.35
       },
       "movement": [
-        2.96
+        2.83
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.82,
+          "o": 1.78,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.96,
+          "o": 2,
           "b": "SportyBet"
         },
-        "fairOver": 1.93
+        "fairOver": 1.89
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836980",
@@ -23279,7 +23201,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.69,
@@ -23354,26 +23276,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 4,
-          "d": 3.6,
-          "a": 1.88
+          "h": 3.78,
+          "d": 3.54,
+          "a": 1.95
         }
       },
       "fair": {
-        "h": 4.24,
-        "d": 3.81,
-        "a": 1.99
+        "h": 4.01,
+        "d": 3.75,
+        "a": 2.07
       },
       "open": {
-        "h": 4,
-        "d": 3.6,
-        "a": 1.88
+        "h": 3.78,
+        "d": 3.54,
+        "a": 1.95
       },
       "movement": [
-        4
+        3.78
       ],
       "totals": {
         "line": 2.5,
@@ -23429,38 +23351,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.86,
-          "d": 3.73,
-          "a": 3.95
+          "h": 1.78,
+          "d": 3.82,
+          "a": 4.2
         }
       },
       "fair": {
-        "h": 1.97,
-        "d": 3.95,
-        "a": 4.18
+        "h": 1.89,
+        "d": 4.06,
+        "a": 4.46
       },
       "open": {
-        "h": 1.86,
-        "d": 3.73,
-        "a": 3.95
+        "h": 1.78,
+        "d": 3.82,
+        "a": 4.2
       },
       "movement": [
-        1.86
+        1.78
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.72,
+          "o": 1.78,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.1,
+          "o": 2,
           "b": "SportyBet"
         },
-        "fairOver": 1.82
+        "fairOver": 1.89
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836976",
@@ -23504,7 +23426,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 3.33,
@@ -23528,14 +23450,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2,
+          "o": 2.05,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.78,
+          "o": 1.74,
           "b": "SportyBet"
         },
-        "fairOver": 2.12
+        "fairOver": 2.18
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836977",
@@ -23579,7 +23501,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.49,
@@ -23603,14 +23525,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.95,
+          "o": 2.05,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.82,
+          "o": 1.75,
           "b": "SportyBet"
         },
-        "fairOver": 2.07
+        "fairOver": 2.17
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5836979",
@@ -23654,7 +23576,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.77,
@@ -23729,26 +23651,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 10.91,
-          "d": 7.4,
-          "a": 1.2
+          "h": 11.92,
+          "d": 7.69,
+          "a": 1.18
         }
       },
       "fair": {
-        "h": 11.57,
-        "d": 7.84,
-        "a": 1.27
+        "h": 12.65,
+        "d": 8.16,
+        "a": 1.25
       },
       "open": {
-        "h": 10.91,
-        "d": 7.4,
-        "a": 1.2
+        "h": 11.92,
+        "d": 7.69,
+        "a": 1.18
       },
       "movement": [
-        10.91
+        11.92
       ],
       "totals": {
         "line": 2.5,
@@ -23804,7 +23726,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.91,
@@ -23879,7 +23801,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.97,
@@ -23954,7 +23876,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.12,
@@ -24029,26 +23951,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.58,
-          "d": 4.58,
-          "a": 4.8
+          "h": 1.61,
+          "d": 4.52,
+          "a": 4.61
         }
       },
       "fair": {
-        "h": 1.67,
-        "d": 4.85,
-        "a": 5.09
+        "h": 1.71,
+        "d": 4.79,
+        "a": 4.88
       },
       "open": {
-        "h": 1.58,
-        "d": 4.58,
-        "a": 4.8
+        "h": 1.61,
+        "d": 4.52,
+        "a": 4.61
       },
       "movement": [
-        1.58
+        1.61
       ],
       "totals": {
         "line": 2.5,
@@ -24104,23 +24026,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.33,
-          "d": 5.84,
-          "a": 7.4
+          "d": 5.75,
+          "a": 7.36
         }
       },
       "fair": {
         "h": 1.41,
-        "d": 6.18,
-        "a": 7.83
+        "d": 6.1,
+        "a": 7.81
       },
       "open": {
         "h": 1.33,
-        "d": 5.84,
-        "a": 7.4
+        "d": 5.75,
+        "a": 7.36
       },
       "movement": [
         1.33
@@ -24128,14 +24050,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.32,
+          "o": 1.36,
           "b": "SportyBet"
         },
         "under": {
-          "o": 3.3,
+          "o": 3.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.4
+        "fairOver": 1.44
       },
       "news": "Real odds via SportyBet feed (Eredivisie).",
       "fotmobId": "5781822",
@@ -24179,7 +24101,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 4.89,
@@ -24254,7 +24176,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.18,
@@ -24329,7 +24251,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.87,
@@ -24404,38 +24326,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.94,
-          "d": 3.7,
-          "a": 3.7
+          "h": 1.89,
+          "d": 3.75,
+          "a": 3.8
         }
       },
       "fair": {
-        "h": 2.05,
-        "d": 3.91,
-        "a": 3.91
+        "h": 2,
+        "d": 3.97,
+        "a": 4.02
       },
       "open": {
-        "h": 1.94,
-        "d": 3.7,
-        "a": 3.7
+        "h": 1.89,
+        "d": 3.75,
+        "a": 3.8
       },
       "movement": [
-        1.94
+        1.89
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.64,
+          "o": 1.66,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.2,
+          "o": 2.15,
           "b": "SportyBet"
         },
-        "fairOver": 1.75
+        "fairOver": 1.77
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881744",
@@ -24479,7 +24401,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.6,
@@ -24554,7 +24476,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.78,
@@ -24578,14 +24500,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.56,
+          "o": 1.59,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.66
+        "fairOver": 1.71
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881748",
@@ -24629,7 +24551,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.1,
@@ -24701,38 +24623,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.4,
+          "h": 2.5,
           "d": 3.6,
-          "a": 2.75
+          "a": 2.6
         }
       },
       "fair": {
-        "h": 2.54,
-        "d": 3.81,
-        "a": 2.91
+        "h": 2.66,
+        "d": 3.82,
+        "a": 2.76
       },
       "open": {
-        "h": 2.4,
+        "h": 2.5,
         "d": 3.6,
-        "a": 2.75
+        "a": 2.6
       },
       "movement": [
-        2.4
+        2.5
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.56,
+          "o": 1.6,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.68
+        "fairOver": 1.71
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881749",
@@ -24776,7 +24698,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.9,
@@ -24800,14 +24722,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.46,
+          "o": 1.48,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.6,
+          "o": 2.55,
           "b": "SportyBet"
         },
-        "fairOver": 1.56
+        "fairOver": 1.58
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881747",
@@ -24851,7 +24773,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.2,
@@ -24875,14 +24797,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.56,
+          "o": 1.57,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.3,
           "b": "SportyBet"
         },
-        "fairOver": 1.66
+        "fairOver": 1.68
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881746",
@@ -24926,38 +24848,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.05,
-          "d": 3.8,
+          "h": 2.1,
+          "d": 3.7,
           "a": 3.2
         }
       },
       "fair": {
-        "h": 2.18,
-        "d": 4.04,
-        "a": 3.4
+        "h": 2.22,
+        "d": 3.92,
+        "a": 3.39
       },
       "open": {
-        "h": 2.05,
-        "d": 3.8,
+        "h": 2.1,
+        "d": 3.7,
         "a": 3.2
       },
       "movement": [
-        2.05
+        2.1
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.53,
+          "o": 1.59,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.4,
+          "o": 2.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.64
+        "fairOver": 1.71
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881751",
@@ -25001,38 +24923,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.77,
+          "h": 1.74,
           "d": 4.2,
-          "a": 3.9
+          "a": 4
         }
       },
       "fair": {
-        "h": 1.88,
-        "d": 4.45,
-        "a": 4.13
+        "h": 1.85,
+        "d": 4.46,
+        "a": 4.25
       },
       "open": {
-        "h": 1.77,
+        "h": 1.74,
         "d": 4.2,
-        "a": 3.9
+        "a": 4
       },
       "movement": [
-        1.77
+        1.74
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.38,
+          "o": 1.41,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.9,
+          "o": 2.8,
           "b": "SportyBet"
         },
-        "fairOver": 1.48
+        "fairOver": 1.5
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "fotmobId": "5881752",
@@ -25076,26 +24998,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.51,
-          "d": 4.4,
-          "a": 5.9
+          "h": 1.53,
+          "d": 4.3,
+          "a": 5.7
         }
       },
       "fair": {
-        "h": 1.6,
-        "d": 4.66,
-        "a": 6.25
+        "h": 1.62,
+        "d": 4.56,
+        "a": 6.05
       },
       "open": {
-        "h": 1.51,
-        "d": 4.4,
-        "a": 5.9
+        "h": 1.53,
+        "d": 4.3,
+        "a": 5.7
       },
       "movement": [
-        1.51
+        1.53
       ],
       "totals": {
         "line": 2.5,
@@ -25259,7 +25181,6 @@
             }
           ],
           "missing": [
-            "David Jiménez",
             "Alberto Reina",
             "Pablo Sáenz",
             "Dani Calvo",
@@ -25477,7 +25398,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -25552,7 +25473,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -25627,7 +25548,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -25691,7 +25612,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2,
@@ -25766,7 +25687,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 4.5,
@@ -25830,7 +25751,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.75,
@@ -25905,7 +25826,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -25969,7 +25890,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -26044,7 +25965,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.72,
@@ -26119,38 +26040,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.74,
-          "d": 3.7,
-          "a": 4.6
+          "h": 1.65,
+          "d": 4,
+          "a": 5.2
         }
       },
       "fair": {
-        "h": 1.85,
-        "d": 3.93,
-        "a": 4.89
+        "h": 1.73,
+        "d": 4.19,
+        "a": 5.45
       },
       "open": {
-        "h": 1.74,
-        "d": 3.7,
-        "a": 4.6
+        "h": 1.65,
+        "d": 4,
+        "a": 5.2
       },
       "movement": [
-        1.74
+        1.65
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.9,
+          "o": 1.89,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.84,
+          "o": 1.88,
           "b": "SportyBet"
         },
-        "fairOver": 2.03
+        "fairOver": 2.01
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103741",
@@ -26171,35 +26092,35 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 5.4,
-          "d": 3.9,
-          "a": 1.62
+          "h": 4.9,
+          "d": 3.75,
+          "a": 1.73
         }
       },
       "fair": {
-        "h": 5.72,
-        "d": 4.13,
-        "a": 1.72
+        "h": 5.14,
+        "d": 3.93,
+        "a": 1.81
       },
       "open": {
-        "h": 5.4,
-        "d": 3.9,
-        "a": 1.62
+        "h": 4.9,
+        "d": 3.75,
+        "a": 1.73
       },
       "movement": [
-        5.4
+        4.9
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.91,
+          "o": 1.93,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.83,
+          "o": 1.85,
           "b": "SportyBet"
         },
         "fairOver": 2.04
@@ -26223,38 +26144,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.07,
-          "d": 13.5,
-          "a": 21
+          "h": 1.08,
+          "d": 11.5,
+          "a": 24
         }
       },
       "fair": {
-        "h": 1.13,
-        "d": 14.26,
-        "a": 22.18
+        "h": 1.14,
+        "d": 12.13,
+        "a": 25.31
       },
       "open": {
-        "h": 1.07,
-        "d": 13.5,
-        "a": 21
+        "h": 1.08,
+        "d": 11.5,
+        "a": 24
       },
       "movement": [
-        1.07
+        1.08
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.19,
+          "o": 1.21,
           "b": "SportyBet"
         },
         "under": {
-          "o": 4.4,
+          "o": 4.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.27
+        "fairOver": 1.28
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103734",
@@ -26275,38 +26196,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.46,
+          "h": 1.49,
           "d": 4.6,
-          "a": 6.3
+          "a": 6.2
         }
       },
       "fair": {
-        "h": 1.55,
-        "d": 4.88,
-        "a": 6.68
+        "h": 1.56,
+        "d": 4.83,
+        "a": 6.51
       },
       "open": {
-        "h": 1.46,
+        "h": 1.49,
         "d": 4.6,
-        "a": 6.3
+        "a": 6.2
       },
       "movement": [
-        1.46
+        1.49
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.65,
+          "o": 1.66,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.2,
           "b": "SportyBet"
         },
-        "fairOver": 1.77
+        "fairOver": 1.75
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103735",
@@ -26327,38 +26248,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.05,
-          "d": 4,
-          "a": 3.1
+          "h": 2.5,
+          "d": 3.75,
+          "a": 2.6
         }
       },
       "fair": {
-        "h": 2.17,
-        "d": 4.24,
-        "a": 3.29
+        "h": 2.63,
+        "d": 3.94,
+        "a": 2.73
       },
       "open": {
-        "h": 2.05,
-        "d": 4,
-        "a": 3.1
+        "h": 2.5,
+        "d": 3.75,
+        "a": 2.6
       },
       "movement": [
-        2.05
+        2.5
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.59,
+          "o": 1.63,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.71
+        "fairOver": 1.72
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103739",
@@ -26379,38 +26300,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.95,
+          "h": 2.05,
           "d": 3.7,
-          "a": 3.6
+          "a": 3.5
         }
       },
       "fair": {
-        "h": 2.07,
-        "d": 3.93,
-        "a": 3.82
+        "h": 2.14,
+        "d": 3.86,
+        "a": 3.65
       },
       "open": {
-        "h": 1.95,
+        "h": 2.05,
         "d": 3.7,
-        "a": 3.6
+        "a": 3.5
       },
       "movement": [
-        1.95
+        2.05
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.64,
+          "o": 1.65,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.2,
           "b": "SportyBet"
         },
-        "fairOver": 1.76
+        "fairOver": 1.75
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103742",
@@ -26431,38 +26352,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.1,
-          "d": 3.4,
-          "a": 3.4
+          "h": 1.96,
+          "d": 3.7,
+          "a": 3.7
         }
       },
       "fair": {
-        "h": 2.24,
-        "d": 3.62,
-        "a": 3.62
+        "h": 2.06,
+        "d": 3.89,
+        "a": 3.89
       },
       "open": {
-        "h": 2.1,
-        "d": 3.4,
-        "a": 3.4
+        "h": 1.96,
+        "d": 3.7,
+        "a": 3.7
       },
       "movement": [
-        2.1
+        1.96
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.86,
+          "o": 1.77,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.88,
+          "o": 2,
           "b": "SportyBet"
         },
-        "fairOver": 1.99
+        "fairOver": 1.89
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103740",
@@ -26483,38 +26404,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.15,
-          "d": 3.5,
-          "a": 3.25
+          "h": 2.1,
+          "d": 3.6,
+          "a": 3.33
         }
       },
       "fair": {
-        "h": 2.28,
-        "d": 3.7,
-        "a": 3.44
+        "h": 2.21,
+        "d": 3.8,
+        "a": 3.51
       },
       "open": {
-        "h": 2.15,
-        "d": 3.5,
-        "a": 3.25
+        "h": 2.1,
+        "d": 3.6,
+        "a": 3.33
       },
       "movement": [
-        2.15
+        2.1
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.74,
+          "o": 1.75,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2,
+          "o": 2.05,
           "b": "SportyBet"
         },
-        "fairOver": 1.87
+        "fairOver": 1.85
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103738",
@@ -26535,38 +26456,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.05,
-          "d": 3.7,
-          "a": 3.33
+          "h": 1.9,
+          "d": 3.9,
+          "a": 3.75
         }
       },
       "fair": {
-        "h": 2.17,
-        "d": 3.92,
-        "a": 3.52
+        "h": 1.99,
+        "d": 4.09,
+        "a": 3.94
       },
       "open": {
-        "h": 2.05,
-        "d": 3.7,
-        "a": 3.33
+        "h": 1.9,
+        "d": 3.9,
+        "a": 3.75
       },
       "movement": [
-        2.05
+        1.9
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.54,
+          "o": 1.55,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.4,
           "b": "SportyBet"
         },
-        "fairOver": 1.64
+        "fairOver": 1.65
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103736",
@@ -26587,38 +26508,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 2.1,
-          "d": 3.3,
-          "a": 3.6
+          "h": 2.25,
+          "d": 3.5,
+          "a": 3.1
         }
       },
       "fair": {
-        "h": 2.22,
-        "d": 3.49,
-        "a": 3.81
+        "h": 2.37,
+        "d": 3.68,
+        "a": 3.26
       },
       "open": {
-        "h": 2.1,
-        "d": 3.3,
-        "a": 3.6
+        "h": 2.25,
+        "d": 3.5,
+        "a": 3.1
       },
       "movement": [
-        2.1
+        2.25
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.66,
+          "o": 1.71,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.77
+        "fairOver": 1.81
       },
       "news": "Real odds via SportyBet feed (Brasileiro Serie A).",
       "fotmobId": "5103737",
@@ -26639,26 +26560,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.57,
+          "h": 1.63,
           "d": 3.9,
-          "a": 4.25
+          "a": 3.9
         }
       },
       "fair": {
-        "h": 1.77,
-        "d": 4.4,
-        "a": 4.8
+        "h": 1.84,
+        "d": 4.39,
+        "a": 4.39
       },
       "open": {
-        "h": 1.57,
+        "h": 1.63,
         "d": 3.9,
-        "a": 4.25
+        "a": 3.9
       },
       "movement": [
-        1.57
+        1.63
       ],
       "totals": {
         "line": 2.5,
@@ -26711,26 +26632,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.02,
-          "d": 9.7,
-          "a": 23
+          "h": 1.01,
+          "d": 9.1,
+          "a": 32
         }
       },
       "fair": {
-        "h": 1.15,
-        "d": 10.93,
-        "a": 25.92
+        "h": 1.14,
+        "d": 10.29,
+        "a": 36.2
       },
       "open": {
-        "h": 1.02,
-        "d": 9.7,
-        "a": 23
+        "h": 1.01,
+        "d": 9.1,
+        "a": 32
       },
       "movement": [
-        1.02
+        1.01
       ],
       "totals": {
         "line": 4.5,
@@ -26783,7 +26704,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.51,
@@ -26807,14 +26728,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.05,
+          "o": 1.96,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.67,
+          "o": 1.72,
           "b": "SportyBet"
         },
-        "fairOver": 2.23
+        "fairOver": 2.14
       },
       "news": "Real odds via SportyBet feed (U19 European Championship, Women, Qualification).",
       "newsItems": [
@@ -26855,38 +26776,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.57,
-          "d": 4.1,
-          "a": 4
+          "h": 1.65,
+          "d": 3.9,
+          "a": 3.75
         }
       },
       "fair": {
-        "h": 1.78,
-        "d": 4.64,
-        "a": 4.52
+        "h": 1.86,
+        "d": 4.4,
+        "a": 4.23
       },
       "open": {
-        "h": 1.57,
-        "d": 4.1,
-        "a": 4
+        "h": 1.65,
+        "d": 3.9,
+        "a": 3.75
       },
       "movement": [
-        1.57
+        1.65
       ],
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.7,
+          "o": 1.78,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.99,
+          "o": 1.89,
           "b": "SportyBet"
         },
-        "fairOver": 1.85
+        "fairOver": 1.94
       },
       "news": "Real odds via SportyBet feed (U19 European Championship, Women, Qualification).",
       "newsItems": [
@@ -26927,26 +26848,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
-          "h": 1.31,
-          "d": 4.7,
-          "a": 6.5
+          "h": 1.33,
+          "d": 4.6,
+          "a": 6.4
         }
       },
       "fair": {
-        "h": 1.48,
-        "d": 5.31,
-        "a": 7.34
+        "h": 1.5,
+        "d": 5.18,
+        "a": 7.2
       },
       "open": {
-        "h": 1.31,
-        "d": 4.7,
-        "a": 6.5
+        "h": 1.33,
+        "d": 4.6,
+        "a": 6.4
       },
       "movement": [
-        1.31
+        1.33
       ],
       "totals": {
         "line": 3.5,
@@ -26999,7 +26920,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 4.7,
@@ -27071,7 +26992,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.43,
@@ -27167,7 +27088,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 3,
@@ -27553,7 +27474,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 1.84,
@@ -27577,14 +27498,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.97,
+          "o": 2,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.78,
+          "o": 1.75,
           "b": "SportyBet"
         },
-        "fairOver": 2.11
+        "fairOver": 2.14
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "fotmobId": "5794373",
@@ -27628,7 +27549,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 4.2,
@@ -27703,7 +27624,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2,
@@ -27778,7 +27699,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.9,
@@ -27850,7 +27771,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -27925,7 +27846,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-11-29T23:17:18.819Z",
+      "sbAt": "2026-11-30T04:26:37.252Z",
       "prices": {
         "SportyBet": {
           "h": 5.8,
@@ -28051,12 +27972,12 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-11-29T23:17:18.819Z",
-  "generatedAt": "2026-11-29T23:17:18.819Z",
+  "updatedAt": "2026-11-30T04:26:37.252Z",
+  "generatedAt": "2026-11-30T04:26:37.252Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-11-29T23:17:18.819Z",
-    "scoresUpdatedAt": "2026-11-29T23:17:18.819Z",
+    "oddsUpdatedAt": "2026-11-30T04:26:37.252Z",
+    "scoresUpdatedAt": "2026-11-30T04:26:37.252Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
@@ -28065,18 +27986,18 @@
     "counts": {
       "real": 184
     },
-    "historyPoints": 6471,
+    "historyPoints": 6465,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-11-29T23:17:18.819Z",
+        "updatedAt": "2026-11-30T04:26:37.252Z",
         "source": "live feed"
       },
       "SportyBet": {
-        "updatedAt": "2026-11-29T23:17:18.819Z",
+        "updatedAt": "2026-11-30T04:26:37.252Z",
         "source": "live feed"
       },
       "Betway": {
@@ -28120,35 +28041,35 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-11-29T23:17:19.533Z",
+        "lastOk": "2026-11-30T04:26:37.756Z",
         "lastError": null,
         "count": 61
       },
       "sportybet": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-11-29T23:17:27.392Z",
+        "lastOk": "2026-11-30T04:26:45.769Z",
         "lastError": null,
         "count": 0
       },
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-11-29T23:17:43.242Z",
+        "lastOk": "2026-11-30T04:26:55.743Z",
         "lastError": null,
         "count": 32
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-11-29T23:17:47.572Z",
+        "lastOk": "2026-11-30T04:26:59.754Z",
         "lastError": null,
         "count": 173
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-11-29T23:17:47.573Z",
+        "lastOk": "2026-11-30T04:26:59.756Z",
         "lastError": null,
         "count": 0
       }
