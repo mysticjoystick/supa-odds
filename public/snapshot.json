@@ -1,521 +1,629 @@
 {
   "matches": [
     {
-      "id": "esp-401879222",
+      "id": "esp-401879213",
       "leagueId": "epl",
       "home": "Chelsea",
-      "away": "Crystal Palace",
+      "away": "Liverpool",
       "homeAbbr": "CHE",
-      "awayAbbr": "CRY",
+      "awayAbbr": "LIV",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T19:30Z",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "startsIn": "12/5/2026, 12:30:00 PM",
+      "commenceISO": "2026-12-05T12:30Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 3.35,
+          "a": 2.05,
+          "d": 3.85
+        }
+      },
+      "fair": {
+        "h": 3.5,
+        "d": 4.03,
+        "a": 2.14
+      },
+      "open": {
+        "h": 3.05,
+        "d": 3.85,
+        "a": 2.1
+      },
+      "movement": [
+        3.05,
+        3.35
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.67,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.32
+      },
       "newsItems": [
         {
-          "headline": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
-          "description": "Xabi Alonso spoke of a necessary \"release\" after Chelsea scored twice in stoppage time to come from behind to beat Crystal Palace 2-1 at Stamford Bridge.",
-          "published": "2026-12-03T00:02:16Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754787_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668758/chelsea-crystal-palace-xabi-alonso"
+          "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+          "description": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+          "published": "2026-12-03T21:48:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
         },
         {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+          "headline": "Sunderland: Refs' body acknowledged 'mistake' in allowing Liverpool goal",
+          "description": "Sunderland say Pro Ref has accepted it was a mistake to allow Liverpool's contentious opening goal in the north-east club's 2-1 loss at Anfield.",
+          "published": "2026-12-03T20:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755205_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677691/sunderland-pro-ref-var-liverpool-goal"
         },
         {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
         }
       ]
     },
     {
-      "id": "esp-401879220",
-      "leagueId": "epl",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "homeAbbr": "HUL",
-      "awayAbbr": "NFO",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T19:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "published": "2026-12-03T00:09:22Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city"
-        },
-        {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
-        },
-        {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
-        }
-      ]
-    },
-    {
-      "id": "esp-401879219",
-      "leagueId": "epl",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "homeAbbr": "LIV",
-      "awayAbbr": "SUN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T19:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Andoni Iraola hails Bradley Barcola after Liverpool rescue act against Sunderland",
-          "description": "Andoni Iraola has heaped praise on Bradley Barcola after the Liverpool forward netted a 95th-minute winner in the Reds' 2-1 victory over Sunderland.",
-          "published": "2026-12-02T23:52:10Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754760_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668403/bradley-barcola-andoni-iraola-liverpool-sunderland"
-        },
-        {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
-        },
-        {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
-        }
-      ]
-    },
-    {
-      "id": "esp-401879218",
-      "leagueId": "epl",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "homeAbbr": "MNC",
-      "awayAbbr": "LEE",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T19:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
-        },
-        {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
-        },
-        {
-          "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "published": "2026-12-03T00:09:22Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city"
-        }
-      ]
-    },
-    {
-      "id": "esp-401879223",
+      "id": "esp-401879216",
       "leagueId": "epl",
       "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
+      "away": "Hull City",
       "homeAbbr": "BOU",
-      "awayAbbr": "BHA",
+      "awayAbbr": "HUL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T20:15Z",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.39,
+          "a": 7.5,
+          "d": 5
+        }
+      },
+      "fair": {
+        "h": 1.46,
+        "d": 5.26,
+        "a": 7.9
+      },
+      "open": {
+        "h": 1.43,
+        "d": 4.8,
+        "a": 6.5
+      },
+      "movement": [
+        1.43,
+        1.39
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.61,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.35,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.69
+      },
       "newsItems": [
         {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
         },
         {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
         },
         {
-          "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "published": "2026-12-03T00:09:22Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city"
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
         }
       ]
     },
     {
-      "id": "esp-401878751",
+      "id": "esp-401879215",
       "leagueId": "epl",
       "home": "Aston Villa",
-      "away": "Everton",
+      "away": "Crystal Palace",
       "homeAbbr": "AVL",
-      "awayAbbr": "EVE",
+      "awayAbbr": "CRY",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T20:15Z",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.69,
+          "a": 4.7,
+          "d": 4.2
+        }
+      },
+      "fair": {
+        "h": 1.76,
+        "d": 4.38,
+        "a": 4.9
+      },
+      "open": {
+        "h": 1.63,
+        "d": 4.2,
+        "a": 4.8
+      },
+      "movement": [
+        1.63,
+        1.69
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.57,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.4,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.65
+      },
       "newsItems": [
         {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
         },
         {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
         },
         {
-          "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "published": "2026-12-03T00:09:22Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city"
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
         }
       ]
     },
     {
-      "id": "esp-401878750",
+      "id": "esp-401879211",
+      "leagueId": "epl",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "homeAbbr": "LEE",
+      "awayAbbr": "IPS",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.47,
+          "a": 6.5,
+          "d": 4.6
+        }
+      },
+      "fair": {
+        "h": 1.55,
+        "d": 4.84,
+        "a": 6.83
+      },
+      "open": {
+        "h": 1.53,
+        "d": 4.3,
+        "a": 5.75
+      },
+      "movement": [
+        1.53,
+        1.47
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.77
+      },
+      "newsItems": [
+        {
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
+        },
+        {
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
+        },
+        {
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
+        }
+      ]
+    },
+    {
+      "id": "esp-401879210",
+      "leagueId": "epl",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "homeAbbr": "MAN",
+      "awayAbbr": "COV",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.54,
+          "a": 5.5,
+          "d": 4.6
+        }
+      },
+      "fair": {
+        "h": 1.61,
+        "d": 4.82,
+        "a": 5.77
+      },
+      "open": {
+        "h": 1.48,
+        "d": 4.9,
+        "a": 5.75
+      },
+      "movement": [
+        1.48,
+        1.54
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.3
+      },
+      "newsItems": [
+        {
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
+        },
+        {
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
+        },
+        {
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
+        }
+      ]
+    },
+    {
+      "id": "esp-401878747",
+      "leagueId": "epl",
+      "home": "Nottingham Forest",
+      "away": "Brighton & Hove Albion",
+      "homeAbbr": "NFO",
+      "awayAbbr": "BHA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "startsIn": "12/5/2026, 5:30:00 PM",
+      "commenceISO": "2026-12-05T17:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.9,
+          "a": 2.45,
+          "d": 3.4
+        }
+      },
+      "fair": {
+        "h": 3.04,
+        "d": 3.56,
+        "a": 2.57
+      },
+      "open": {
+        "h": 2.9,
+        "d": 3.45,
+        "a": 2.35
+      },
+      "movement": [
+        2.9,
+        2.9
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.83,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.94
+      },
+      "newsItems": [
+        {
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
+        },
+        {
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
+        },
+        {
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
+        }
+      ]
+    },
+    {
+      "id": "esp-401879214",
       "leagueId": "epl",
       "home": "Brentford",
-      "away": "Arsenal",
+      "away": "Manchester City",
       "homeAbbr": "BRE",
-      "awayAbbr": "ARS",
+      "awayAbbr": "MNC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T20:15Z",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "startsIn": "12/5/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-05T20:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 3.35,
+          "a": 2,
+          "d": 4
+        }
+      },
+      "fair": {
+        "h": 3.51,
+        "d": 4.19,
+        "a": 2.1
+      },
+      "open": {
+        "h": 3.45,
+        "d": 3.95,
+        "a": 1.95
+      },
+      "movement": [
+        3.45,
+        3.35
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.3,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.61,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.43
+      },
       "newsItems": [
         {
-          "headline": "Arteta 'pissed off' Brentford scored late equaliser",
-          "description": "Arsenal manager Mikel Arteta was \"pissed off\" to concede a late equaliser against Brentford in the Premier League",
-          "published": "2026-12-02T23:48:25Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Arteta_pissed_off_Brentford_scored_late_equaliser/dm_261202_Arteta_pissed_off_Brentford_scored_late_equaliser.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50668822/arteta-pissed-brentford-scored-late-equaliser"
+          "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+          "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+          "published": "2026-12-04T00:25:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755319_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
         },
         {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+          "headline": "Burley: Tottenham's attacking problems are clear",
+          "description": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+          "published": "2026-12-03T23:41:24Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Burley_Tottenhams_attacking_problems_are_clear/dm_261203_Burley_Tottenhams_attacking_problems_are_clear.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear"
         },
         {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+          "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+          "description": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+          "published": "2026-12-03T23:41:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty/dm_261203_Hislop_Pro_Refs_VAR_statement_was_empty.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty"
         }
       ]
     },
     {
-      "id": "esp-401879217",
-      "leagueId": "epl",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "homeAbbr": "NEW",
-      "awayAbbr": "MAN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T20:15Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "published": "2026-12-03T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
-        },
-        {
-          "headline": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "published": "2026-12-03T00:14:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
-        },
-        {
-          "headline": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "published": "2026-12-03T00:09:22Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city"
-        }
-      ]
-    },
-    {
-      "id": "esp-401882698",
+      "id": "esp-401882786",
       "leagueId": "laliga",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "homeAbbr": "RSO",
-      "awayAbbr": "RMA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T18:00Z",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "homeAbbr": "ALA",
+      "awayAbbr": "ESP",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "startsIn": "12/4/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-04T20:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 0,
-        "away": 4
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.95,
+          "a": 4.1,
+          "d": 3.4
+        }
+      },
+      "fair": {
+        "h": 2.05,
+        "d": 3.57,
+        "a": 4.31
+      },
+      "open": {
+        "h": 1.91,
+        "d": 3.4,
+        "a": 4
+      },
+      "movement": [
+        1.91,
+        1.95
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.74,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.21
+      },
       "newsItems": [
         {
-          "headline": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
-          "description": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
-          "published": "2026-12-03T00:23:29Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid"
+          "headline": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+          "description": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
+          "published": "2026-12-03T14:35:38Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754727_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january"
         },
         {
-          "headline": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
-          "description": "Raphinha and Lamine Yamal score in Barcelona's 2-1 win over Atlético Madrid in LaLiga.",
-          "published": "2026-12-02T23:46:53Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid"
+          "headline": "Carlos Tevez reveals Real Madrid agreement, says Sir Alex Ferguson 'lied to my face'",
+          "description": "Former Manchester United striker Carlos Tevez has revealed how close he was to joining Real Madrid in 2009.",
+          "published": "2026-12-03T12:03:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754989_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid"
         },
         {
-          "headline": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
-          "description": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
-          "published": "2026-12-02T23:08:45Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50668306/has-yamal-become-inevitable-barcelona-win-vs-atletico-madrid"
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
         }
       ]
     },
     {
-      "id": "esp-401882700",
-      "leagueId": "laliga",
-      "home": "Barcelona",
-      "away": "Atlético Madrid",
-      "homeAbbr": "BAR",
-      "awayAbbr": "ATM",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-02T20:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
-          "description": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
-          "published": "2026-12-03T00:23:29Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid"
-        },
-        {
-          "headline": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
-          "description": "Raphinha and Lamine Yamal score in Barcelona's 2-1 win over Atlético Madrid in LaLiga.",
-          "published": "2026-12-02T23:46:53Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid"
-        },
-        {
-          "headline": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
-          "description": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
-          "published": "2026-12-02T23:08:45Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50668306/has-yamal-become-inevitable-barcelona-win-vs-atletico-madrid"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910076",
+      "id": "esp-401910086",
       "leagueId": "nba",
-      "home": "Detroit Pistons",
-      "away": "Memphis Grizzlies",
-      "homeAbbr": "DET",
-      "awayAbbr": "MEM",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "home": "Miami Heat",
+      "away": "Washington Wizards",
+      "homeAbbr": "MIA",
+      "awayAbbr": "WSH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "startsIn": "Final",
-      "commenceISO": "2026-12-03T00:00Z",
+      "commenceISO": "2026-12-04T00:30Z",
       "live": false,
       "status": "final",
       "score": {
-        "home": 97,
-        "away": 89
+        "home": 125,
+        "away": 121
       },
       "minute": null,
       "prices": {},
@@ -528,44 +636,44 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
+          "headline": "Washington Wizards vs. Miami Heat: Game Highlights",
+          "description": "Washington Wizards vs. Miami Heat: Game Highlights",
+          "published": "2026-12-04T03:21:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c95bb3ae-e277-402f-8b2f-741547e2e1c0/c95bb3ae-e277-402f-8b2f-741547e2e1c0.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50681055/game-highlights"
         },
         {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
+          "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+          "description": "— Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
+          "published": "2026-12-04T05:46:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910089.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910089"
         },
         {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
+          "headline": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+          "description": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+          "published": "2026-12-04T05:41:57Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c2646443-0b47-472d-97bb-c90dc9c1a898/c2646443-0b47-472d-97bb-c90dc9c1a898.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50682091/game-highlights"
         }
       ]
     },
     {
-      "id": "esp-401910077",
+      "id": "esp-401910087",
       "leagueId": "nba",
-      "home": "Philadelphia 76ers",
-      "away": "Denver Nuggets",
-      "homeAbbr": "PHI",
-      "awayAbbr": "DEN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers",
+      "homeAbbr": "CHI",
+      "awayAbbr": "CLE",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
       "startsIn": "Final",
-      "commenceISO": "2026-12-03T00:00Z",
+      "commenceISO": "2026-12-04T01:00Z",
       "live": false,
       "status": "final",
       "score": {
-        "home": 119,
-        "away": 103
+        "home": 104,
+        "away": 116
       },
       "minute": null,
       "prices": {},
@@ -578,343 +686,43 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
+          "headline": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
+          "description": "— Jarrett Allen had 22 points and 12 rebounds, Donovan Mitchell also scored 22 points and the Cleveland Cavaliers snapped a four-game slide with a 116-104 victory over the Chicago Bulls on Thursday night.",
+          "published": "2026-12-04T03:54:42Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910087.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910087"
         },
         {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
+          "headline": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
+          "description": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
+          "published": "2026-12-04T04:10:12Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c0baea0b-00af-4fb4-a8a8-daad1933ecf5/c0baea0b-00af-4fb4-a8a8-daad1933ecf5.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50681223/game-highlights"
         },
         {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
+          "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+          "description": "— Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
+          "published": "2026-12-04T05:46:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910089.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910089"
         }
       ]
     },
     {
-      "id": "esp-401910078",
+      "id": "esp-401910089",
       "leagueId": "nba",
-      "home": "Boston Celtics",
-      "away": "Charlotte Hornets",
-      "homeAbbr": "BOS",
-      "awayAbbr": "CHA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "homeAbbr": "POR",
+      "awayAbbr": "UTAH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "startsIn": "Final",
-      "commenceISO": "2026-12-03T00:30Z",
+      "commenceISO": "2026-12-04T03:00Z",
       "live": false,
       "status": "final",
       "score": {
-        "home": 105,
-        "away": 99
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        },
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910079",
-      "leagueId": "nba",
-      "home": "Dallas Mavericks",
-      "away": "Orlando Magic",
-      "homeAbbr": "DAL",
-      "awayAbbr": "ORL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 96,
-        "away": 104
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
-        },
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910080",
-      "leagueId": "nba",
-      "home": "Milwaukee Bucks",
-      "away": "New York Knicks",
-      "homeAbbr": "MIL",
-      "awayAbbr": "NY",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 114,
-        "away": 103
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        },
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910081",
-      "leagueId": "nba",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "homeAbbr": "NO",
-      "awayAbbr": "LAL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 123,
-        "away": 129
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Luka Doncic has 45 points and his first triple-double of the season as Lakers beat Pelicans 129-123",
-          "description": "— Luka Doncic scored 45 points in his first triple-double of the season, and the Los Angeles Lakers beat the New Orleans Pelicans 129-123 on Wednesday night.",
-          "published": "2026-12-03T04:08:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910081.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910081"
-        },
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910082",
-      "leagueId": "nba",
-      "home": "Oklahoma City Thunder",
-      "away": "Brooklyn Nets",
-      "homeAbbr": "OKC",
-      "awayAbbr": "BKN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 111,
-        "away": 119
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Michael Porter Jr. scores 35 points to lead Nets past Thunder 119-111",
-          "description": "— Michael Porter Jr. scored 35 points and Mikel Brown Jr. added 24 as the Brooklyn Nets rallied to beat the Oklahoma City Thunder 119-111 on Wednesday night and split a home-and-home series.",
-          "published": "2026-12-03T04:07:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910082.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910082"
-        },
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910085",
-      "leagueId": "nba",
-      "home": "Atlanta Hawks",
-      "away": "Indiana Pacers",
-      "homeAbbr": "ATL",
-      "awayAbbr": "IND",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 119,
-        "away": 127
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        },
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910088",
-      "leagueId": "nba",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors",
-      "homeAbbr": "SA",
-      "awayAbbr": "TOR",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 120,
+        "home": 118,
         "away": 109
       },
       "minute": null,
@@ -928,125 +736,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
+          "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+          "description": "— Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
+          "published": "2026-12-04T05:46:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910089.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910089"
         },
         {
-          "headline": "Victor Wembanyama, Dylan Harper lead second-half rally as Spurs beat Raptors 120-109",
-          "description": "— Victor Wembanyama had 34 points and 11 rebounds, Dylan Harper added 31 points and the San Antonio Spurs rallied past the Toronto Raptors 120-109 on Wednesday night.",
-          "published": "2026-12-03T03:56:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910088.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910088"
+          "headline": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+          "description": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+          "published": "2026-12-04T05:41:57Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c2646443-0b47-472d-97bb-c90dc9c1a898/c2646443-0b47-472d-97bb-c90dc9c1a898.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50682091/game-highlights"
         },
         {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910083",
-      "leagueId": "nba",
-      "home": "Phoenix Suns",
-      "away": "Sacramento Kings",
-      "homeAbbr": "PHX",
-      "awayAbbr": "SAC",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-03T02:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 116,
-        "away": 101
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        },
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910084",
-      "leagueId": "nba",
-      "home": "LA Clippers",
-      "away": "Minnesota Timberwolves",
-      "homeAbbr": "LAC",
-      "awayAbbr": "MIN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "startsIn": "12/3/2026, 3:30:00 AM",
-      "commenceISO": "2026-12-03T03:30Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 73,
-        "away": 50
-      },
-      "minute": "0.1",
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Devin Booker scores 31 points, Suns beat Kings 116-101 to snap 4-game losing streak",
-          "description": "— Devin Booker scored 31 points, Collin Gillespie added 17 in his first starf of the season and the Phoenix Suns snapped a four-game losing streak by beating the Sacramento Kings 116-101 on Wednesday night.",
-          "published": "2026-12-03T04:30:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910083.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910083"
-        },
-        {
-          "headline": "Spurs move to 18-5 with win over the Raptors",
-          "description": "Spurs move to 18-5 with win over the Raptors",
-          "published": "2026-12-03T04:07:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors"
-        },
-        {
-          "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-          "description": "— Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-          "published": "2026-12-03T04:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910079.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910079"
+          "headline": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
+          "description": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
+          "published": "2026-12-04T05:10:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen"
         }
       ]
     },
@@ -1059,69 +767,44 @@
       "awayAbbr": "KC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-      "startsIn": "12/4/2026, 1:15:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-04T01:15Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 10,
+        "away": 17
+      },
       "minute": null,
-      "prices": {
-        "Draft Kings": {
-          "h": 2.02,
-          "a": 1.83
-        }
-      },
-      "fair": {
-        "h": 2.1,
-        "d": null,
-        "a": 1.91
-      },
-      "open": {
-        "h": 1.52,
-        "d": null,
-        "a": 2.6
-      },
-      "movement": [
-        1.52,
-        2.02
-      ],
-      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 42.5,
-        "over": {
-          "o": 1.85,
-          "b": "Draft Kings"
-        },
-        "under": {
-          "o": 1.98,
-          "b": "Draft Kings"
-        },
-        "fairOver": 1.93
-      },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
+          "description": "Chiefs outlast Rams on the road in back-and-forth battle",
+          "published": "2026-12-04T05:29:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+          "description": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
+          "published": "2026-12-04T05:03:02Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755387_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
         }
       ]
     },
@@ -1142,12 +825,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.03,
+          "h": 3.05,
           "a": 1.4
         }
       },
       "fair": {
-        "h": 3.16,
+        "h": 3.18,
         "d": null,
         "a": 1.46
       },
@@ -1158,7 +841,7 @@
       },
       "movement": [
         2.54,
-        3.03
+        3.05
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1178,25 +861,25 @@
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1217,14 +900,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.64,
-          "a": 2.32
+          "h": 1.63,
+          "a": 2.35
         }
       },
       "fair": {
-        "h": 1.71,
+        "h": 1.69,
         "d": null,
-        "a": 2.41
+        "a": 2.44
       },
       "open": {
         "h": 1.7,
@@ -1233,45 +916,45 @@
       },
       "movement": [
         1.7,
-        1.64
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 45.5,
+        "line": 44.5,
         "over": {
-          "o": 1.88,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.92,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 1.99
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         }
       ]
     },
@@ -1292,14 +975,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.71,
-          "a": 1.3
+          "h": 3.84,
+          "a": 1.28
         }
       },
       "fair": {
-        "h": 3.85,
+        "h": 4,
         "d": null,
-        "a": 1.35
+        "a": 1.33
       },
       "open": {
         "h": 2.8,
@@ -1308,7 +991,7 @@
       },
       "movement": [
         2.8,
-        3.71
+        3.84
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1317,36 +1000,36 @@
       "totals": {
         "line": 42.5,
         "over": {
-          "o": 1.91,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.91,
+          "o": 1.96,
           "b": "DraftKings"
         },
-        "fairOver": 2
+        "fairOver": 1.95
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1367,14 +1050,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.75,
-          "a": 1.48
+          "h": 2.7,
+          "a": 1.49
         }
       },
       "fair": {
-        "h": 2.86,
+        "h": 2.81,
         "d": null,
-        "a": 1.54
+        "a": 1.55
       },
       "open": {
         "h": 1.98,
@@ -1383,45 +1066,45 @@
       },
       "movement": [
         1.98,
-        2.75
+        2.7
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 44.5,
+        "line": 43.5,
         "over": {
-          "o": 1.91,
+          "o": 1.94,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.92,
+          "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 1.99
+        "fairOver": 2.03
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1442,14 +1125,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.28,
-          "a": 1.36
+          "h": 3.19,
+          "a": 1.38
         }
       },
       "fair": {
-        "h": 3.41,
+        "h": 3.31,
         "d": null,
-        "a": 1.41
+        "a": 1.43
       },
       "open": {
         "h": 2.9,
@@ -1458,7 +1141,7 @@
       },
       "movement": [
         2.9,
-        3.28
+        3.19
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1478,25 +1161,25 @@
       },
       "newsItems": [
         {
-          "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-          "description": "Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
-          "published": "2026-12-03T00:04:49Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1517,14 +1200,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.42,
-          "a": 1.34
+          "h": 3.57,
+          "a": 1.32
         }
       },
       "fair": {
-        "h": 3.55,
+        "h": 3.7,
         "d": null,
-        "a": 1.39
+        "a": 1.37
       },
       "open": {
         "h": 2.36,
@@ -1533,7 +1216,7 @@
       },
       "movement": [
         2.36,
-        3.42
+        3.57
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1553,25 +1236,25 @@
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1592,14 +1275,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.32,
-          "a": 3.51
+          "h": 1.34,
+          "a": 3.41
         }
       },
       "fair": {
-        "h": 1.38,
+        "h": 1.39,
         "d": null,
-        "a": 3.66
+        "a": 3.54
       },
       "open": {
         "h": 2.05,
@@ -1608,45 +1291,45 @@
       },
       "movement": [
         2.05,
-        1.32
+        1.34
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 40.5,
+        "line": 41.5,
         "over": {
-          "o": 1.91,
+          "o": 1.95,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.92,
+          "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 1.99
+        "fairOver": 2.04
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1692,36 +1375,36 @@
       "totals": {
         "line": 36.5,
         "over": {
-          "o": 1.98,
+          "o": 1.94,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.85,
+          "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 2.07
+        "fairOver": 2.03
       },
       "newsItems": [
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1742,14 +1425,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.71,
-          "a": 1.49
+          "h": 2.73,
+          "a": 1.48
         }
       },
       "fair": {
-        "h": 2.82,
+        "h": 2.84,
         "d": null,
-        "a": 1.55
+        "a": 1.54
       },
       "open": {
         "h": 4.3,
@@ -1758,7 +1441,7 @@
       },
       "movement": [
         4.3,
-        2.71
+        2.73
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1778,25 +1461,25 @@
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1817,14 +1500,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.31,
-          "a": 3.61
+          "h": 1.32,
+          "a": 3.57
         }
       },
       "fair": {
-        "h": 1.36,
+        "h": 1.37,
         "d": null,
-        "a": 3.76
+        "a": 3.7
       },
       "open": {
         "h": 1.51,
@@ -1833,7 +1516,7 @@
       },
       "movement": [
         1.51,
-        1.31
+        1.32
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1842,36 +1525,36 @@
       "totals": {
         "line": 44.5,
         "over": {
-          "o": 1.97,
+          "o": 1.93,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.86,
+          "o": 1.89,
           "b": "DraftKings"
         },
-        "fairOver": 2.06
+        "fairOver": 2.02
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1892,12 +1575,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.92,
+          "h": 5.03,
           "a": 1.19
         }
       },
       "fair": {
-        "h": 5.13,
+        "h": 5.23,
         "d": null,
         "a": 1.24
       },
@@ -1908,45 +1591,45 @@
       },
       "movement": [
         1.87,
-        4.92
+        5.03
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 42.5,
+        "line": 44.5,
         "over": {
-          "o": 1.84,
+          "o": 1.98,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.99,
+          "o": 1.85,
           "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "fairOver": 2.07
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -1967,7 +1650,7 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.15,
+          "h": 2.16,
           "a": 1.74
         }
       },
@@ -1983,14 +1666,14 @@
       },
       "movement": [
         1.98,
-        2.15
+        2.16
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 38.5,
+        "line": 37.5,
         "over": {
           "o": 1.89,
           "b": "DraftKings"
@@ -2003,25 +1686,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers extending stadium lease through 2045",
-          "description": "The Steelers' current lease at Acrisure Stadium expires in 2031. The team would spend $305 million on the renovation while the state would cover $150 million.",
-          "published": "2026-12-02T23:56:09Z",
-          "image": "https://a.espncdn.com/photo/2025/0514/r1492655_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50668757/steelers-extending-stadium-lease-2045-455m-renovation"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         },
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         }
       ]
     },
@@ -2078,25 +1761,25 @@
       },
       "newsItems": [
         {
-          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
-          "published": "2026-12-03T02:27:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+          "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+          "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+          "published": "2026-12-04T05:04:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755349_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights"
         },
         {
-          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
-          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
-          "published": "2026-12-03T01:48:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+          "headline": "Who are the winningest NFL coaches of all time?",
+          "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+          "published": "2026-12-04T04:48:01Z",
+          "image": "https://a.espncdn.com/photo/2012/0128/bos_g_belichick_kraft_b1_800.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
         },
         {
-          "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-          "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
-          "published": "2026-12-03T02:01:16Z",
-          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-04T04:41:29Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ]
     },
@@ -2118,14 +1801,14 @@
       "prices": {
         "DraftKings": {
           "h": 4.5,
-          "a": 1.67,
-          "d": 3.95
+          "a": 1.69,
+          "d": 3.75
         }
       },
       "fair": {
-        "h": 4.83,
-        "d": 4.24,
-        "a": 1.79
+        "h": 4.86,
+        "d": 4.05,
+        "a": 1.83
       },
       "open": {
         "h": 3.65,
@@ -2143,16 +1826,23 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.67,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.2,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.76
+        "fairOver": 1.9
       },
       "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+          "description": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+          "published": "2026-12-03T21:48:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
+        },
         {
           "headline": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
           "description": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest.",
@@ -2166,13 +1856,6 @@
           "published": "2026-12-02T09:12:07Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Fàbregas on Spain election comments: No intention to get into political debate",
-          "description": "Como head coach Cesc Fàbregas has said that his intention was not to get into a \"political debate\" after being criticised for remarks that appeared to reference the national election in Spain on Sunday.",
-          "published": "2026-12-01T13:24:14Z",
-          "image": "https://a.espncdn.com/photo/2025/0604/r1502409_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50653226/cesc-fabregas-spain-election-pp-vox-como-barcelona"
         }
       ]
     },
@@ -2193,15 +1876,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.15,
-          "a": 11,
+          "h": 1.13,
+          "a": 13,
           "d": 8.5
         }
       },
       "fair": {
-        "h": 1.24,
-        "d": 9.16,
-        "a": 11.86
+        "h": 1.22,
+        "d": 9.18,
+        "a": 14.03
       },
       "open": {
         "h": 1.04,
@@ -2210,7 +1893,7 @@
       },
       "movement": [
         1.04,
-        1.15
+        1.13
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2219,14 +1902,14 @@
       "totals": {
         "line": 4.5,
         "over": {
-          "o": 2.2,
+          "o": 2.15,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.65,
+          "o": 1.67,
           "b": "DraftKings"
         },
-        "fairOver": 2.33
+        "fairOver": 2.29
       },
       "newsItems": [
         {
@@ -2306,6 +1989,13 @@
       },
       "newsItems": [
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
@@ -2318,13 +2008,6 @@
           "published": "2026-11-27T14:59:16Z",
           "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
-        },
-        {
-          "headline": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "description": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "published": "2026-11-26T17:43:52Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         }
       ]
     },
@@ -2382,6 +2065,13 @@
       },
       "newsItems": [
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
@@ -2394,13 +2084,6 @@
           "published": "2026-11-27T14:59:16Z",
           "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
-        },
-        {
-          "headline": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "description": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "published": "2026-11-26T17:43:52Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         }
       ]
     },
@@ -2458,6 +2141,13 @@
       },
       "newsItems": [
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
@@ -2470,13 +2160,6 @@
           "published": "2026-11-27T14:59:16Z",
           "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
-        },
-        {
-          "headline": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "description": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "published": "2026-11-26T17:43:52Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         }
       ]
     },
@@ -2534,6 +2217,13 @@
       },
       "newsItems": [
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
@@ -2546,13 +2236,6 @@
           "published": "2026-11-27T14:59:16Z",
           "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
-        },
-        {
-          "headline": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "description": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "published": "2026-11-26T17:43:52Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         }
       ]
     },
@@ -2617,18 +2300,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
         },
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
           "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals"
-        },
-        {
-          "headline": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "description": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "published": "2026-11-26T17:43:52Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         }
       ]
     },
@@ -2649,15 +2332,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.77,
-          "a": 3.65,
+          "h": 1.83,
+          "a": 3.45,
           "d": 4.5
         }
       },
       "fair": {
-        "h": 1.88,
-        "d": 4.78,
-        "a": 3.87
+        "h": 1.94,
+        "d": 4.76,
+        "a": 3.65
       },
       "open": {
         "h": 1.77,
@@ -2666,7 +2349,7 @@
       },
       "movement": [
         1.77,
-        1.77
+        1.83
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2700,11 +2383,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick"
         },
         {
-          "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
-          "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
-          "published": "2026-11-29T18:50:07Z",
-          "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals"
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
         }
       ]
     },
@@ -2725,15 +2408,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.15,
-          "a": 13,
+          "h": 1.17,
+          "a": 12,
           "d": 8.5
         }
       },
       "fair": {
-        "h": 1.22,
-        "d": 9.05,
-        "a": 13.83
+        "h": 1.24,
+        "d": 8.97,
+        "a": 12.67
       },
       "open": {
         "h": 1.15,
@@ -2742,7 +2425,7 @@
       },
       "movement": [
         1.15,
-        1.15
+        1.17
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2762,11 +2445,11 @@
       },
       "newsItems": [
         {
-          "headline": "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'",
-          "description": "Bayern Munich midfielder Joshua Kimmich has launched a stinging attack on the club's \"not Bayern-like\" treatment of his teammate Jamal Musiala, who has a condition which causes seizures.",
-          "published": "2026-11-26T16:21:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751555_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich"
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
         },
         {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
@@ -2801,15 +2484,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.95,
-          "a": 3.25,
-          "d": 4.2
+          "h": 2,
+          "a": 3.15,
+          "d": 4.1
         }
       },
       "fair": {
-        "h": 2.06,
-        "d": 4.45,
-        "a": 3.44
+        "h": 2.12,
+        "d": 4.35,
+        "a": 3.34
       },
       "open": {
         "h": 1.71,
@@ -2818,7 +2501,7 @@
       },
       "movement": [
         1.71,
-        1.95
+        2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2845,18 +2528,18 @@
           "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle"
         },
         {
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
+        },
+        {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
           "description": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
           "published": "2026-11-29T18:50:07Z",
           "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals"
-        },
-        {
-          "headline": "José Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
-          "description": "José Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Real Madrid legend Zinedine Zidane.",
-          "published": "2026-11-27T14:59:16Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751439_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane"
         }
       ]
     },
@@ -2914,11 +2597,11 @@
       },
       "newsItems": [
         {
-          "headline": "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'",
-          "description": "Bayern Munich midfielder Joshua Kimmich has launched a stinging attack on the club's \"not Bayern-like\" treatment of his teammate Jamal Musiala, who has a condition which causes seizures.",
-          "published": "2026-11-26T16:21:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1126/r1751555_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich"
+          "headline": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+          "description": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+          "published": "2026-12-03T10:46:25Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754972_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid"
         },
         {
           "headline": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
@@ -2953,15 +2636,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.75,
-          "a": 1.49,
-          "d": 4.9
+          "h": 6.5,
+          "a": 1.43,
+          "d": 5.25
         }
       },
       "fair": {
-        "h": 6.03,
-        "d": 5.14,
-        "a": 1.56
+        "h": 6.78,
+        "d": 5.48,
+        "a": 1.49
       },
       "open": {
         "h": 5.25,
@@ -2970,7 +2653,7 @@
       },
       "movement": [
         5.25,
-        5.75
+        6.5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2979,14 +2662,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.1,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.71,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.23
+        "fairOver": 2.11
       },
       "newsItems": [
         {
@@ -3004,11 +2687,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50584788/psg-luis-enrique-injuries-desire-doue-khvicha-kvaratskhelia"
         },
         {
-          "headline": "Paris Saint-Germain drop one of this season's best kits in latest Jordan collab",
-          "description": "Three months into the season, Paris Saint-Germain finally unveiled their 2026-27 third kit in collaboration with the Jordan brand. It was worth the wait.",
-          "published": "2026-11-24T13:21:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1124/r1750534_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50581189/psg-kit-nike-jordan-champions-league"
+          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
+          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
+          "published": "2026-12-03T23:41:29Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
         }
       ]
     },
@@ -3029,15 +2712,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.15,
-          "a": 2.25,
-          "d": 3.5
+          "h": 2.95,
+          "a": 2.4,
+          "d": 3.45
         }
       },
       "fair": {
-        "h": 3.3,
-        "d": 3.67,
-        "a": 2.36
+        "h": 3.08,
+        "d": 3.61,
+        "a": 2.51
       },
       "open": {
         "h": 3.1,
@@ -3046,7 +2729,7 @@
       },
       "movement": [
         3.1,
-        3.15
+        2.95
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3055,14 +2738,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.87,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.87,
           "b": "DraftKings"
         },
-        "fairOver": 2
+        "fairOver": 2.02
       },
       "newsItems": [
         {
@@ -3080,11 +2763,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics"
         },
         {
-          "headline": "Kalvin Phillips sent off, Chris Wilder says: Tackles can't be 'unaggressive'",
-          "description": "Sheffield United boss Chris Wilder insisted his club will \"100%\" appeal against Kalvin Phillips' red card during the 1-1 draw at QPR.",
-          "published": "2026-11-28T19:05:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1128/r1752552_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50623381/kalvin-philips-red-card-sheffield-united-qpr-chris-wilder"
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
         }
       ]
     },
@@ -3105,15 +2788,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.95,
-          "a": 2.15,
-          "d": 3.75
+          "h": 3,
+          "a": 2.2,
+          "d": 3.7
         }
       },
       "fair": {
-        "h": 3.16,
-        "d": 4.02,
-        "a": 2.3
+        "h": 3.17,
+        "d": 3.92,
+        "a": 2.33
       },
       "open": {
         "h": 2.6,
@@ -3122,7 +2805,7 @@
       },
       "movement": [
         2.6,
-        2.95
+        3
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3131,14 +2814,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.15,
+          "o": 2.35,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.63,
+          "o": 1.56,
           "b": "DraftKings"
         },
-        "fairOver": 2.32
+        "fairOver": 2.51
       },
       "newsItems": [
         {
@@ -3255,28 +2938,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-03T04:43:56.443Z",
-  "generatedAt": "2026-12-03T04:43:56.443Z",
+  "updatedAt": "2026-12-04T05:47:46.921Z",
+  "generatedAt": "2026-12-04T05:47:46.921Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-03T04:43:56.443Z",
-    "scoresUpdatedAt": "2026-12-03T04:43:56.443Z",
+    "oddsUpdatedAt": "2026-12-04T05:47:46.921Z",
+    "scoresUpdatedAt": "2026-12-04T05:47:46.921Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 49
+      "real": 39
     },
-    "historyPoints": 6164,
+    "historyPoints": 6186,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-03T04:43:56.443Z",
+        "updatedAt": "2026-12-04T05:47:46.921Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -3318,19 +3001,15 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
-      },
-      "Draft Kings": {
-        "updatedAt": "2026-12-03T04:43:56.443Z",
-        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-03T04:43:56.973Z",
+        "lastOk": "2026-12-04T05:47:47.659Z",
         "lastError": null,
-        "count": 49
+        "count": 39
       },
       "sportybet": {
         "ok": false,
@@ -3342,21 +3021,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-03T04:44:08.043Z",
+        "lastOk": "2026-12-04T05:47:57.515Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-03T04:44:08.503Z",
+        "lastOk": "2026-12-04T05:47:57.783Z",
         "lastError": null,
-        "count": 49
+        "count": 39
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-03T04:44:08.504Z",
+        "lastOk": "2026-12-04T05:47:57.784Z",
         "lastError": null,
         "count": 0
       }
