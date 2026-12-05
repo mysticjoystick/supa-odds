@@ -11,10 +11,13 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "startsIn": "12/5/2026, 12:30:00 PM",
       "commenceISO": "2026-12-05T12:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "minute": "37'",
       "prices": {
         "DraftKings": {
           "h": 3.35,
@@ -54,25 +57,25 @@
       },
       "newsItems": [
         {
-          "headline": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
-          "description": "Xabi Alonso dismissed as \"paper talk\" any suggestion that his job could be under threat if Wednesday's win over Crystal Palace fails to spark an upturn in form.",
-          "published": "2026-12-04T16:01:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755508_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
         },
         {
-          "headline": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-          "description": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
-          "published": "2026-12-04T17:43:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         }
       ]
     },
@@ -93,15 +96,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.37,
-          "a": 8,
+          "h": 1.38,
+          "a": 8.5,
           "d": 5
         }
       },
       "fair": {
-        "h": 1.45,
-        "d": 5.27,
-        "a": 8.44
+        "h": 1.44,
+        "d": 5.21,
+        "a": 8.86
       },
       "open": {
         "h": 1.43,
@@ -110,7 +113,7 @@
       },
       "movement": [
         1.43,
-        1.37
+        1.38
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -119,36 +122,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.65,
+          "o": 1.69,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.25,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.73
+        "fairOver": 1.77
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-          "description": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
-          "published": "2026-12-04T17:43:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         },
         {
-          "headline": "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash",
-          "description": "Arteta shares his frustration with Arsenal's run of four straight draws in all competitions as they prepare for the North London Derby with Tottenham in the Premier League.",
-          "published": "2026-12-04T16:23:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash"
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
         }
       ]
     },
@@ -170,14 +173,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.67,
-          "a": 4.9,
-          "d": 4.2
+          "a": 5,
+          "d": 4.1
         }
       },
       "fair": {
         "h": 1.74,
-        "d": 4.37,
-        "a": 5.1
+        "d": 4.28,
+        "a": 5.21
       },
       "open": {
         "h": 1.63,
@@ -195,36 +198,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.69
+        "fairOver": 1.71
       },
       "newsItems": [
         {
-          "headline": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
-          "description": "Xabi Alonso dismissed as \"paper talk\" any suggestion that his job could be under threat if Wednesday's win over Crystal Palace fails to spark an upturn in form.",
-          "published": "2026-12-04T16:01:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755508_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         },
         {
-          "headline": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-          "description": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
-          "published": "2026-12-04T17:43:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby"
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
         }
       ]
     },
@@ -245,15 +248,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.44,
+          "h": 1.47,
           "a": 7,
-          "d": 4.7
+          "d": 4.6
         }
       },
       "fair": {
-        "h": 1.51,
-        "d": 4.94,
-        "a": 7.35
+        "h": 1.53,
+        "d": 4.79,
+        "a": 7.28
       },
       "open": {
         "h": 1.53,
@@ -262,7 +265,7 @@
       },
       "movement": [
         1.53,
-        1.44
+        1.47
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -271,36 +274,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.69,
+          "o": 1.71,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.2,
+          "o": 2.15,
           "b": "DraftKings"
         },
-        "fairOver": 1.77
+        "fairOver": 1.8
       },
       "newsItems": [
         {
-          "headline": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
-          "description": "Mauricio Pochettino suggested Manchester United skipper Bruno Fernandes needs to improve his \"manners\" after nearly getting himself into trouble with officials this week.",
-          "published": "2026-12-04T15:46:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-          "description": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-          "published": "2026-12-04T14:51:32Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         },
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
         }
       ]
     },
@@ -321,15 +324,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.57,
-          "a": 5.25,
-          "d": 4.6
+          "h": 1.59,
+          "a": 5,
+          "d": 4.5
         }
       },
       "fair": {
-        "h": 1.64,
-        "d": 4.81,
-        "a": 5.49
+        "h": 1.67,
+        "d": 4.73,
+        "a": 5.26
       },
       "open": {
         "h": 1.48,
@@ -338,7 +341,7 @@
       },
       "movement": [
         1.48,
-        1.57
+        1.59
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -347,36 +350,36 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.15,
+          "o": 2.2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.69,
+          "o": 1.67,
           "b": "DraftKings"
         },
-        "fairOver": 2.27
+        "fairOver": 2.32
       },
       "newsItems": [
         {
-          "headline": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
-          "description": "Mauricio Pochettino suggested Manchester United skipper Bruno Fernandes needs to improve his \"manners\" after nearly getting himself into trouble with officials this week.",
-          "published": "2026-12-04T15:46:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-          "description": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-          "published": "2026-12-04T14:51:32Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         },
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
         }
       ]
     },
@@ -397,15 +400,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3,
-          "a": 2.4,
-          "d": 3.4
+          "h": 3.2,
+          "a": 2.3,
+          "d": 3.35
         }
       },
       "fair": {
-        "h": 3.13,
-        "d": 3.55,
-        "a": 2.51
+        "h": 3.35,
+        "d": 3.5,
+        "a": 2.41
       },
       "open": {
         "h": 2.9,
@@ -414,7 +417,7 @@
       },
       "movement": [
         2.9,
-        3
+        3.2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -423,36 +426,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.83,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 2.11
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
         },
         {
-          "headline": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-          "description": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
-          "published": "2026-12-04T17:43:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby"
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
         },
         {
-          "headline": "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash",
-          "description": "Arteta shares his frustration with Arsenal's run of four straight draws in all competitions as they prepare for the North London Derby with Tottenham in the Premier League.",
-          "published": "2026-12-04T16:23:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash"
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
         }
       ]
     },
@@ -473,15 +476,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.25,
-          "a": 2.05,
-          "d": 3.95
+          "h": 3.4,
+          "a": 2,
+          "d": 3.9
         }
       },
       "fair": {
-        "h": 3.41,
-        "d": 4.14,
-        "a": 2.15
+        "h": 3.57,
+        "d": 4.1,
+        "a": 2.1
       },
       "open": {
         "h": 3.45,
@@ -490,7 +493,86 @@
       },
       "movement": [
         3.45,
-        3.25
+        3.4
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.25,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.65,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.36
+      },
+      "newsItems": [
+        {
+          "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
+          "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
+          "published": "2026-12-05T12:49:28Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755838_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united"
+        },
+        {
+          "headline": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
+          "description": "Manchester United fans have staged a second protest at the club's Carrington training base, sources have told ESPN, in an apparent attempt to disrupt Saturday's Premier League fixture against Coventry.",
+          "published": "2026-12-05T12:50:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755833_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
+        },
+        {
+          "headline": "Newcastle captain Dan Burn signs one-year contract extension",
+          "description": "Dan Burn has signed a contract extension with Newcastle until the summer of 2028.",
+          "published": "2026-12-05T12:17:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755826_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50691283/dan-burn-contract-newcastle-united-premier-league"
+        }
+      ]
+    },
+    {
+      "id": "esp-401882780",
+      "leagueId": "laliga",
+      "home": "Racing Santander",
+      "away": "Deportivo",
+      "homeAbbr": "RAC",
+      "awayAbbr": "DEP",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+      "startsIn": "12/5/2026, 1:00:00 PM",
+      "commenceISO": "2026-12-05T13:00Z",
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "minute": "6'",
+      "prices": {
+        "DraftKings": {
+          "h": 2.35,
+          "a": 2.85,
+          "d": 3.65
+        }
+      },
+      "fair": {
+        "h": 2.47,
+        "d": 3.83,
+        "a": 2.99
+      },
+      "open": {
+        "h": 2.35,
+        "d": 3.55,
+        "a": 2.8
+      },
+      "movement": [
+        2.35,
+        2.35
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -503,61 +585,11 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.61,
+          "o": 1.63,
           "b": "DraftKings"
         },
-        "fairOver": 2.43
+        "fairOver": 2.41
       },
-      "newsItems": [
-        {
-          "headline": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
-          "description": "Mauricio Pochettino suggested Manchester United skipper Bruno Fernandes needs to improve his \"manners\" after nearly getting himself into trouble with officials this week.",
-          "published": "2026-12-04T15:46:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino"
-        },
-        {
-          "headline": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-          "description": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-          "published": "2026-12-04T14:51:32Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
-        },
-        {
-          "headline": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-          "published": "2026-12-04T21:50:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
-        }
-      ]
-    },
-    {
-      "id": "esp-401882786",
-      "leagueId": "laliga",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "homeAbbr": "ALA",
-      "awayAbbr": "ESP",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T20:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
       "newsItems": [
         {
           "headline": "Alavés vs. Espanyol - Game Highlights",
@@ -579,6 +611,234 @@
           "published": "2026-12-04T11:41:47Z",
           "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031"
+        }
+      ]
+    },
+    {
+      "id": "esp-401882779",
+      "leagueId": "laliga",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "homeAbbr": "RAY",
+      "awayAbbr": "LEV",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+      "startsIn": "12/5/2026, 3:15:00 PM",
+      "commenceISO": "2026-12-05T15:15Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.8,
+          "a": 4.4,
+          "d": 3.85
+        }
+      },
+      "fair": {
+        "h": 1.88,
+        "d": 4.01,
+        "a": 4.59
+      },
+      "open": {
+        "h": 1.8,
+        "d": 3.75,
+        "a": 4
+      },
+      "movement": [
+        1.8,
+        1.8
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.67,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.76
+      },
+      "newsItems": [
+        {
+          "headline": "Alavés vs. Espanyol - Game Highlights",
+          "description": "Watch the Game Highlights from Alavés vs. Espanyol, 12/05/2026",
+          "published": "2026-12-04T22:19:53Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/3da93e9b-9d77-4c29-849e-74ddcdcab420/3da93e9b-9d77-4c29-849e-74ddcdcab420.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights"
+        },
+        {
+          "headline": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+          "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
+          "published": "2026-12-04T13:55:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga"
+        },
+        {
+          "headline": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
+          "description": "Real Madrid captain Federico Valverde has agreed a new contract which will run until 2031, the club confirmed on Friday.",
+          "published": "2026-12-04T11:41:47Z",
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031"
+        }
+      ]
+    },
+    {
+      "id": "esp-401882777",
+      "leagueId": "laliga",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "homeAbbr": "VIL",
+      "awayAbbr": "RSO",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+      "startsIn": "12/5/2026, 5:30:00 PM",
+      "commenceISO": "2026-12-05T17:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.05,
+          "a": 3.25,
+          "d": 4
+        }
+      },
+      "fair": {
+        "h": 2.14,
+        "d": 4.18,
+        "a": 3.4
+      },
+      "open": {
+        "h": 1.71,
+        "d": 4.3,
+        "a": 4
+      },
+      "movement": [
+        1.71,
+        2.05
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.11
+      },
+      "newsItems": [
+        {
+          "headline": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
+          "description": "Real Madrid captain Federico Valverde has agreed a new contract which will run until 2031, the club confirmed on Friday.",
+          "published": "2026-12-04T11:41:47Z",
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031"
+        },
+        {
+          "headline": "Alavés vs. Espanyol - Game Highlights",
+          "description": "Watch the Game Highlights from Alavés vs. Espanyol, 12/05/2026",
+          "published": "2026-12-04T22:19:53Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/3da93e9b-9d77-4c29-849e-74ddcdcab420/3da93e9b-9d77-4c29-849e-74ddcdcab420.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights"
+        },
+        {
+          "headline": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+          "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
+          "published": "2026-12-04T13:55:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga"
+        }
+      ]
+    },
+    {
+      "id": "esp-401882783",
+      "leagueId": "laliga",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "homeAbbr": "BAR",
+      "awayAbbr": "CEL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+      "startsIn": "12/5/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-05T20:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.19,
+          "a": 13,
+          "d": 7.5
+        }
+      },
+      "fair": {
+        "h": 1.25,
+        "d": 7.88,
+        "a": 13.66
+      },
+      "open": {
+        "h": 1.09,
+        "d": 11,
+        "a": 16
+      },
+      "movement": [
+        1.09,
+        1.19
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.04
+      },
+      "newsItems": [
+        {
+          "headline": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+          "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
+          "published": "2026-12-04T13:55:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga"
+        },
+        {
+          "headline": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+          "description": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
+          "published": "2026-12-03T14:35:38Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754727_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january"
+        },
+        {
+          "headline": "Alavés vs. Espanyol - Game Highlights",
+          "description": "Watch the Game Highlights from Alavés vs. Espanyol, 12/05/2026",
+          "published": "2026-12-04T22:19:53Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/3da93e9b-9d77-4c29-849e-74ddcdcab420/3da93e9b-9d77-4c29-849e-74ddcdcab420.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights"
         }
       ]
     },
@@ -610,25 +870,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "description": "— Aaron Wiggins scored all 18 of his points in the fourth quarter to lead the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the quarterfinals of the NBA Cup on Friday night.",
-          "published": "2026-12-05T03:00:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909450.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909450"
-        },
-        {
-          "headline": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
-          "description": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
-          "published": "2026-12-05T02:47:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8e5fad63-730b-4ce6-b77d-b79cb4a294b3/8e5fad63-730b-4ce6-b77d-b79cb4a294b3.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50688783/game-highlights"
+          "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+          "description": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+          "published": "2026-12-05T08:02:53Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
         },
         {
           "headline": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
           "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-          "published": "2026-12-05T03:11:59Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755762_608x342_16-9.jpg",
+          "published": "2026-12-05T07:12:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755792_608x342_16-9.jpg",
           "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+        },
+        {
+          "headline": "Nuggets face the Kings on 3-game slide",
+          "description": "Sacramento Kings (2-19, 15th in the Western Conference) vs. Denver Nuggets (11-9, seventh in the Western Conference)",
+          "published": "2026-12-05T07:04:39Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937102.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937102"
         }
       ]
     },
@@ -641,15 +901,15 @@
       "awayAbbr": "SA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "startsIn": "12/5/2026, 2:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-05T02:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 46,
-        "away": 60
+        "home": 122,
+        "away": 129
       },
-      "minute": "1:40",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -660,25 +920,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "description": "— Aaron Wiggins scored all 18 of his points in the fourth quarter to lead the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the quarterfinals of the NBA Cup on Friday night.",
-          "published": "2026-12-05T03:00:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909450.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909450"
+          "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+          "description": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+          "published": "2026-12-05T08:02:53Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
         },
         {
           "headline": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
           "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-          "published": "2026-12-05T03:11:59Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755762_608x342_16-9.jpg",
+          "published": "2026-12-05T07:12:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755792_608x342_16-9.jpg",
           "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
         },
         {
-          "headline": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
-          "description": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
-          "published": "2026-12-05T02:47:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8e5fad63-730b-4ce6-b77d-b79cb4a294b3/8e5fad63-730b-4ce6-b77d-b79cb4a294b3.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50688783/game-highlights"
+          "headline": "Nuggets face the Kings on 3-game slide",
+          "description": "Sacramento Kings (2-19, 15th in the Western Conference) vs. Denver Nuggets (11-9, seventh in the Western Conference)",
+          "published": "2026-12-05T07:04:39Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937102.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937102"
         }
       ]
     },
@@ -710,25 +970,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
-          "description": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to ",
-          "published": "2026-12-04T23:44:06Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755670_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -748,7 +1008,7 @@
       "score": null,
       "minute": null,
       "prices": {
-        "DraftKings": {
+        "Draft Kings": {
           "h": 3.54,
           "a": 1.32
         }
@@ -767,7 +1027,7 @@
         2.54,
         3.54
       ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
@@ -775,35 +1035,35 @@
         "line": 53.5,
         "over": {
           "o": 1.88,
-          "b": "DraftKings"
+          "b": "Draft Kings"
         },
         "under": {
           "o": 1.94,
-          "b": "DraftKings"
+          "b": "Draft Kings"
         },
         "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -824,14 +1084,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.59,
-          "a": 2.42
+          "h": 1.61,
+          "a": 2.39
         }
       },
       "fair": {
-        "h": 1.66,
+        "h": 1.67,
         "d": null,
-        "a": 2.52
+        "a": 2.48
       },
       "open": {
         "h": 1.7,
@@ -840,7 +1100,7 @@
       },
       "movement": [
         1.7,
-        1.59
+        1.61
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -849,36 +1109,36 @@
       "totals": {
         "line": 43.5,
         "over": {
-          "o": 1.89,
+          "o": 1.92,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.93,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 2.01
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -899,14 +1159,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.74,
-          "a": 1.29
+          "h": 3.84,
+          "a": 1.28
         }
       },
       "fair": {
-        "h": 3.9,
+        "h": 4,
         "d": null,
-        "a": 1.34
+        "a": 1.33
       },
       "open": {
         "h": 2.8,
@@ -915,7 +1175,7 @@
       },
       "movement": [
         2.8,
-        3.74
+        3.84
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -924,36 +1184,36 @@
       "totals": {
         "line": 40.5,
         "over": {
-          "o": 1.87,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.96,
+          "o": 1.92,
           "b": "DraftKings"
         },
-        "fairOver": 1.95
+        "fairOver": 1.99
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+          "description": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+          "published": "2026-12-05T11:00:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753161_2_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         }
       ]
     },
@@ -1010,25 +1270,25 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1049,12 +1309,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.26,
+          "h": 3.25,
           "a": 1.36
         }
       },
       "fair": {
-        "h": 3.4,
+        "h": 3.39,
         "d": null,
         "a": 1.42
       },
@@ -1065,7 +1325,7 @@
       },
       "movement": [
         2.9,
-        3.26
+        3.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1085,25 +1345,25 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1124,12 +1384,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.43,
+          "h": 3.45,
           "a": 1.33
         }
       },
       "fair": {
-        "h": 3.58,
+        "h": 3.59,
         "d": null,
         "a": 1.39
       },
@@ -1140,45 +1400,45 @@
       },
       "movement": [
         2.36,
-        3.43
+        3.45
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 45.5,
+        "line": 46.5,
         "over": {
-          "o": 1.94,
+          "o": 1.95,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 2.03
+        "fairOver": 2.04
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-          "description": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as ques",
-          "published": "2026-12-04T22:13:30Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755659_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1200,13 +1460,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.33,
-          "a": 3.44
+          "a": 3.47
         }
       },
       "fair": {
-        "h": 1.39,
+        "h": 1.38,
         "d": null,
-        "a": 3.59
+        "a": 3.61
       },
       "open": {
         "h": 2.05,
@@ -1235,25 +1495,25 @@
       },
       "newsItems": [
         {
-          "headline": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
-          "description": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to ",
-          "published": "2026-12-04T23:44:06Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755670_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1310,25 +1570,25 @@
       },
       "newsItems": [
         {
-          "headline": "Dolphins DE Chop Robinson hits stride in third year",
-          "description": "Great practice habits, dedication to his game have brought Chop Robinson to verge of stardom.",
-          "published": "2026-12-04T22:17:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755306_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50679283/dolphins-chop-robinson-improvement-pass-rusher"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1385,25 +1645,25 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1460,25 +1720,25 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1499,14 +1759,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.07,
+          "h": 4.97,
           "a": 1.19
         }
       },
       "fair": {
-        "h": 5.26,
+        "h": 5.18,
         "d": null,
-        "a": 1.23
+        "a": 1.24
       },
       "open": {
         "h": 1.87,
@@ -1515,7 +1775,7 @@
       },
       "movement": [
         1.87,
-        5.07
+        4.97
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1535,25 +1795,25 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+          "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+          "published": "2026-12-05T11:00:02Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755513_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         }
       ]
     },
@@ -1574,14 +1834,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.12,
+          "h": 2.11,
           "a": 1.77
         }
       },
       "fair": {
-        "h": 2.2,
+        "h": 2.19,
         "d": null,
-        "a": 1.83
+        "a": 1.84
       },
       "open": {
         "h": 1.98,
@@ -1590,7 +1850,7 @@
       },
       "movement": [
         1.98,
-        2.12
+        2.11
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1599,36 +1859,36 @@
       "totals": {
         "line": 36.5,
         "over": {
-          "o": 1.85,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.99,
+          "o": 1.94,
           "b": "DraftKings"
         },
-        "fairOver": 1.93
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
@@ -1649,14 +1909,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.34,
-          "a": 3.4
+          "h": 1.35,
+          "a": 3.36
         }
       },
       "fair": {
-        "h": 1.39,
+        "h": 1.4,
         "d": null,
-        "a": 3.54
+        "a": 3.49
       },
       "open": {
         "h": 1.44,
@@ -1665,7 +1925,7 @@
       },
       "movement": [
         1.44,
-        1.34
+        1.35
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1685,54 +1945,156 @@
       },
       "newsItems": [
         {
-          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-          "published": "2026-12-05T00:22:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
         },
         {
-          "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-05T02:23:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-          "published": "2026-12-04T22:52:38Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755062_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats"
         }
       ]
     },
     {
-      "id": "esp-401874984",
+      "id": "esp-401874975",
       "leagueId": "seriea",
-      "home": "Bologna",
-      "away": "AS Roma",
-      "homeAbbr": "BOL",
-      "awayAbbr": "ROMA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T19:45Z",
+      "home": "Monza",
+      "away": "Como",
+      "homeAbbr": "MON",
+      "awayAbbr": "COMO",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "startsIn": "12/5/2026, 2:00:00 PM",
+      "commenceISO": "2026-12-05T14:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 6.5,
+          "a": 1.43,
+          "d": 4.5
+        }
+      },
+      "fair": {
+        "h": 6.99,
+        "d": 4.84,
+        "a": 1.54
+      },
+      "open": {
+        "h": 5.75,
+        "d": 4.1,
+        "a": 1.45
+      },
+      "movement": [
+        5.75,
+        6.5
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.25,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.65,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.36
+      },
+      "newsItems": [
+        {
+          "headline": "Fàbregas on Spain election comments: No intention to get into political debate",
+          "description": "Como head coach Cesc Fàbregas has said that his intention was not to get into a \"political debate\" after being criticised for remarks that appeared to reference the national election in Spain on Sunday.",
+          "published": "2026-12-01T13:24:14Z",
+          "image": "https://a.espncdn.com/photo/2025/0604/r1502409_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50653226/cesc-fabregas-spain-election-pp-vox-como-barcelona"
+        },
+        {
+          "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+          "description": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+          "published": "2026-12-03T21:48:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
+        },
+        {
+          "headline": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
+          "description": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest.",
+          "published": "2026-12-02T23:03:05Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754748_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha"
+        }
+      ]
+    },
+    {
+      "id": "esp-401875023",
+      "leagueId": "seriea",
+      "home": "Frosinone",
+      "away": "Internazionale",
+      "homeAbbr": "FRO",
+      "awayAbbr": "INT",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "startsIn": "12/5/2026, 5:00:00 PM",
+      "commenceISO": "2026-12-05T17:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 5,
+          "a": 1.49,
+          "d": 4.8
+        }
+      },
+      "fair": {
+        "h": 5.4,
+        "d": 5.18,
+        "a": 1.61
+      },
+      "open": {
+        "h": 5.25,
+        "d": 5,
+        "a": 1.39
+      },
+      "movement": [
+        5.25,
+        5
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.67,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.76
+      },
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
@@ -1758,32 +2120,217 @@
       ]
     },
     {
-      "id": "esp-401884718",
-      "leagueId": "bundes",
-      "home": "Bayern Munich",
-      "away": "SC Paderborn 07",
-      "homeAbbr": "MUN",
-      "awayAbbr": "SCP",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T19:30Z",
+      "id": "esp-401874788",
+      "leagueId": "seriea",
+      "home": "Napoli",
+      "away": "Lecce",
+      "homeAbbr": "NAP",
+      "awayAbbr": "LEC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+      "startsIn": "12/5/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-05T19:45Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.32,
+          "a": 7.5,
+          "d": 5.25
+        }
+      },
+      "fair": {
+        "h": 1.43,
+        "d": 5.68,
+        "a": 8.11
+      },
+      "open": {
+        "h": 1.32,
+        "d": 4.8,
+        "a": 7
+      },
+      "movement": [
+        1.32,
+        1.32
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.15,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.27
+      },
       "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+          "description": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+          "published": "2026-12-03T21:48:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
+        },
+        {
+          "headline": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
+          "description": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest.",
+          "published": "2026-12-02T23:03:05Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754748_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha"
+        },
+        {
+          "headline": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "published": "2026-12-02T09:12:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884712",
+      "leagueId": "bundes",
+      "home": "1. FC Union Berlin",
+      "away": "Hamburg SV",
+      "homeAbbr": "FCU",
+      "awayAbbr": "HSV",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+      "startsIn": "12/5/2026, 2:30:00 PM",
+      "commenceISO": "2026-12-05T14:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.4,
+          "a": 2.8,
+          "d": 3.25
+        }
+      },
+      "fair": {
+        "h": 2.6,
+        "d": 3.51,
+        "a": 3.03
+      },
+      "open": {
+        "h": 2.45,
+        "d": 3.3,
+        "a": 2.6
+      },
+      "movement": [
+        2.45,
+        2.4
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.83,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.94
+      },
+      "newsItems": [
+        {
+          "headline": "Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern",
+          "description": "Bayern Munich goalkeeper Jonas Urbig suffered bruising to his skull in the team's German Cup win over Hertha Berlin, the club said on Wednesday.",
+          "published": "2026-12-02T17:52:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754373_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+        },
+        {
+          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "published": "2026-12-04T23:31:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884716",
+      "leagueId": "bundes",
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "homeAbbr": "B04",
+      "awayAbbr": "BMG",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+      "startsIn": "12/5/2026, 2:30:00 PM",
+      "commenceISO": "2026-12-05T14:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.32,
+          "a": 7,
+          "d": 5.5
+        }
+      },
+      "fair": {
+        "h": 1.43,
+        "d": 5.95,
+        "a": 7.58
+      },
+      "open": {
+        "h": 1.26,
+        "d": 5.75,
+        "a": 7.5
+      },
+      "movement": [
+        1.26,
+        1.32
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.77,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.89
+      },
+      "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+        },
         {
           "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
           "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
@@ -1797,13 +2344,310 @@
           "published": "2026-12-04T22:56:01Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884713",
+      "leagueId": "bundes",
+      "home": "FC Augsburg",
+      "away": "FC Cologne",
+      "homeAbbr": "FCA",
+      "awayAbbr": "KOE",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+      "startsIn": "12/5/2026, 2:30:00 PM",
+      "commenceISO": "2026-12-05T14:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.91,
+          "a": 3.35,
+          "d": 3.85
+        }
+      },
+      "fair": {
+        "h": 2.07,
+        "d": 4.16,
+        "a": 3.62
+      },
+      "open": {
+        "h": 2.05,
+        "d": 3.85,
+        "a": 2.8
+      },
+      "movement": [
+        2.05,
+        1.91
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.15,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.27
+      },
+      "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
         },
         {
-          "headline": "Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern",
-          "description": "Bayern Munich goalkeeper Jonas Urbig suffered bruising to his skull in the team's German Cup win over Hertha Berlin, the club said on Wednesday.",
-          "published": "2026-12-02T17:52:04Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/r1754373_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup"
+          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "published": "2026-12-04T23:31:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+        },
+        {
+          "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
+          "published": "2026-12-04T22:56:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884717",
+      "leagueId": "bundes",
+      "home": "RB Leipzig",
+      "away": "Mainz",
+      "homeAbbr": "RBL",
+      "awayAbbr": "M05",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "startsIn": "12/5/2026, 2:30:00 PM",
+      "commenceISO": "2026-12-05T14:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.51,
+          "a": 5,
+          "d": 4.5
+        }
+      },
+      "fair": {
+        "h": 1.64,
+        "d": 4.88,
+        "a": 5.42
+      },
+      "open": {
+        "h": 1.53,
+        "d": 4.4,
+        "a": 4.5
+      },
+      "movement": [
+        1.53,
+        1.51
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.02
+      },
+      "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+        },
+        {
+          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "published": "2026-12-04T23:31:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+        },
+        {
+          "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
+          "published": "2026-12-04T22:56:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884715",
+      "leagueId": "bundes",
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "homeAbbr": "SCF",
+      "awayAbbr": "TSG",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+      "startsIn": "12/5/2026, 2:30:00 PM",
+      "commenceISO": "2026-12-05T14:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.74,
+          "a": 3.95,
+          "d": 3.9
+        }
+      },
+      "fair": {
+        "h": 1.89,
+        "d": 4.23,
+        "a": 4.28
+      },
+      "open": {
+        "h": 2.05,
+        "d": 3.65,
+        "a": 2.95
+      },
+      "movement": [
+        2.05,
+        1.74
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.3,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.63,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.41
+      },
+      "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+        },
+        {
+          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "published": "2026-12-04T23:31:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+        },
+        {
+          "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
+          "published": "2026-12-04T22:56:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
+        }
+      ]
+    },
+    {
+      "id": "esp-401884714",
+      "leagueId": "bundes",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "homeAbbr": "SGE",
+      "awayAbbr": "SVW",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+      "startsIn": "12/5/2026, 5:30:00 PM",
+      "commenceISO": "2026-12-05T17:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.05,
+          "a": 3.05,
+          "d": 3.8
+        }
+      },
+      "fair": {
+        "h": 2.21,
+        "d": 4.1,
+        "a": 3.29
+      },
+      "open": {
+        "h": 2,
+        "d": 3.75,
+        "a": 2.95
+      },
+      "movement": [
+        2,
+        2.05
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.74,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.21
+      },
+      "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "published": "2026-12-05T09:44:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+        },
+        {
+          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "published": "2026-12-04T23:31:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+        },
+        {
+          "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
+          "published": "2026-12-04T22:56:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
         }
       ]
     },
@@ -2492,31 +3336,57 @@
       ]
     },
     {
-      "id": "esp-401876378",
+      "id": "esp-401876384",
       "leagueId": "ligue1",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "homeAbbr": "TOU",
-      "awayAbbr": "PSG",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T19:45Z",
+      "home": "Lille",
+      "away": "AJ Auxerre",
+      "homeAbbr": "LILL",
+      "awayAbbr": "AUX",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "startsIn": "12/5/2026, 4:15:00 PM",
+      "commenceISO": "2026-12-05T16:15Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.42,
+          "a": 8,
+          "d": 4.7
+        }
+      },
+      "fair": {
+        "h": 1.48,
+        "d": 4.9,
+        "a": 8.34
+      },
+      "open": {
+        "h": 1.5,
+        "d": 4.2,
+        "a": 6
+      },
+      "movement": [
+        1.5,
+        1.42
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.74,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.05,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.85
+      },
       "newsItems": [
         {
           "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
@@ -2542,31 +3412,905 @@
       ]
     },
     {
-      "id": "esp-401880116",
-      "leagueId": "championship",
-      "home": "Sheffield United",
-      "away": "West Ham United",
-      "homeAbbr": "SHU",
-      "awayAbbr": "WHU",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T20:00Z",
+      "id": "esp-401876382",
+      "leagueId": "ligue1",
+      "home": "AS Monaco",
+      "away": "Angers",
+      "homeAbbr": "MON",
+      "awayAbbr": "ANG",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "startsIn": "12/5/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-05T19:45Z",
       "live": false,
-      "status": "final",
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.27,
+          "a": 11,
+          "d": 6
+        }
+      },
+      "fair": {
+        "h": 1.33,
+        "d": 6.27,
+        "a": 11.49
+      },
+      "open": {
+        "h": 1.29,
+        "d": 5.5,
+        "a": 8.5
+      },
+      "movement": [
+        1.29,
+        1.27
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.56,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.4,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.65
+      },
+      "newsItems": [
+        {
+          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
+          "published": "2026-12-05T00:38:51Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+        },
+        {
+          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
+          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
+          "published": "2026-12-03T23:41:29Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
+        },
+        {
+          "headline": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "published": "2026-12-02T09:12:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+        }
+      ]
+    },
+    {
+      "id": "esp-401876385",
+      "leagueId": "ligue1",
+      "home": "Lens",
+      "away": "Le Havre AC",
+      "homeAbbr": "RCL",
+      "awayAbbr": "HAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "startsIn": "12/5/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-05T19:45Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.34,
+          "a": 8.5,
+          "d": 5.5
+        }
+      },
+      "fair": {
+        "h": 1.4,
+        "d": 5.75,
+        "a": 8.89
+      },
+      "open": {
+        "h": 1.44,
+        "d": 4.7,
+        "a": 6
+      },
+      "movement": [
+        1.44,
+        1.34
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.25,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.63,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.38
+      },
+      "newsItems": [
+        {
+          "headline": "Lens striker scores five goals in away game, matching Cristiano Ronaldo feat",
+          "description": "Lens striker Abdallah Sima became the first player in Europe's top five leagues to score five goals in an away match since Cristiano Ronaldo did it in 2015.",
+          "published": "2026-11-29T15:31:44Z",
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752937_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+        },
+        {
+          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
+          "published": "2026-12-05T00:38:51Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+        },
+        {
+          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
+          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
+          "published": "2026-12-03T23:41:29Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
+        }
+      ]
+    },
+    {
+      "id": "esp-401876381",
+      "leagueId": "ligue1",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "homeAbbr": "PAR",
+      "awayAbbr": "MNS",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "startsIn": "12/5/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-05T19:45Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.48,
+          "a": 6.5,
+          "d": 4.7
+        }
+      },
+      "fair": {
+        "h": 1.54,
+        "d": 4.9,
+        "a": 6.77
+      },
+      "open": {
+        "h": 1.43,
+        "d": 4.6,
+        "a": 6.5
+      },
+      "movement": [
+        1.43,
+        1.48
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.61,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.3,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.7
+      },
+      "newsItems": [
+        {
+          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
+          "published": "2026-12-05T00:38:51Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+        },
+        {
+          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
+          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
+          "published": "2026-12-03T23:41:29Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
+        },
+        {
+          "headline": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "published": "2026-12-02T09:12:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+        }
+      ]
+    },
+    {
+      "id": "esp-401876379",
+      "leagueId": "ligue1",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "homeAbbr": "STR",
+      "awayAbbr": "LOR",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "startsIn": "12/5/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-05T19:45Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.1,
+          "a": 3.55,
+          "d": 3.45
+        }
+      },
+      "fair": {
+        "h": 2.2,
+        "d": 3.61,
+        "a": 3.72
+      },
+      "open": {
+        "h": 2.05,
+        "d": 3.3,
+        "a": 3.6
+      },
+      "movement": [
+        2.05,
+        2.1
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.11
+      },
+      "newsItems": [
+        {
+          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
+          "published": "2026-12-05T00:38:51Z",
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+        },
+        {
+          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
+          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
+          "published": "2026-12-03T23:41:29Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
+        },
+        {
+          "headline": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "published": "2026-12-02T09:12:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880124",
+      "leagueId": "championship",
+      "home": "Bolton Wanderers",
+      "away": "Blackburn Rovers",
+      "homeAbbr": "BOL",
+      "awayAbbr": "BLK",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "startsIn": "12/5/2026, 12:30:00 PM",
+      "commenceISO": "2026-12-05T12:30Z",
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "minute": "35'",
+      "prices": {
+        "DraftKings": {
+          "h": 2.2,
+          "a": 3.2,
+          "d": 3.6
+        }
+      },
+      "fair": {
+        "h": 2.3,
+        "d": 3.76,
+        "a": 3.34
+      },
+      "open": {
+        "h": 2.3,
+        "d": 3.5,
+        "a": 2.9
+      },
+      "movement": [
+        2.3,
+        2.2
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.15,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.79
+      },
+      "newsItems": [
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880123",
+      "leagueId": "championship",
+      "home": "Bristol City",
+      "away": "Swansea City",
+      "homeAbbr": "BRC",
+      "awayAbbr": "SWA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "startsIn": "12/5/2026, 12:30:00 PM",
+      "commenceISO": "2026-12-05T12:30Z",
+      "live": true,
+      "status": "inplay",
       "score": {
         "home": 1,
         "away": 1
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "minute": "37'",
+      "prices": {
+        "DraftKings": {
+          "h": 2.7,
+          "a": 2.55,
+          "d": 3.45
+        }
+      },
+      "fair": {
+        "h": 2.84,
+        "d": 3.63,
+        "a": 2.68
+      },
+      "open": {
+        "h": 2.4,
+        "d": 3.4,
+        "a": 2.8
+      },
+      "movement": [
+        2.4,
+        2.7
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.02
+      },
+      "newsItems": [
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880119",
+      "leagueId": "championship",
+      "home": "Middlesbrough",
+      "away": "Derby County",
+      "homeAbbr": "MID",
+      "awayAbbr": "DER",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+      "startsIn": "12/5/2026, 12:30:00 PM",
+      "commenceISO": "2026-12-05T12:30Z",
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "minute": "36'",
+      "prices": {
+        "DraftKings": {
+          "h": 1.28,
+          "a": 10,
+          "d": 6
+        }
+      },
+      "fair": {
+        "h": 1.34,
+        "d": 6.29,
+        "a": 10.48
+      },
+      "open": {
+        "h": 1.22,
+        "d": 6.5,
+        "a": 10.5
+      },
+      "movement": [
+        1.22,
+        1.28
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.2,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.67,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.32
+      },
+      "newsItems": [
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880114",
+      "leagueId": "championship",
+      "home": "Watford",
+      "away": "Millwall",
+      "homeAbbr": "WAT",
+      "awayAbbr": "MIL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "startsIn": "12/5/2026, 12:30:00 PM",
+      "commenceISO": "2026-12-05T12:30Z",
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "minute": "36'",
+      "prices": {
+        "DraftKings": {
+          "h": 3.15,
+          "a": 2.25,
+          "d": 3.5
+        }
+      },
+      "fair": {
+        "h": 3.3,
+        "d": 3.67,
+        "a": 2.36
+      },
+      "open": {
+        "h": 2.85,
+        "d": 3.4,
+        "a": 2.35
+      },
+      "movement": [
+        2.85,
+        3.15
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.9
+      },
+      "newsItems": [
+        {
+          "headline": "Burnley boss explains Jamie Vardy absence after wife blasts 'not true' claim",
+          "description": "Burnley head coach Fabio Celestini has explained Jamie Vardy's shock omission from the squad for Saturday's 1-0 win at Millwall.",
+          "published": "2026-11-28T19:16:26Z",
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752428_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50621306/jamie-vardy-burnley-millwall"
+        },
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880121",
+      "leagueId": "championship",
+      "home": "Cardiff City",
+      "away": "Lincoln City",
+      "homeAbbr": "CAR",
+      "awayAbbr": "LCN",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.77,
+          "a": 4,
+          "d": 4.3
+        }
+      },
+      "fair": {
+        "h": 1.85,
+        "d": 4.5,
+        "a": 4.19
+      },
+      "open": {
+        "h": 1.65,
+        "d": 4.4,
+        "a": 4.2
+      },
+      "movement": [
+        1.65,
+        1.77
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.25,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.65,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.36
+      },
+      "newsItems": [
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880120",
+      "leagueId": "championship",
+      "home": "Charlton Athletic",
+      "away": "Birmingham City",
+      "homeAbbr": "CHA",
+      "awayAbbr": "BIR",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 3.7,
+          "a": 2,
+          "d": 3.65
+        }
+      },
+      "fair": {
+        "h": 3.86,
+        "d": 3.81,
+        "a": 2.09
+      },
+      "open": {
+        "h": 3.8,
+        "d": 3.5,
+        "a": 1.91
+      },
+      "movement": [
+        3.8,
+        3.7
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.9
+      },
+      "newsItems": [
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880118",
+      "leagueId": "championship",
+      "home": "Norwich City",
+      "away": "Wrexham",
+      "homeAbbr": "NOR",
+      "awayAbbr": "WXM",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.77,
+          "a": 4.5,
+          "d": 3.9
+        }
+      },
+      "fair": {
+        "h": 1.85,
+        "d": 4.07,
+        "a": 4.7
+      },
+      "open": {
+        "h": 1.74,
+        "d": 3.75,
+        "a": 4.3
+      },
+      "movement": [
+        1.74,
+        1.77
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.9
+      },
+      "newsItems": [
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880117",
+      "leagueId": "championship",
+      "home": "Portsmouth",
+      "away": "West Bromwich Albion",
+      "homeAbbr": "POR",
+      "awayAbbr": "WBA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 3.6,
+          "a": 2.15,
+          "d": 3.35
+        }
+      },
+      "fair": {
+        "h": 3.75,
+        "d": 3.49,
+        "a": 2.24
+      },
+      "open": {
+        "h": 3.3,
+        "d": 3.2,
+        "a": 2.2
+      },
+      "movement": [
+        3.3,
+        3.6
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.71,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.23
+      },
       "newsItems": [
         {
           "headline": "Jarrod Bowen 'out for the foreseeable' future - West Ham boss Scott Parker",
@@ -2576,11 +4320,87 @@
           "url": "https://www.espn.com/soccer/story/_/id/50664920/jarrod-bowen-scott-parker-west-ham"
         },
         {
-          "headline": "Will Man United get relegated? What the data and history tell us",
-          "description": "Let's crunch the numbers on Man United's season to see if relegation out of the Premier League is as likely as it feels.",
-          "published": "2026-12-01T13:43:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753741_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics"
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        }
+      ]
+    },
+    {
+      "id": "esp-401880115",
+      "leagueId": "championship",
+      "home": "Stoke City",
+      "away": "Queens Park Rangers",
+      "homeAbbr": "STK",
+      "awayAbbr": "QPR",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.75,
+          "a": 2.8,
+          "d": 3
+        }
+      },
+      "fair": {
+        "h": 2.9,
+        "d": 3.16,
+        "a": 2.95
+      },
+      "open": {
+        "h": 2.5,
+        "d": 3.15,
+        "a": 2.85
+      },
+      "movement": [
+        2.5,
+        2.75
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.15,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.27
+      },
+      "newsItems": [
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        },
+        {
+          "headline": "Jarrod Bowen 'out for the foreseeable' future - West Ham boss Scott Parker",
+          "description": "West Ham United captain Jarrod Bowen will be out of action with a calf strain \"for the foreseeable,\" Scott Parker confirmed on Wednesday.",
+          "published": "2026-12-02T16:47:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754519_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50664920/jarrod-bowen-scott-parker-west-ham"
         },
         {
           "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
@@ -2592,38 +4412,140 @@
       ]
     },
     {
-      "id": "esp-401875522",
-      "leagueId": "eredivisie",
-      "home": "Telstar",
-      "away": "FC Groningen",
-      "homeAbbr": "TEL",
-      "awayAbbr": "GRO",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-04T19:00Z",
+      "id": "esp-401880113",
+      "leagueId": "championship",
+      "home": "Wolverhampton Wanderers",
+      "away": "Southampton",
+      "homeAbbr": "WOL",
+      "awayAbbr": "SOU",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+      "startsIn": "12/5/2026, 3:00:00 PM",
+      "commenceISO": "2026-12-05T15:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.74,
+          "a": 4.4,
+          "d": 4.1
+        }
+      },
+      "fair": {
+        "h": 1.82,
+        "d": 4.29,
+        "a": 4.6
+      },
+      "open": {
+        "h": 1.69,
+        "d": 3.9,
+        "a": 4.6
+      },
+      "movement": [
+        1.69,
+        1.74
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.71,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.81
+      },
       "newsItems": [
         {
-          "headline": "Goalkeeper Ronald Koeman Jr. scores twice to secure dramatic comeback point in Eredivisie",
-          "description": "Goalkeeper Ronald Koeman Jr, was on the scoresheet not once, but twice for Telstar in the Dutch Eredivisie on Sunday.",
-          "published": "2026-09-06T20:38:30Z",
-          "image": "https://a.espncdn.com/photo/2026/0906/r1712443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/49851757/goalkeeper-ronald-koeman-jr-scores-twice-secure-dramatic-comeback-point-eredivisie"
+          "headline": "Aaron Ramsdale paying to watch Southampton on TV after falling to fourth choice",
+          "description": "Southampton goalkeeper Aaron Ramsdale has revealed he is paying to watch the team's games on TV after falling to fourth choice in the pecking order.",
+          "published": "2026-12-02T17:46:22Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754546_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50665381/aaron-ramsdale-southampton-arsenal"
+        },
+        {
+          "headline": "Cardiff boss 'sick' and 'alarmed' over racist abuse towards Swansea's Ben Cabango",
+          "description": "Cardiff head coach Brian Barry-Murphy said the racist abuse directed towards Swansea defender Ben Cabango last weekend was \"sick\" and \"alarming.\"",
+          "published": "2026-12-03T23:14:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755289_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50679053/cardiff-swansea-ben-cabango-racist-abuse-efl"
+        },
+        {
+          "headline": "Wolverine vs. Deadpool? Hugh Jackman 'very close' to investing in Norwich City",
+          "description": "Hugh Jackman is \"very close\" to investing in Norwich City, the club's majority shareholder has revealed",
+          "published": "2026-12-03T11:44:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754985_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+        }
+      ]
+    },
+    {
+      "id": "esp-401875521",
+      "leagueId": "eredivisie",
+      "home": "Willem II",
+      "away": "Feyenoord Rotterdam",
+      "homeAbbr": "WIL",
+      "awayAbbr": "FEY",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "startsIn": "12/5/2026, 3:30:00 PM",
+      "commenceISO": "2026-12-05T15:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 11,
+          "a": 1.21,
+          "d": 7
+        }
+      },
+      "fair": {
+        "h": 11.66,
+        "d": 7.42,
+        "a": 1.28
+      },
+      "open": {
+        "h": 10,
+        "d": 7,
+        "a": 1.19
+      },
+      "movement": [
+        10,
+        11
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.8,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.08
+      },
+      "newsItems": [
+        {
+          "headline": "Man United loan teen striker Chido Obi to Dutch side Willem II",
+          "description": "Manchester United striker Chido Obi has joined Dutch side Willem II on a season-long loan deal",
+          "published": "2026-09-02T22:45:44Z",
+          "image": "https://a.espncdn.com/photo/2026/0902/r1710630_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49807577/man-united-chido-obi-loan-willem-ii"
         },
         {
           "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
@@ -2638,6 +4560,234 @@
           "published": "2026-11-06T20:11:10Z",
           "image": "https://a.espncdn.com/photo/2026/0904/r1711227_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/49812807/soccer-best-kits-2025-26-stylish-jerseys-probably-missed"
+        }
+      ]
+    },
+    {
+      "id": "esp-401875523",
+      "leagueId": "eredivisie",
+      "home": "Sparta Rotterdam",
+      "away": "NEC Nijmegen",
+      "homeAbbr": "SPA",
+      "awayAbbr": "NEC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+      "startsIn": "12/5/2026, 5:45:00 PM",
+      "commenceISO": "2026-12-05T17:45Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.9,
+          "a": 2.15,
+          "d": 4
+        }
+      },
+      "fair": {
+        "h": 3.07,
+        "d": 4.24,
+        "a": 2.28
+      },
+      "open": {
+        "h": 3.05,
+        "d": 3.7,
+        "a": 2.05
+      },
+      "movement": [
+        3.05,
+        2.9
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
+      "newsItems": [
+        {
+          "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
+          "description": "From Thanksgiving NFL showdowns, to Christmas Day NBA action, and Boxing Day football, ESPN Africa has the festive season covered with a packed line-up of live sport, on channels across the continent and Disney+ in SA.",
+          "published": "2026-11-23T08:34:45Z",
+          "image": "https://a.espncdn.com/photo/2025/1203/r1584273_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50571229/sport-espn-africa-festive-watch-dstv-disney+"
+        },
+        {
+          "headline": "Soccer's best 2026-27 kits: The most stylish jerseys you probably missed",
+          "description": "While the world's top clubs release their new kits on a wave of hype, there are many more who release absolutely banging jerseys that deserve to be seen.",
+          "published": "2026-11-06T20:11:10Z",
+          "image": "https://a.espncdn.com/photo/2026/0904/r1711227_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49812807/soccer-best-kits-2025-26-stylish-jerseys-probably-missed"
+        },
+        {
+          "headline": "Ricardo Pepi's injury in PSV match a concern for USMNT",
+          "description": "PSV Eindhoven striker Ricardo Pepi had to be substituted because of injury in the club's match on Sunday, giving the U.S. men's national team a possible selection headache.",
+          "published": "2026-09-20T13:45:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0920/r1719409_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49988715/ricardo-pepi-injury-psv-match-concern-usmnt"
+        }
+      ]
+    },
+    {
+      "id": "esp-401875527",
+      "leagueId": "eredivisie",
+      "home": "AZ Alkmaar",
+      "away": "PSV Eindhoven",
+      "homeAbbr": "AZ",
+      "awayAbbr": "PSV",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+      "startsIn": "12/5/2026, 7:00:00 PM",
+      "commenceISO": "2026-12-05T19:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.85,
+          "a": 2.2,
+          "d": 3.9
+        }
+      },
+      "fair": {
+        "h": 3.03,
+        "d": 4.14,
+        "a": 2.34
+      },
+      "open": {
+        "h": 2.75,
+        "d": 3.8,
+        "a": 2.2
+      },
+      "movement": [
+        2.75,
+        2.85
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.83,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.04
+      },
+      "newsItems": [
+        {
+          "headline": "Ricardo Pepi's injury in PSV match a concern for USMNT",
+          "description": "PSV Eindhoven striker Ricardo Pepi had to be substituted because of injury in the club's match on Sunday, giving the U.S. men's national team a possible selection headache.",
+          "published": "2026-09-20T13:45:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0920/r1719409_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49988715/ricardo-pepi-injury-psv-match-concern-usmnt"
+        },
+        {
+          "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
+          "description": "From Thanksgiving NFL showdowns, to Christmas Day NBA action, and Boxing Day football, ESPN Africa has the festive season covered with a packed line-up of live sport, on channels across the continent and Disney+ in SA.",
+          "published": "2026-11-23T08:34:45Z",
+          "image": "https://a.espncdn.com/photo/2025/1203/r1584273_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50571229/sport-espn-africa-festive-watch-dstv-disney+"
+        },
+        {
+          "headline": "Soccer's best 2026-27 kits: The most stylish jerseys you probably missed",
+          "description": "While the world's top clubs release their new kits on a wave of hype, there are many more who release absolutely banging jerseys that deserve to be seen.",
+          "published": "2026-11-06T20:11:10Z",
+          "image": "https://a.espncdn.com/photo/2026/0904/r1711227_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49812807/soccer-best-kits-2025-26-stylish-jerseys-probably-missed"
+        }
+      ]
+    },
+    {
+      "id": "esp-401875526",
+      "leagueId": "eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "PEC Zwolle",
+      "homeAbbr": "FOR",
+      "awayAbbr": "PEC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+      "startsIn": "12/5/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-05T20:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.35,
+          "a": 2.9,
+          "d": 3.5
+        }
+      },
+      "fair": {
+        "h": 2.48,
+        "d": 3.7,
+        "a": 3.06
+      },
+      "open": {
+        "h": 2.1,
+        "d": 3.55,
+        "a": 3.05
+      },
+      "movement": [
+        2.1,
+        2.35
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.69,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.8
+      },
+      "newsItems": [
+        {
+          "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
+          "description": "From Thanksgiving NFL showdowns, to Christmas Day NBA action, and Boxing Day football, ESPN Africa has the festive season covered with a packed line-up of live sport, on channels across the continent and Disney+ in SA.",
+          "published": "2026-11-23T08:34:45Z",
+          "image": "https://a.espncdn.com/photo/2025/1203/r1584273_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50571229/sport-espn-africa-festive-watch-dstv-disney+"
+        },
+        {
+          "headline": "Soccer's best 2026-27 kits: The most stylish jerseys you probably missed",
+          "description": "While the world's top clubs release their new kits on a wave of hype, there are many more who release absolutely banging jerseys that deserve to be seen.",
+          "published": "2026-11-06T20:11:10Z",
+          "image": "https://a.espncdn.com/photo/2026/0904/r1711227_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49812807/soccer-best-kits-2025-26-stylish-jerseys-probably-missed"
+        },
+        {
+          "headline": "Ricardo Pepi's injury in PSV match a concern for USMNT",
+          "description": "PSV Eindhoven striker Ricardo Pepi had to be substituted because of injury in the club's match on Sunday, giving the U.S. men's national team a possible selection headache.",
+          "published": "2026-09-20T13:45:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0920/r1719409_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/49988715/ricardo-pepi-injury-psv-match-concern-usmnt"
         }
       ]
     }
@@ -2732,28 +4882,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-05T03:45:33.107Z",
-  "generatedAt": "2026-12-05T03:45:33.107Z",
+  "updatedAt": "2026-12-05T13:06:41.624Z",
+  "generatedAt": "2026-12-05T13:06:41.624Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-05T03:45:33.107Z",
-    "scoresUpdatedAt": "2026-12-05T03:45:33.107Z",
+    "oddsUpdatedAt": "2026-12-05T13:06:41.624Z",
+    "scoresUpdatedAt": "2026-12-05T13:06:41.624Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 38
+      "real": 64
     },
-    "historyPoints": 6168,
+    "historyPoints": 6264,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-05T03:45:33.107Z",
+        "updatedAt": "2026-12-05T13:06:41.624Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -2795,15 +4945,19 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
+      },
+      "Draft Kings": {
+        "updatedAt": "2026-12-05T13:06:41.624Z",
+        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-05T03:45:33.858Z",
+        "lastOk": "2026-12-05T13:06:42.207Z",
         "lastError": null,
-        "count": 38
+        "count": 64
       },
       "sportybet": {
         "ok": false,
@@ -2815,21 +4969,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-05T03:45:41.703Z",
+        "lastOk": "2026-12-05T13:06:54.968Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-05T03:45:42.455Z",
+        "lastOk": "2026-12-05T13:06:55.621Z",
         "lastError": null,
-        "count": 38
+        "count": 64
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-05T03:45:42.456Z",
+        "lastOk": "2026-12-05T13:06:55.622Z",
         "lastError": null,
         "count": 0
       }
