@@ -9,70 +9,44 @@
       "awayAbbr": "FUL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "startsIn": "12/6/2026, 2:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T14:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.4,
-          "a": 3.15,
-          "d": 3.25
-        }
-      },
-      "fair": {
-        "h": 2.5,
-        "d": 3.39,
-        "a": 3.28
-      },
-      "open": {
-        "h": 2.3,
-        "d": 3.45,
-        "a": 3
-      },
-      "movement": [
-        2.3,
-        2.4
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.8,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.11
-      },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
-          "description": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transfer Talk has the latest.",
-          "published": "2026-12-06T09:57:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes"
+          "headline": "Did Tottenham deserve to win the North London derby?",
+          "description": "The ESPN FC crew debate whether they think Tottenham deserved to win the North London derby after drawing 1-1 vs. Arsenal in the Premier League.",
+          "published": "2026-12-06T19:16:59Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704964/did-tottenham-deserve-win-north-london-derby"
         },
         {
-          "headline": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
-          "description": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happened at his beloved Manchester United.",
-          "published": "2026-12-06T01:20:04Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756114_1295x729_16-9.png",
-          "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity"
+          "headline": "Sandro Tonali booking 'ridiculous' in north London derby - Gary Neville",
+          "description": "Only three players were booked during a fiery north London derby, but Tottenham midfielder Sandro Tonali's first-half yellow card was branded ridiculous by Gary Neville.",
+          "published": "2026-12-06T19:25:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756441_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704957/gary-neville-sandro-tonali-tottenham-arsenal"
         },
         {
-          "headline": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
-          "description": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
-          "published": "2026-12-06T01:06:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league"
+          "headline": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+          "description": "Tottenham are still winless in the North London derby since 2022 after Arsenal claimed a 1-1 draw on Sunday. Relive all the action with ESPN.",
+          "published": "2026-12-06T18:56:49Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756406_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
         }
       ]
     },
@@ -85,70 +59,44 @@
       "awayAbbr": "SUN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "startsIn": "12/6/2026, 2:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T14:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.8,
-          "a": 4.7,
-          "d": 3.6
-        }
-      },
-      "fair": {
-        "h": 1.88,
-        "d": 3.77,
-        "a": 4.92
-      },
-      "open": {
-        "h": 1.91,
-        "d": 3.65,
-        "a": 3.8
-      },
-      "movement": [
-        1.91,
-        1.8
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.8,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.11
-      },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
-          "description": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transfer Talk has the latest.",
-          "published": "2026-12-06T09:57:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes"
+          "headline": "Did Tottenham deserve to win the North London derby?",
+          "description": "The ESPN FC crew debate whether they think Tottenham deserved to win the North London derby after drawing 1-1 vs. Arsenal in the Premier League.",
+          "published": "2026-12-06T19:16:59Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704964/did-tottenham-deserve-win-north-london-derby"
         },
         {
-          "headline": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
-          "description": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happened at his beloved Manchester United.",
-          "published": "2026-12-06T01:20:04Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756114_1295x729_16-9.png",
-          "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity"
+          "headline": "Sandro Tonali booking 'ridiculous' in north London derby - Gary Neville",
+          "description": "Only three players were booked during a fiery north London derby, but Tottenham midfielder Sandro Tonali's first-half yellow card was branded ridiculous by Gary Neville.",
+          "published": "2026-12-06T19:25:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756441_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704957/gary-neville-sandro-tonali-tottenham-arsenal"
         },
         {
-          "headline": "Man United claim much-needed win after fan protests",
-          "description": "After furious Manchester United fan protests delayed kick-off, three goals within the space of 30 minutes lift the Red Devils to victory over Coventry.",
-          "published": "2026-12-06T00:43:27Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests"
+          "headline": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+          "description": "Tottenham are still winless in the North London derby since 2022 after Arsenal claimed a 1-1 draw on Sunday. Relive all the action with ESPN.",
+          "published": "2026-12-06T18:56:49Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756406_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
         }
       ]
     },
@@ -161,70 +109,44 @@
       "awayAbbr": "ARS",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "startsIn": "12/6/2026, 4:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T16:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.95,
-          "a": 2,
-          "d": 3.45
-        }
-      },
-      "fair": {
-        "h": 4.12,
-        "d": 3.6,
-        "a": 2.09
-      },
-      "open": {
-        "h": 3.45,
-        "d": 3.6,
-        "a": 2.05
-      },
-      "movement": [
-        3.45,
-        3.95
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
         {
-          "headline": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
-          "description": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
-          "published": "2026-12-06T01:06:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league"
+          "headline": "Did Tottenham deserve to win the North London derby?",
+          "description": "The ESPN FC crew debate whether they think Tottenham deserved to win the North London derby after drawing 1-1 vs. Arsenal in the Premier League.",
+          "published": "2026-12-06T19:16:59Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL/dm_261206_COM_SOC_Analysis_Did_Tottenham_deserve_to_win_the_North_London_derby_20261206_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704964/did-tottenham-deserve-win-north-london-derby"
         },
         {
-          "headline": "Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions'",
-          "description": "Tottenham goalkeeper Antonín Kinsky has insisted Arsenal's status as Premier League champions and last season's one-sided encounters will count for nothing on Sunday.",
-          "published": "2026-12-05T23:15:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756085_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal"
+          "headline": "Sandro Tonali booking 'ridiculous' in north London derby - Gary Neville",
+          "description": "Only three players were booked during a fiery north London derby, but Tottenham midfielder Sandro Tonali's first-half yellow card was branded ridiculous by Gary Neville.",
+          "published": "2026-12-06T19:25:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756441_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704957/gary-neville-sandro-tonali-tottenham-arsenal"
         },
         {
-          "headline": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
-          "description": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transfer Talk has the latest.",
-          "published": "2026-12-06T09:57:05Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes"
+          "headline": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+          "description": "Tottenham are still winless in the North London derby since 2022 after Arsenal claimed a 1-1 draw on Sunday. Relive all the action with ESPN.",
+          "published": "2026-12-06T18:56:49Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756406_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
         }
       ]
     },
@@ -237,70 +159,44 @@
       "awayAbbr": "ELC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-      "startsIn": "12/6/2026, 1:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T13:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.91,
-          "a": 4.2,
-          "d": 3.45
-        }
-      },
-      "fair": {
-        "h": 2.01,
-        "d": 3.63,
-        "a": 4.42
-      },
-      "open": {
-        "h": 2.05,
-        "d": 3.55,
-        "a": 3.35
-      },
-      "movement": [
-        2.05,
-        1.91
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.16
-      },
       "newsItems": [
         {
-          "headline": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
-          "description": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:32:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_IA_Barcelona_16x9/dm_261205_IA_Barcelona_16x9.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50697242/raphinha-reaches-100-barcelona-goals-win-celta-vigo"
+          "headline": "Getafe vs. Valencia - Game Highlights",
+          "description": "Watch the Game Highlights from Getafe vs. Valencia, 12/06/2026",
+          "published": "2026-12-06T19:33:14Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/802cdfd4-f00f-43a0-bec9-f7f81864de35/802cdfd4-f00f-43a0-bec9-f7f81864de35.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50705125/getafe-vs-valencia-game-highlights"
         },
         {
-          "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
-          "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:33:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
+          "headline": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+          "description": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's ",
+          "published": "2026-12-06T19:10:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
         },
         {
-          "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
-          "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
-          "published": "2026-12-05T23:22:17Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick"
+          "headline": "10-man Real Madrid salvage a point vs. Athletic Club",
+          "description": "Check out how 10 man Real Madrid managed to get a point against Athletic Club in LaLiga.",
+          "published": "2026-12-06T18:27:35Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club"
         }
       ]
     },
@@ -313,70 +209,44 @@
       "awayAbbr": "RMA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "startsIn": "12/6/2026, 3:15:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T15:15Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 5.75,
-          "a": 1.53,
-          "d": 4.6
-        }
-      },
-      "fair": {
-        "h": 6.01,
-        "d": 4.81,
-        "a": 1.6
-      },
-      "open": {
-        "h": 4.6,
-        "d": 4.2,
-        "a": 1.63
-      },
-      "movement": [
-        4.6,
-        5.75
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 2.1,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.71,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.23
-      },
       "newsItems": [
         {
-          "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
-          "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:33:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
+          "headline": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+          "description": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's ",
+          "published": "2026-12-06T19:10:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
         },
         {
-          "headline": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
-          "description": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:32:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_IA_Barcelona_16x9/dm_261205_IA_Barcelona_16x9.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50697242/raphinha-reaches-100-barcelona-goals-win-celta-vigo"
+          "headline": "10-man Real Madrid salvage a point vs. Athletic Club",
+          "description": "Check out how 10 man Real Madrid managed to get a point against Athletic Club in LaLiga.",
+          "published": "2026-12-06T18:27:35Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club"
         },
         {
-          "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
-          "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
-          "published": "2026-12-05T23:22:17Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick"
+          "headline": "García: Real Madrid cannot play without Mbappé",
+          "description": "Luis García discusses how much Real Madrid struggled without Kylian Mbappe for the majority of the match vs. Athletic Club in LaLiga.",
+          "published": "2026-12-06T17:55:56Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Analysis_Garcia_Real_Madrid_cannot_play_without_Mbappe_20261206_GLOBAL/dm_261206_COM_SOC_Analysis_Garcia_Real_Madrid_cannot_play_without_Mbappe_20261206_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe"
         }
       ]
     },
@@ -389,70 +259,44 @@
       "awayAbbr": "VAL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-      "startsIn": "12/6/2026, 5:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T17:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.75,
-          "a": 3,
-          "d": 2.9
-        }
-      },
-      "fair": {
-        "h": 2.86,
-        "d": 3.02,
-        "a": 3.13
-      },
-      "open": {
-        "h": 2.35,
-        "d": 2.95,
-        "a": 3.25
-      },
-      "movement": [
-        2.35,
-        2.75
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 1.5,
-        "over": {
-          "o": 1.59,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.35,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.68
-      },
       "newsItems": [
         {
-          "headline": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
-          "description": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:32:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_IA_Barcelona_16x9/dm_261205_IA_Barcelona_16x9.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50697242/raphinha-reaches-100-barcelona-goals-win-celta-vigo"
+          "headline": "Getafe vs. Valencia - Game Highlights",
+          "description": "Watch the Game Highlights from Getafe vs. Valencia, 12/06/2026",
+          "published": "2026-12-06T19:33:14Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/802cdfd4-f00f-43a0-bec9-f7f81864de35/802cdfd4-f00f-43a0-bec9-f7f81864de35.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50705125/getafe-vs-valencia-game-highlights"
         },
         {
-          "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
-          "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:33:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
+          "headline": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+          "description": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's ",
+          "published": "2026-12-06T19:10:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
         },
         {
-          "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
-          "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
-          "published": "2026-12-05T23:22:17Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick"
+          "headline": "10-man Real Madrid salvage a point vs. Athletic Club",
+          "description": "Check out how 10 man Real Madrid managed to get a point against Athletic Club in LaLiga.",
+          "published": "2026-12-06T18:27:35Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club"
         }
       ]
     },
@@ -467,21 +311,24 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
       "startsIn": "12/6/2026, 8:00:00 PM",
       "commenceISO": "2026-12-06T20:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "minute": "5'",
       "prices": {
         "DraftKings": {
-          "h": 1.49,
-          "a": 6.5,
-          "d": 4.5
+          "h": 1.63,
+          "a": 5.25,
+          "d": 4.1
         }
       },
       "fair": {
-        "h": 1.56,
-        "d": 4.71,
-        "a": 6.81
+        "h": 1.71,
+        "d": 4.3,
+        "a": 5.5
       },
       "open": {
         "h": 1.63,
@@ -490,7 +337,7 @@
       },
       "movement": [
         1.63,
-        1.49
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -499,66 +346,98 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.67,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.76
       },
       "newsItems": [
         {
-          "headline": "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
-          "description": "Sam Marsden on Raphinha's milestone performance in Barcelona's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:32:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_IA_Barcelona_16x9/dm_261205_IA_Barcelona_16x9.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50697242/raphinha-reaches-100-barcelona-goals-win-celta-vigo"
+          "headline": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+          "description": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's ",
+          "published": "2026-12-06T19:10:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
         },
         {
-          "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
-          "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
-          "published": "2026-12-06T00:33:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
+          "headline": "10-man Real Madrid salvage a point vs. Athletic Club",
+          "description": "Check out how 10 man Real Madrid managed to get a point against Athletic Club in LaLiga.",
+          "published": "2026-12-06T18:27:35Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-/dm_261206_COM_SOC_Final_Game_highlight_10-man_Real_Madrid_salvage_a_point_vs_Athletic_Club__GLOBAL_2026-12-.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club"
         },
         {
-          "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
-          "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
-          "published": "2026-12-05T23:22:17Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick"
+          "headline": "García: Real Madrid cannot play without Mbappé",
+          "description": "Luis García discusses how much Real Madrid struggled without Kylian Mbappe for the majority of the match vs. Athletic Club in LaLiga.",
+          "published": "2026-12-06T17:55:56Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Analysis_Garcia_Real_Madrid_cannot_play_without_Mbappe_20261206_GLOBAL/dm_261206_COM_SOC_Analysis_Garcia_Real_Madrid_cannot_play_without_Mbappe_20261206_GLOBAL.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe"
         }
       ]
     },
     {
-      "id": "esp-401909452",
+      "id": "esp-401937096",
       "leagueId": "nba",
-      "home": "Detroit Pistons",
-      "away": "Boston Celtics",
-      "homeAbbr": "DET",
-      "awayAbbr": "BOS",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T00:30Z",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "homeAbbr": "HOU",
+      "awayAbbr": "PHX",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "startsIn": "12/6/2026, 8:30:00 PM",
+      "commenceISO": "2026-12-06T20:30Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 103,
-        "away": 117
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "Draft Kings": {
+          "h": 1.23,
+          "a": 4.41
+        }
+      },
+      "fair": {
+        "h": 1.28,
+        "d": null,
+        "a": 4.59
+      },
+      "open": {
+        "h": 1.29,
+        "d": null,
+        "a": 3.74
+      },
+      "movement": [
+        1.29,
+        1.23
+      ],
+      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 218.5,
+        "over": {
+          "o": 1.9,
+          "b": "Draft Kings"
+        },
+        "under": {
+          "o": 1.92,
+          "b": "Draft Kings"
+        },
+        "fairOver": 1.99
+      },
       "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
         {
           "headline": "Randle, Nets to visit Giddey, Bulls",
           "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
@@ -572,49 +451,442 @@
           "published": "2026-12-06T07:04:34Z",
           "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
           "url": "http://www.espn.com/nba/preview?gameId=401937104"
-        },
-        {
-          "headline": "Golden State faces New Orleans on 6-game road skid",
-          "description": "Golden State Warriors (11-10, ninth in the Western Conference) vs. New Orleans Pelicans (7-16, 12th in the Western Conference)",
-          "published": "2026-12-06T07:04:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937106.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401937106"
         }
       ]
     },
     {
-      "id": "esp-401909453",
+      "id": "esp-401937097",
       "leagueId": "nba",
-      "home": "Portland Trail Blazers",
-      "away": "Memphis Grizzlies",
-      "homeAbbr": "POR",
-      "awayAbbr": "MEM",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T03:00Z",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "homeAbbr": "UTAH",
+      "awayAbbr": "MIL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "startsIn": "12/6/2026, 10:00:00 PM",
+      "commenceISO": "2026-12-06T22:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 88,
-        "away": 102
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.68,
+          "a": 2.25
+        }
+      },
+      "fair": {
+        "h": 1.75,
+        "d": null,
+        "a": 2.34
+      },
+      "open": {
+        "h": 1.7,
+        "d": null,
+        "a": 2.19
+      },
+      "movement": [
+        1.7,
+        1.68
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 231.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
       "newsItems": [
         {
-          "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-          "description": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
-          "published": "2026-12-06T07:15:52Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756203_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals"
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Randle, Nets to visit Giddey, Bulls",
+          "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+          "published": "2026-12-06T07:04:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937105"
+        },
+        {
+          "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+          "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+          "published": "2026-12-06T07:04:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937104"
+        }
+      ]
+    },
+    {
+      "id": "esp-401937098",
+      "leagueId": "nba",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "homeAbbr": "CLE",
+      "awayAbbr": "ORL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "startsIn": "12/6/2026, 11:00:00 PM",
+      "commenceISO": "2026-12-06T23:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.92,
+          "a": 1.92
+        }
+      },
+      "fair": {
+        "h": 2,
+        "d": null,
+        "a": 2
+      },
+      "open": {
+        "h": 1.68,
+        "d": null,
+        "a": 2.23
+      },
+      "movement": [
+        1.68,
+        1.92
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 221.5,
+        "over": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.96
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Randle, Nets to visit Giddey, Bulls",
+          "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+          "published": "2026-12-06T07:04:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937105"
+        },
+        {
+          "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+          "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+          "published": "2026-12-06T07:04:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937104"
+        }
+      ]
+    },
+    {
+      "id": "esp-401937099",
+      "leagueId": "nba",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "homeAbbr": "NY",
+      "awayAbbr": "WSH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "startsIn": "12/6/2026, 11:00:00 PM",
+      "commenceISO": "2026-12-06T23:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.21,
+          "a": 4.61
+        }
+      },
+      "fair": {
+        "h": 1.26,
+        "d": null,
+        "a": 4.81
+      },
+      "open": {
+        "h": 1.18,
+        "d": null,
+        "a": 5.12
+      },
+      "movement": [
+        1.18,
+        1.21
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 216.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Randle, Nets to visit Giddey, Bulls",
+          "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+          "published": "2026-12-06T07:04:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937105"
+        },
+        {
+          "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+          "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+          "published": "2026-12-06T07:04:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937104"
+        }
+      ]
+    },
+    {
+      "id": "esp-401937100",
+      "leagueId": "nba",
+      "home": "Minnesota Timberwolves",
+      "away": "LA Clippers",
+      "homeAbbr": "MIN",
+      "awayAbbr": "LAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "startsIn": "12/7/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-07T00:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.31,
+          "a": 3.62
+        }
+      },
+      "fair": {
+        "h": 1.36,
+        "d": null,
+        "a": 3.76
+      },
+      "open": {
+        "h": 1.4,
+        "d": null,
+        "a": 3.04
+      },
+      "movement": [
+        1.4,
+        1.31
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 217.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.03
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Randle, Nets to visit Giddey, Bulls",
+          "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+          "published": "2026-12-06T07:04:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937105"
+        },
+        {
+          "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+          "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+          "published": "2026-12-06T07:04:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937104"
+        }
+      ]
+    },
+    {
+      "id": "esp-401937101",
+      "leagueId": "nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "homeAbbr": "OKC",
+      "awayAbbr": "LAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "startsIn": "12/7/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-07T00:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.83,
+          "a": 2.03
+        }
+      },
+      "fair": {
+        "h": 1.9,
+        "d": null,
+        "a": 2.11
+      },
+      "open": {
+        "h": 2.15,
+        "d": null,
+        "a": 1.74
+      },
+      "movement": [
+        2.15,
+        1.83
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.03
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Randle, Nets to visit Giddey, Bulls",
+          "description": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+          "published": "2026-12-06T07:04:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937105"
+        },
+        {
+          "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+          "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+          "published": "2026-12-06T07:04:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401937104"
+        }
+      ]
+    },
+    {
+      "id": "esp-401937102",
+      "leagueId": "nba",
+      "home": "Denver Nuggets",
+      "away": "Sacramento Kings",
+      "homeAbbr": "DEN",
+      "awayAbbr": "SAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "startsIn": "12/7/2026, 2:00:00 AM",
+      "commenceISO": "2026-12-07T02:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.11,
+          "a": 7.2
+        }
+      },
+      "fair": {
+        "h": 1.15,
+        "d": null,
+        "a": 7.49
+      },
+      "open": {
+        "h": 1.16,
+        "d": null,
+        "a": 5.66
+      },
+      "movement": [
+        1.16,
+        1.11
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 230.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.02
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-06T16:08:47Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today"
         },
         {
           "headline": "Randle, Nets to visit Giddey, Bulls",
@@ -643,67 +915,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.55,
-          "a": 1.32
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 2,
+        "away": 7
       },
-      "fair": {
-        "h": 3.69,
-        "d": null,
-        "a": 1.37
-      },
-      "open": {
-        "h": 2.54,
-        "d": null,
-        "a": 1.54
-      },
-      "movement": [
-        2.54,
-        3.55
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "7:36",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 53.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
+          "description": "Falcons quarterback Michael Penix Jr. has been ruled out of Sunday's game against the Lions due to a left shoulder injury.",
+          "published": "2026-12-06T19:32:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756435_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         }
       ]
     },
@@ -718,67 +965,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.58,
-          "a": 2.44
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 17,
+        "away": 9
       },
-      "fair": {
-        "h": 1.65,
-        "d": null,
-        "a": 2.54
-      },
-      "open": {
-        "h": 1.7,
-        "d": null,
-        "a": 2.2
-      },
-      "movement": [
-        1.7,
-        1.58
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "11:27",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 42.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
         {
-          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-          "published": "2026-12-06T02:28:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -793,67 +1015,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.89,
-          "a": 1.28
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 21,
+        "away": 10
       },
-      "fair": {
-        "h": 4.04,
-        "d": null,
-        "a": 1.33
-      },
-      "open": {
-        "h": 2.8,
-        "d": null,
-        "a": 1.46
-      },
-      "movement": [
-        2.8,
-        3.89
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "8:29",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 39.5,
-        "over": {
-          "o": 1.86,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.97,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.94
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+          "description": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns.",
+          "published": "2026-12-06T18:19:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756357_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -868,67 +1065,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.76,
-          "a": 1.47
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 20,
+        "away": 10
       },
-      "fair": {
-        "h": 2.88,
-        "d": null,
-        "a": 1.53
-      },
-      "open": {
-        "h": 1.98,
-        "d": null,
-        "a": 1.85
-      },
-      "movement": [
-        1.98,
-        2.76
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0:23",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 42.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -943,67 +1115,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.34,
-          "a": 1.35
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 13,
+        "away": 20
       },
-      "fair": {
-        "h": 3.47,
-        "d": null,
-        "a": 1.4
-      },
-      "open": {
-        "h": 2.9,
-        "d": null,
-        "a": 1.43
-      },
-      "movement": [
-        2.9,
-        3.34
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "4:50",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 43.5,
-        "over": {
-          "o": 1.85,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.98,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.93
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1018,67 +1165,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.95,
-          "a": 1.27
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 16,
+        "away": 20
       },
-      "fair": {
-        "h": 4.11,
-        "d": null,
-        "a": 1.32
-      },
-      "open": {
-        "h": 2.36,
-        "d": null,
-        "a": 1.62
-      },
-      "movement": [
-        2.36,
-        3.95
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "5:13",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 47.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
-          "description": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
-          "published": "2026-12-06T01:29:16Z",
-          "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1093,67 +1215,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "startsIn": "12/6/2026, 6:00:00 PM",
       "commenceISO": "2026-12-06T18:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.35,
-          "a": 3.34
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 13,
+        "away": 6
       },
-      "fair": {
-        "h": 1.4,
-        "d": null,
-        "a": 3.47
-      },
-      "open": {
-        "h": 2.05,
-        "d": null,
-        "a": 1.8
-      },
-      "movement": [
-        2.05,
-        1.35
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0:25",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 41.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.92,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.99
-      },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1173,15 +1270,15 @@
       "score": null,
       "minute": null,
       "prices": {
-        "DraftKings": {
+        "Draft Kings": {
           "h": 1.05,
-          "a": 11.6
+          "a": 11
         }
       },
       "fair": {
-        "h": 1.09,
+        "h": 1.1,
         "d": null,
-        "a": 12.05
+        "a": 11.48
       },
       "open": {
         "h": 1.2,
@@ -1192,43 +1289,43 @@
         1.2,
         1.05
       ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
         "line": 36.5,
         "over": {
-          "o": 1.92,
-          "b": "DraftKings"
+          "o": 1.83,
+          "b": "Draft Kings"
         },
         "under": {
-          "o": 1.91,
-          "b": "DraftKings"
+          "o": 2,
+          "b": "Draft Kings"
         },
-        "fairOver": 2.01
+        "fairOver": 1.92
       },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1249,14 +1346,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.74,
-          "a": 1.48
+          "h": 2.69,
+          "a": 1.5
         }
       },
       "fair": {
-        "h": 2.85,
+        "h": 2.79,
         "d": null,
-        "a": 1.54
+        "a": 1.56
       },
       "open": {
         "h": 4.3,
@@ -1265,7 +1362,7 @@
       },
       "movement": [
         4.3,
-        2.74
+        2.69
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1274,36 +1371,36 @@
       "totals": {
         "line": 38.5,
         "over": {
-          "o": 1.94,
+          "o": 1.89,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.88,
+          "o": 1.93,
           "b": "DraftKings"
         },
-        "fairOver": 2.03
+        "fairOver": 1.98
       },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1324,14 +1421,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.3,
-          "a": 3.67
+          "h": 1.35,
+          "a": 3.36
         }
       },
       "fair": {
-        "h": 1.35,
+        "h": 1.4,
         "d": null,
-        "a": 3.82
+        "a": 3.49
       },
       "open": {
         "h": 1.51,
@@ -1340,7 +1437,7 @@
       },
       "movement": [
         1.51,
-        1.3
+        1.35
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1360,25 +1457,25 @@
       },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1399,12 +1496,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.5,
+          "h": 4.57,
           "a": 1.22
         }
       },
       "fair": {
-        "h": 4.69,
+        "h": 4.75,
         "d": null,
         "a": 1.27
       },
@@ -1415,7 +1512,7 @@
       },
       "movement": [
         1.87,
-        4.5
+        4.57
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1424,36 +1521,36 @@
       "totals": {
         "line": 44.5,
         "over": {
-          "o": 1.98,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.85,
+          "o": 1.92,
           "b": "DraftKings"
         },
-        "fairOver": 2.07
+        "fairOver": 1.99
       },
       "newsItems": [
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1474,14 +1571,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.16,
-          "a": 1.73
+          "h": 2.11,
+          "a": 1.76
         }
       },
       "fair": {
-        "h": 2.25,
+        "h": 2.2,
         "d": null,
-        "a": 1.8
+        "a": 1.83
       },
       "open": {
         "h": 1.98,
@@ -1490,7 +1587,7 @@
       },
       "movement": [
         1.98,
-        2.16
+        2.11
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1499,36 +1596,36 @@
       "totals": {
         "line": 36.5,
         "over": {
-          "o": 1.87,
+          "o": 1.9,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.96,
+          "o": 1.93,
           "b": "DraftKings"
         },
-        "fairOver": 1.95
+        "fairOver": 1.98
       },
       "newsItems": [
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-          "published": "2026-12-06T02:28:13Z",
-          "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1560,25 +1657,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1600,13 +1697,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.3,
-          "a": 3.66
+          "a": 3.65
         }
       },
       "fair": {
         "h": 1.36,
         "d": null,
-        "a": 3.82
+        "a": 3.81
       },
       "open": {
         "h": 1.44,
@@ -1635,25 +1732,25 @@
       },
       "newsItems": [
         {
-          "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
-          "description": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755548_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments"
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels won't return to Sunday's game against the Tennessee Titans because of an ankle injury.",
+          "published": "2026-12-06T20:01:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756423_2_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
         },
         {
-          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
-          "published": "2026-12-06T11:00:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+          "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+          "published": "2026-12-06T19:36:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756437_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
         },
         {
-          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
-          "published": "2026-12-06T10:41:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props"
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T19:39:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756429_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury"
         }
       ]
     },
@@ -1666,52 +1763,23 @@
       "awayAbbr": "TOR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "startsIn": "12/6/2026, 11:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T11:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
-      "minute": "5'",
-      "prices": {
-        "DraftKings": {
-          "h": 2.25,
-          "a": 3.4,
-          "d": 2.95
-        }
-      },
-      "fair": {
-        "h": 2.42,
-        "d": 3.18,
-        "a": 3.66
-      },
-      "open": {
-        "h": 2.2,
-        "d": 3.1,
-        "a": 3.1
-      },
-      "movement": [
-        2.2,
-        2.25
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.35,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.59,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.48
-      },
       "newsItems": [
         {
           "headline": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
@@ -1745,49 +1813,23 @@
       "awayAbbr": "ATA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "startsIn": "12/6/2026, 2:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T14:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.91,
-          "a": 3.6,
-          "d": 3.6
-        }
-      },
-      "fair": {
-        "h": 2.06,
-        "d": 3.88,
-        "a": 3.88
-      },
-      "open": {
-        "h": 1.87,
-        "d": 3.65,
-        "a": 3.45
-      },
-      "movement": [
-        1.87,
-        1.91
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.74,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.18
-      },
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
@@ -1821,49 +1863,23 @@
       "awayAbbr": "UDI",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-      "startsIn": "12/6/2026, 5:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T17:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.5,
-          "a": 6.5,
-          "d": 3.9
-        }
-      },
-      "fair": {
-        "h": 1.62,
-        "d": 4.2,
-        "a": 7
-      },
-      "open": {
-        "h": 1.33,
-        "d": 4.6,
-        "a": 7.5
-      },
-      "movement": [
-        1.33,
-        1.5
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.74,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.18
-      },
       "newsItems": [
         {
           "headline": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
@@ -1899,21 +1915,24 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
       "startsIn": "12/6/2026, 7:45:00 PM",
       "commenceISO": "2026-12-06T19:45Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "minute": "22'",
       "prices": {
         "DraftKings": {
           "h": 1.24,
-          "a": 10,
-          "d": 5.75
+          "a": 10.5,
+          "d": 5.5
         }
       },
       "fair": {
         "h": 1.34,
-        "d": 6.21,
-        "a": 10.8
+        "d": 5.96,
+        "a": 11.38
       },
       "open": {
         "h": 1.2,
@@ -1931,14 +1950,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.57,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.67
+        "fairOver": 1.72
       },
       "newsItems": [
         {
@@ -1973,50 +1992,31 @@
       "awayAbbr": "DOR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "startsIn": "12/6/2026, 2:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T14:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 4.7,
-          "a": 1.63,
-          "d": 4
-        }
-      },
-      "fair": {
-        "h": 5.06,
-        "d": 4.31,
-        "a": 1.75
-      },
-      "open": {
-        "h": 4.1,
-        "d": 3.75,
-        "a": 1.69
-      },
-      "movement": [
-        4.1,
-        4.7
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.67,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.2,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.76
-      },
       "newsItems": [
+        {
+          "headline": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
+          "description": "Dozens of fans of German clubs Schalke and Borussia Dortmund clashed in the stands ahead of kickoff in one of the country's biggest rivalries on Sunday.",
+          "published": "2026-12-06T18:59:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga"
+        },
         {
           "headline": "Dortmund legend Owomoyela: Matter of time before Bellingham's first Bundesliga goal",
           "description": "Borussia Dortmund legend Patrick Owomoyela has been impressed by Jobe Bellingham's development at the club and says it's only a matter of time before the fine margins go in his favour and he scores his first Bundesliga g",
@@ -2030,13 +2030,6 @@
           "published": "2026-12-05T09:44:04Z",
           "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
-        },
-        {
-          "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
-          "published": "2026-12-04T23:31:35Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
         }
       ]
     },
@@ -2049,50 +2042,31 @@
       "awayAbbr": "VFB",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "startsIn": "12/6/2026, 4:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T16:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 5,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.2,
-          "a": 1.95,
-          "d": 3.95
-        }
-      },
-      "fair": {
-        "h": 3.45,
-        "d": 4.26,
-        "a": 2.1
-      },
-      "open": {
-        "h": 3.4,
-        "d": 4,
-        "a": 1.8
-      },
-      "movement": [
-        3.4,
-        3.2
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
+        {
+          "headline": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
+          "description": "Dozens of fans of German clubs Schalke and Borussia Dortmund clashed in the stands ahead of kickoff in one of the country's biggest rivalries on Sunday.",
+          "published": "2026-12-06T18:59:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga"
+        },
         {
           "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
           "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
@@ -2106,13 +2080,6 @@
           "published": "2026-12-04T23:31:35Z",
           "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
-        },
-        {
-          "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
-          "published": "2026-12-04T22:56:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn"
         }
       ]
     },
@@ -2133,15 +2100,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.6,
-          "a": 2.45,
-          "d": 3.9
+          "h": 2.45,
+          "a": 2.6,
+          "d": 3.95
         }
       },
       "fair": {
-        "h": 2.73,
-        "d": 4.09,
-        "a": 2.57
+        "h": 2.56,
+        "d": 4.13,
+        "a": 2.72
       },
       "open": {
         "h": 2.6,
@@ -2150,7 +2117,7 @@
       },
       "movement": [
         2.6,
-        2.6
+        2.45
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2361,15 +2328,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.51,
-          "a": 5.75,
+          "h": 1.49,
+          "a": 6,
           "d": 4.8
         }
       },
       "fair": {
-        "h": 1.58,
-        "d": 5.01,
-        "a": 6.01
+        "h": 1.56,
+        "d": 5.02,
+        "a": 6.28
       },
       "open": {
         "h": 1.57,
@@ -2378,7 +2345,7 @@
       },
       "movement": [
         1.57,
-        1.51
+        1.49
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2387,14 +2354,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.1,
+          "o": 2.05,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.74,
           "b": "DraftKings"
         },
-        "fairOver": 2.21
+        "fairOver": 2.18
       },
       "newsItems": [
         {
@@ -2513,15 +2480,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.87,
-          "a": 3.35,
-          "d": 4.6
+          "h": 2,
+          "a": 3.1,
+          "d": 4.4
         }
       },
       "fair": {
-        "h": 1.96,
-        "d": 4.83,
-        "a": 3.52
+        "h": 2.1,
+        "d": 4.62,
+        "a": 3.25
       },
       "open": {
         "h": 1.77,
@@ -2530,7 +2497,7 @@
       },
       "movement": [
         1.77,
-        1.87
+        2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2539,14 +2506,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.61,
+          "o": 1.67,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.76
       },
       "newsItems": [
         {
@@ -2809,49 +2776,23 @@
       "awayAbbr": "LYON",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "startsIn": "12/6/2026, 2:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T14:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.7,
-          "a": 2.05,
-          "d": 3.5
-        }
-      },
-      "fair": {
-        "h": 3.86,
-        "d": 3.65,
-        "a": 2.14
-      },
-      "open": {
-        "h": 3.55,
-        "d": 3.7,
-        "a": 1.95
-      },
-      "movement": [
-        3.55,
-        3.7
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
           "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
@@ -2885,49 +2826,23 @@
       "awayAbbr": "BRE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "startsIn": "12/6/2026, 4:15:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T16:15Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 4,
+        "away": 3
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2,
-          "a": 3.4,
-          "d": 3.9
-        }
-      },
-      "fair": {
-        "h": 2.1,
-        "d": 4.1,
-        "a": 3.57
-      },
-      "open": {
-        "h": 1.77,
-        "d": 3.9,
-        "a": 4
-      },
-      "movement": [
-        1.77,
-        2
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.56,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.4,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.65
-      },
       "newsItems": [
         {
           "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
@@ -2963,20 +2878,23 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "startsIn": "12/6/2026, 7:45:00 PM",
       "commenceISO": "2026-12-06T19:45Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "minute": "23'",
       "prices": {
         "DraftKings": {
-          "h": 2.05,
-          "a": 3.45,
+          "h": 2.1,
+          "a": 3.5,
           "d": 3.6
         }
       },
       "fair": {
-        "h": 2.16,
-        "d": 3.8,
+        "h": 2.18,
+        "d": 3.74,
         "a": 3.64
       },
       "open": {
@@ -2986,7 +2904,7 @@
       },
       "movement": [
         1.91,
-        2.05
+        2.1
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3037,49 +2955,23 @@
       "awayAbbr": "PNE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-      "startsIn": "12/6/2026, 12:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T12:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.74,
-          "a": 4.5,
-          "d": 4
-        }
-      },
-      "fair": {
-        "h": 1.82,
-        "d": 4.19,
-        "a": 4.71
-      },
-      "open": {
-        "h": 1.63,
-        "d": 4.1,
-        "a": 4.8
-      },
-      "movement": [
-        1.63,
-        1.74
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.65,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.2,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.75
-      },
       "newsItems": [
         {
           "headline": "Wrexham held by Norwich in 1-1 draw as Canaries extend unbeaten run",
@@ -3113,52 +3005,23 @@
       "awayAbbr": "CAM",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-      "startsIn": "12/6/2026, 11:15:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T11:15Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
-      "minute": "18'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.65,
-          "a": 4.6,
-          "d": 4.3
-        }
-      },
-      "fair": {
-        "h": 1.74,
-        "d": 4.54,
-        "a": 4.86
-      },
-      "open": {
-        "h": 1.59,
-        "d": 4.4,
-        "a": 4.4
-      },
-      "movement": [
-        1.59,
-        1.65
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.8,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.08
-      },
       "newsItems": [
         {
           "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
@@ -3192,49 +3055,23 @@
       "awayAbbr": "UTR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-      "startsIn": "12/6/2026, 1:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T13:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.3,
-          "a": 7.5,
-          "d": 6
-        }
-      },
-      "fair": {
-        "h": 1.39,
-        "d": 6.42,
-        "a": 8.02
-      },
-      "open": {
-        "h": 1.3,
-        "d": 5.75,
-        "a": 7
-      },
-      "movement": [
-        1.3,
-        1.3
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 1.71,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.83
-      },
       "newsItems": [
         {
           "headline": "Ajax's Thilo Kehrer using his success to help Burundi's children",
@@ -3268,49 +3105,23 @@
       "awayAbbr": "TWE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-      "startsIn": "12/6/2026, 1:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-06T13:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 5.5,
-          "a": 1.54,
-          "d": 4.5
-        }
-      },
-      "fair": {
-        "h": 5.79,
-        "d": 4.74,
-        "a": 1.62
-      },
-      "open": {
-        "h": 5,
-        "d": 4.4,
-        "a": 1.53
-      },
-      "movement": [
-        5,
-        5.5
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.1
-      },
       "newsItems": [
         {
           "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
@@ -3350,43 +3161,14 @@
       "status": "upcoming",
       "score": null,
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.4,
-          "a": 2.85,
-          "d": 3.5
-        }
-      },
-      "fair": {
-        "h": 2.53,
-        "d": 3.69,
-        "a": 3
-      },
-      "open": {
-        "h": 2.3,
-        "d": 3.45,
-        "a": 2.85
-      },
-      "movement": [
-        2.3,
-        2.4
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.67,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.1,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.8
-      },
       "newsItems": [
         {
           "headline": "Sport on ESPN in Africa this festive - What to watch on DStv, Disney+ in December",
@@ -3502,28 +3284,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-06T11:36:17.901Z",
-  "generatedAt": "2026-12-06T11:36:17.901Z",
+  "updatedAt": "2026-12-06T20:08:09.227Z",
+  "generatedAt": "2026-12-06T20:08:09.227Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-06T11:36:17.901Z",
-    "scoresUpdatedAt": "2026-12-06T11:36:17.901Z",
+    "oddsUpdatedAt": "2026-12-06T20:08:09.227Z",
+    "scoresUpdatedAt": "2026-12-06T20:08:09.227Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 46
+      "real": 51
     },
-    "historyPoints": 6210,
+    "historyPoints": 6156,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-06T11:36:17.901Z",
+        "updatedAt": "2026-12-06T20:08:09.227Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -3565,15 +3347,19 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
+      },
+      "Draft Kings": {
+        "updatedAt": "2026-12-06T20:08:09.227Z",
+        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-06T11:36:18.677Z",
+        "lastOk": "2026-12-06T20:08:09.547Z",
         "lastError": null,
-        "count": 46
+        "count": 51
       },
       "sportybet": {
         "ok": false,
@@ -3585,21 +3371,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-06T11:36:28.216Z",
+        "lastOk": "2026-12-06T20:08:20.485Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-06T11:36:28.651Z",
+        "lastOk": "2026-12-06T20:08:20.944Z",
         "lastError": null,
-        "count": 46
+        "count": 51
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-06T11:36:28.652Z",
+        "lastOk": "2026-12-06T20:08:20.944Z",
         "lastError": null,
         "count": 0
       }
