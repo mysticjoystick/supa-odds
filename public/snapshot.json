@@ -28,25 +28,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
-          "description": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
-          "published": "2026-12-07T22:47:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
+          "headline": "Man United's attack is better than Arsenal's - Paul Merson",
+          "description": "Former Arsenal midfielder Paul Merson has claimed that Manchester United's attack is more \"ruthless\" than the Gunners',",
+          "published": "2026-12-08T11:38:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754478_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson"
         },
         {
-          "headline": "Tottenham rising, Arsenal waning? PLUS: Man United win wasn't due to fan protest",
-          "description": "Arsenal are still overwhelming title faves again this season, but Tottenham showed that they are very much on the way back up. Plus: an 11-goal LaLiga thriller and a Man United fan protest.",
-          "published": "2026-12-07T15:47:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756814_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges"
+          "headline": "Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta",
+          "description": "Former Arsenal midfielder Cesc Fàbregas credited the club for \"sticking with\" the Spaniard before he led them to the Premier League title.",
+          "published": "2026-12-08T11:08:27Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757176_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league"
         },
         {
-          "headline": "Man City officials assessed for 'suitability' by Independent Football Regulator",
-          "description": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the guilty verdict.",
-          "published": "2026-12-07T15:10:11Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756812_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report"
+          "headline": "Tottenham's James Maddison confident he can return to playing three matches a week",
+          "description": "A bullish James Maddison has no doubts he can get back to playing three matches in a week for Tottenham.",
+          "published": "2026-12-08T08:34:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1020/r1733365_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720583/tottenham-james-maddison-premier-league"
         }
       ]
     },
@@ -78,6 +78,13 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "Man United's attack is better than Arsenal's - Paul Merson",
+          "description": "Former Arsenal midfielder Paul Merson has claimed that Manchester United's attack is more \"ruthless\" than the Gunners',",
+          "published": "2026-12-08T11:38:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754478_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson"
+        },
+        {
           "headline": "Tottenham rising, Arsenal waning? PLUS: Man United win wasn't due to fan protest",
           "description": "Arsenal are still overwhelming title faves again this season, but Tottenham showed that they are very much on the way back up. Plus: an 11-goal LaLiga thriller and a Man United fan protest.",
           "published": "2026-12-07T15:47:47Z",
@@ -85,18 +92,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges"
         },
         {
-          "headline": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
-          "description": "Manchester United are unhappy that a request for a longer warm up ahead of the delayed kick-off against Coventry was rejected by the Premier League and believe the decision contributed to the injury suffered by Leny Yoro",
-          "published": "2026-12-07T15:03:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756802_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
-        },
-        {
-          "headline": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
-          "description": "Gary Neville has said that Manchester United fans delaying their team's kick-off on Saturday \"will go down in folklore and legend.\"",
-          "published": "2026-12-07T11:34:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training"
+          "headline": "Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta",
+          "description": "Former Arsenal midfielder Cesc Fàbregas credited the club for \"sticking with\" the Spaniard before he led them to the Premier League title.",
+          "published": "2026-12-08T11:08:27Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757176_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league"
         }
       ]
     },
@@ -128,75 +128,101 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Tottenham rising, Arsenal waning? PLUS: Man United win wasn't due to fan protest",
-          "description": "Arsenal are still overwhelming title faves again this season, but Tottenham showed that they are very much on the way back up. Plus: an 11-goal LaLiga thriller and a Man United fan protest.",
-          "published": "2026-12-07T15:47:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756814_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges"
+          "headline": "Man United's attack is better than Arsenal's - Paul Merson",
+          "description": "Former Arsenal midfielder Paul Merson has claimed that Manchester United's attack is more \"ruthless\" than the Gunners',",
+          "published": "2026-12-08T11:38:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754478_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
-          "description": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
-          "published": "2026-12-07T22:47:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
+          "headline": "Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta",
+          "description": "Former Arsenal midfielder Cesc Fàbregas credited the club for \"sticking with\" the Spaniard before he led them to the Premier League title.",
+          "published": "2026-12-08T11:08:27Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757176_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league"
         },
         {
-          "headline": "Man City officials assessed for 'suitability' by Independent Football Regulator",
-          "description": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the guilty verdict.",
-          "published": "2026-12-07T15:10:11Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756812_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report"
+          "headline": "Tottenham's James Maddison confident he can return to playing three matches a week",
+          "description": "A bullish James Maddison has no doubts he can get back to playing three matches in a week for Tottenham.",
+          "published": "2026-12-08T08:34:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1020/r1733365_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720583/tottenham-james-maddison-premier-league"
         }
       ]
     },
     {
-      "id": "esp-401882778",
+      "id": "esp-401882849",
       "leagueId": "laliga",
-      "home": "Sevilla",
-      "away": "Málaga",
-      "homeAbbr": "SEV",
-      "awayAbbr": "MCF",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-07T20:00Z",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "homeAbbr": "RAY",
+      "awayAbbr": "ATH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+      "startsIn": "12/9/2026, 7:00:00 PM",
+      "commenceISO": "2026-12-09T19:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 6,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 3.05,
+          "a": 2.4,
+          "d": 3.25
+        }
+      },
+      "fair": {
+        "h": 3.21,
+        "d": 3.42,
+        "a": 2.53
+      },
+      "open": {
+        "h": 3,
+        "d": 3.35,
+        "a": 2.3
+      },
+      "movement": [
+        3,
+        3.05
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.1,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.74,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.21
+      },
       "newsItems": [
         {
-          "headline": "Sevilla vs. Málaga - Game Highlights",
-          "description": "Watch the Game Highlights from Sevilla vs. Málaga, 12/08/2026",
-          "published": "2026-12-07T22:01:55Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/949f100e-f8b6-41f0-8c0b-d39b45934153/949f100e-f8b6-41f0-8c0b-d39b45934153.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50716860/sevilla-vs-malaga-game-highlights"
+          "headline": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
+          "description": "Real Madrid would let Vinícius Júnior leave the club in January if they received an offer of €130 million. Transfer Talk has the latest.",
+          "published": "2026-12-08T08:28:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1117/r1747010_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal"
         },
         {
-          "headline": "Real Betis wins 6-5 thriller over Atlético Madrid",
-          "description": "Real Betis wins 6-5 thriller over Atlético Madrid",
-          "published": "2026-12-06T22:26:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/130e5f8f01a84ee89b6bc937681407ff1044/130e5f8f01a84ee89b6bc937681407ff1044.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid"
+          "headline": "Mourinho after 1-1 draw in LaLiga: There are a lot of people who prefer to live in this rotten peace",
+          "description": "Real Madrid coach Jose Mourinho discusses their 1-1 draw with Athletic Club, including Aurélien Tchouaméni's red card.",
+          "published": "2026-12-06T20:37:41Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_SOC_Presser_Mourinho_after_1-1_draw_in_LaLiga_There_are_a_lot_of_people_who_prefer_to_live_in/dm_261206_COM_SOC_Presser_Mourinho_after_1-1_draw_in_LaLiga_There_are_a_lot_of_people_who_prefer_to_live_in.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50706120/there-lot-people-prefer-live-rotten-peace"
         },
         {
-          "headline": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n",
-          "description": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.\n\n",
-          "published": "2026-12-06T22:34:06Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756541_3_594x334_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401882784"
+          "headline": "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
+          "description": "Florentino Pérez has undergone surgery on a ruptured Achilles tendon, Real Madrid have announced.",
+          "published": "2026-12-08T11:34:50Z",
+          "image": "https://a.espncdn.com/photo/2025/0119/r1440490_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles"
         }
       ]
     },
@@ -209,15 +235,15 @@
       "awayAbbr": "MIA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "startsIn": "12/8/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-08T00:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 42,
-        "away": 43
+        "home": 138,
+        "away": 110
       },
-      "minute": "8:54",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -228,25 +254,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
-          "description": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
-          "published": "2026-12-08T00:01:12Z",
-          "image": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+          "headline": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "description": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "published": "2026-12-08T06:54:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch"
         },
         {
-          "headline": "Bulls without Josh Giddey vs. Nets due to hamstring",
-          "description": "Bulls guard Josh Giddey missed Monday night's game against the Nets due to a sore right hamstring.",
-          "published": "2026-12-08T00:36:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring"
+          "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+          "description": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole",
+          "published": "2026-12-08T07:53:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"
         },
         {
-          "headline": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-          "description": "The NBA disputes Jontay Porter's claims it knew about his gambling addiction and how much he was betting before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN Porter \"violated the NBA's ",
-          "published": "2026-12-08T00:39:49Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
+          "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+          "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-",
+          "published": "2026-12-08T06:34:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
         }
       ]
     },
@@ -259,15 +285,15 @@
       "awayAbbr": "CHA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "startsIn": "12/8/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-08T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": 117,
+        "away": 111
       },
-      "minute": "11:33",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -278,25 +304,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Bulls without Josh Giddey vs. Nets due to hamstring",
-          "description": "Bulls guard Josh Giddey missed Monday night's game against the Nets due to a sore right hamstring.",
-          "published": "2026-12-08T00:36:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring"
+          "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
+          "description": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
+          "published": "2026-12-08T05:41:12Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
         },
         {
-          "headline": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-          "description": "The NBA disputes Jontay Porter's claims it knew about his gambling addiction and how much he was betting before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN Porter \"violated the NBA's ",
-          "published": "2026-12-08T00:39:49Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
+          "headline": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "description": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "published": "2026-12-08T06:54:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch"
         },
         {
-          "headline": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
-          "description": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
-          "published": "2026-12-08T00:01:12Z",
-          "image": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+          "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+          "description": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole",
+          "published": "2026-12-08T07:53:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"
         }
       ]
     },
@@ -309,69 +335,44 @@
       "awayAbbr": "BKN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "startsIn": "12/8/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-08T01:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 91,
+        "away": 118
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.8,
-          "a": 2.06
-        }
-      },
-      "fair": {
-        "h": 1.87,
-        "d": null,
-        "a": 2.14
-      },
-      "open": {
-        "h": 1.72,
-        "d": null,
-        "a": 2.16
-      },
-      "movement": [
-        1.72,
-        1.8
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 226.5,
-        "over": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.04
-      },
       "newsItems": [
         {
-          "headline": "Bulls without Josh Giddey vs. Nets due to hamstring",
-          "description": "Bulls guard Josh Giddey missed Monday night's game against the Nets due to a sore right hamstring.",
-          "published": "2026-12-08T00:36:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring"
+          "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+          "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-",
+          "published": "2026-12-08T06:34:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
         },
         {
-          "headline": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-          "description": "The NBA disputes Jontay Porter's claims it knew about his gambling addiction and how much he was betting before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN Porter \"violated the NBA's ",
-          "published": "2026-12-08T00:39:49Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
+          "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
+          "description": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
+          "published": "2026-12-08T05:41:12Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
         },
         {
-          "headline": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
-          "description": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
-          "published": "2026-12-08T00:01:12Z",
-          "image": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+          "headline": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "description": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+          "published": "2026-12-08T06:54:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch"
         }
       ]
     },
@@ -384,144 +385,44 @@
       "awayAbbr": "GS",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "startsIn": "12/8/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-08T01:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 119,
+        "away": 120
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.24,
-          "a": 1.68
-        }
-      },
-      "fair": {
-        "h": 2.33,
-        "d": null,
-        "a": 1.75
-      },
-      "open": {
-        "h": 2.21,
-        "d": null,
-        "a": 1.7
-      },
-      "movement": [
-        2.21,
-        2.24
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 234.5,
-        "over": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.04
-      },
       "newsItems": [
         {
-          "headline": "Bulls without Josh Giddey vs. Nets due to hamstring",
-          "description": "Bulls guard Josh Giddey missed Monday night's game against the Nets due to a sore right hamstring.",
-          "published": "2026-12-08T00:36:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring"
+          "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+          "description": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole",
+          "published": "2026-12-08T07:53:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"
         },
         {
-          "headline": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-          "description": "The NBA disputes Jontay Porter's claims it knew about his gambling addiction and how much he was betting before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN Porter \"violated the NBA's ",
-          "published": "2026-12-08T00:39:49Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
+          "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+          "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-",
+          "published": "2026-12-08T06:34:45Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
         },
         {
-          "headline": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
-          "description": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
-          "published": "2026-12-08T00:01:12Z",
-          "image": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873108",
-      "leagueId": "nfl",
-      "home": "Seattle Seahawks",
-      "away": "Dallas Cowboys",
-      "homeAbbr": "SEA",
-      "awayAbbr": "DAL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-      "startsIn": "12/8/2026, 1:15:00 AM",
-      "commenceISO": "2026-12-08T01:15Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.38,
-          "a": 3.17
-        }
-      },
-      "fair": {
-        "h": 1.44,
-        "d": null,
-        "a": 3.3
-      },
-      "open": {
-        "h": 1.44,
-        "d": null,
-        "a": 2.85
-      },
-      "movement": [
-        1.44,
-        1.38
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
-      "real": true,
-      "sample": false,
-      "totals": {
-        "line": 51.5,
-        "over": {
-          "o": 1.98,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.85,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.07
-      },
-      "newsItems": [
-        {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-        },
-        {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
-        },
-        {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
+          "description": "— Stephen Curry scored 47 points in his return from a nine-game absence, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 on Monday night.",
+          "published": "2026-12-08T04:14:48Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937106.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401937106"
         }
       ]
     },
@@ -553,25 +454,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -603,25 +504,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -653,25 +554,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-          "description": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
-          "published": "2026-12-07T23:17:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756758_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -703,25 +604,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -753,25 +654,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -803,25 +704,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -853,25 +754,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -903,25 +804,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -953,25 +854,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -1003,25 +904,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-          "description": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
-          "published": "2026-12-07T23:16:01Z",
-          "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -1053,25 +954,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -1103,25 +1004,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
@@ -1153,44 +1054,44 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
-          "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
-          "published": "2026-12-08T00:22:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance"
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
         },
         {
-          "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-          "published": "2026-12-08T00:05:15Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+          "headline": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+          "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
+          "published": "2026-12-08T11:00:13Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/allen_16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
         },
         {
-          "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
-          "published": "2026-12-08T00:21:47Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
+          "headline": "Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick",
+          "description": "The team argues they are not focused on Baltimore's draft standing with five games remaining.",
+          "published": "2026-12-08T11:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756957_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14"
         }
       ]
     },
     {
-      "id": "esp-401875011",
-      "leagueId": "seriea",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "homeAbbr": "VEN",
-      "awayAbbr": "SAS",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+      "id": "esp-401873108",
+      "leagueId": "nfl",
+      "home": "Seattle Seahawks",
+      "away": "Dallas Cowboys",
+      "homeAbbr": "SEA",
+      "awayAbbr": "DAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "startsIn": "Final",
-      "commenceISO": "2026-12-07T17:30Z",
+      "commenceISO": "2026-12-08T01:15Z",
       "live": false,
       "status": "final",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": 36,
+        "away": 10
       },
       "minute": null,
       "prices": {},
@@ -1201,6 +1102,82 @@
       "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
+      "newsItems": [
+        {
+          "headline": "After 36-10 loss, Jerry Jones adamant Cowboys won't make coaching change in season",
+          "description": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer 's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coachin",
+          "published": "2026-12-08T07:08:20Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757160_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season"
+        },
+        {
+          "headline": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+          "description": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+          "published": "2026-12-08T06:22:18Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1208/514a28fe-a09b-47c8-a6b1-86cdde4e19c3/514a28fe-a09b-47c8-a6b1-86cdde4e19c3.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50720120/svp-mccourty-rip-embarrassing-cowboys-blowout-loss-mnf"
+        },
+        {
+          "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+          "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+          "published": "2026-12-08T11:27:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
+        }
+      ]
+    },
+    {
+      "id": "esp-401874775",
+      "leagueId": "seriea",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "homeAbbr": "UDI",
+      "awayAbbr": "FRO",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+      "startsIn": "12/11/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-11T19:45Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 3,
+          "a": 2.05,
+          "d": 3.7
+        }
+      },
+      "fair": {
+        "h": 3.27,
+        "d": 4.04,
+        "a": 2.24
+      },
+      "open": {
+        "h": 2.65,
+        "d": 3.6,
+        "a": 2.25
+      },
+      "movement": [
+        2.65,
+        3
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 3.5,
+        "over": {
+          "o": 2.15,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.65,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.3
+      },
       "newsItems": [
         {
           "headline": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
@@ -1226,81 +1203,57 @@
       ]
     },
     {
-      "id": "esp-401875107",
-      "leagueId": "seriea",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "homeAbbr": "FIO",
-      "awayAbbr": "CAG",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-07T19:45Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
-          "description": "AC Milan moved level on points with rivals Inter after substitute Ardon Jashari's late overhead kick saw them beat strugglers Parma 1-0 at San Siro on Sunday for a fifth straight Serie A win.",
-          "published": "2026-12-06T21:57:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401874995"
-        },
-        {
-          "headline": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
-          "description": "Scott McTominay missed a penalty as Napoli suffered a 1-0 defeat at home to Lecce in Serie A on Saturday.",
-          "published": "2026-12-05T22:48:09Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756079_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce"
-        },
-        {
-          "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-          "description": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
-          "published": "2026-12-03T21:48:10Z",
-          "image": "https://a.espncdn.com/photo/2026/1203/r1755257_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
-        }
-      ]
-    },
-    {
-      "id": "esp-401884711",
+      "id": "esp-401884704",
       "leagueId": "bundes",
-      "home": "Schalke 04",
-      "away": "Borussia Dortmund",
-      "homeAbbr": "S04",
-      "awayAbbr": "DOR",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T14:30Z",
+      "home": "Hamburg SV",
+      "away": "Schalke 04",
+      "homeAbbr": "HSV",
+      "awayAbbr": "S04",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+      "startsIn": "12/11/2026, 7:30:00 PM",
+      "commenceISO": "2026-12-11T19:30Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 2.25,
+          "a": 2.85,
+          "d": 3.4
+        }
+      },
+      "fair": {
+        "h": 2.45,
+        "d": 3.7,
+        "a": 3.1
+      },
+      "open": {
+        "h": 2.15,
+        "d": 3.45,
+        "a": 2.85
+      },
+      "movement": [
+        2.15,
+        2.25
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.74,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.87
+      },
       "newsItems": [
         {
           "headline": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
@@ -1312,59 +1265,9 @@
         {
           "headline": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
           "description": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
-          "published": "2026-12-07T22:47:14Z",
+          "published": "2026-12-08T03:58:10Z",
           "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
-          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
-          "published": "2026-12-05T09:44:04Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
-        }
-      ]
-    },
-    {
-      "id": "esp-401884710",
-      "leagueId": "bundes",
-      "home": "SV Elversberg",
-      "away": "VfB Stuttgart",
-      "homeAbbr": "ELV",
-      "awayAbbr": "VFB",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T16:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 5,
-        "away": 2
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
-          "description": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
-          "published": "2026-12-07T22:47:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
-        },
-        {
-          "headline": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
-          "description": "Dozens of fans of German clubs Schalke and Borussia Dortmund clashed in the stands ahead of kickoff in one of the country's biggest rivalries on Sunday.",
-          "published": "2026-12-06T18:59:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga"
         },
         {
           "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
@@ -1392,15 +1295,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.3,
-          "a": 2.8,
-          "d": 3.9
+          "h": 2.15,
+          "a": 3,
+          "d": 4
         }
       },
       "fair": {
-        "h": 2.41,
-        "d": 4.09,
-        "a": 2.94
+        "h": 2.25,
+        "d": 4.19,
+        "a": 3.15
       },
       "open": {
         "h": 2.6,
@@ -1409,7 +1312,7 @@
       },
       "movement": [
         2.6,
-        2.3
+        2.15
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1418,36 +1321,36 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.83,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 1.9
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "Burley: Arteta has made Arsenal too robotic",
           "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
           "published": "2026-12-07T23:24:47Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         }
       ]
     },
@@ -1469,14 +1372,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.17,
-          "a": 13,
+          "a": 14,
           "d": 8.5
         }
       },
       "fair": {
-        "h": 1.23,
-        "d": 8.92,
-        "a": 13.64
+        "h": 1.22,
+        "d": 8.87,
+        "a": 14.61
       },
       "open": {
         "h": 1.2,
@@ -1492,38 +1395,38 @@
       "real": true,
       "sample": false,
       "totals": {
-        "line": 4.5,
+        "line": 3.5,
         "over": {
-          "o": 2.35,
+          "o": 1.67,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.59,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 2.48
+        "fairOver": 1.74
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "Burley: Arteta has made Arsenal too robotic",
           "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
           "published": "2026-12-07T23:24:47Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         }
       ]
     },
@@ -1544,15 +1447,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.6,
-          "a": 2.6,
-          "d": 3.65
+          "h": 2.5,
+          "a": 2.75,
+          "d": 3.55
         }
       },
       "fair": {
-        "h": 2.71,
-        "d": 3.81,
-        "a": 2.71
+        "h": 2.61,
+        "d": 3.71,
+        "a": 2.87
       },
       "open": {
         "h": 2.5,
@@ -1561,7 +1464,7 @@
       },
       "movement": [
         2.5,
-        2.6
+        2.5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1570,36 +1473,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.57,
+          "o": 1.65,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.4,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.65
+        "fairOver": 1.73
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "Burley: Arteta has made Arsenal too robotic",
           "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
           "published": "2026-12-07T23:24:47Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         }
       ]
     },
@@ -1620,15 +1523,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.48,
-          "a": 6,
-          "d": 4.9
+          "h": 1.53,
+          "a": 5.75,
+          "d": 4.7
         }
       },
       "fair": {
-        "h": 1.55,
-        "d": 5.13,
-        "a": 6.28
+        "h": 1.59,
+        "d": 4.89,
+        "a": 5.98
       },
       "open": {
         "h": 1.57,
@@ -1637,7 +1540,7 @@
       },
       "movement": [
         1.57,
-        1.48
+        1.53
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1646,36 +1549,36 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.05,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.74,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.18
+        "fairOver": 2.11
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "Burley: Arteta has made Arsenal too robotic",
           "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
           "published": "2026-12-07T23:24:47Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         }
       ]
     },
@@ -1697,14 +1600,14 @@
       "prices": {
         "DraftKings": {
           "h": 3.6,
-          "a": 1.91,
-          "d": 4
+          "a": 1.95,
+          "d": 3.9
         }
       },
       "fair": {
-        "h": 3.78,
-        "d": 4.21,
-        "a": 2.01
+        "h": 3.77,
+        "d": 4.08,
+        "a": 2.04
       },
       "open": {
         "h": 3.7,
@@ -1726,10 +1629,10 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.71,
+          "o": 1.69,
           "b": "DraftKings"
         },
-        "fairOver": 2.26
+        "fairOver": 2.27
       },
       "newsItems": [
         {
@@ -1740,18 +1643,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique"
         },
         {
-          "headline": "Burley: Arteta has made Arsenal too robotic",
-          "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
-          "published": "2026-12-07T23:24:47Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
         },
         {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
         }
       ]
     },
@@ -1772,15 +1675,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.95,
-          "a": 3.2,
-          "d": 4.3
+          "h": 2,
+          "a": 3.15,
+          "d": 4.2
         }
       },
       "fair": {
-        "h": 2.06,
-        "d": 4.55,
-        "a": 3.39
+        "h": 2.11,
+        "d": 4.43,
+        "a": 3.33
       },
       "open": {
         "h": 1.77,
@@ -1789,7 +1692,7 @@
       },
       "movement": [
         1.77,
-        1.95
+        2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1798,16 +1701,23 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.74,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.1,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.83
+        "fairOver": 1.9
       },
       "newsItems": [
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
           "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
@@ -1821,13 +1731,6 @@
           "published": "2026-12-07T23:22:11Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
-        },
-        {
-          "headline": "Mauricio Pochettino: Man United pre-match plans unchanged after fan protest",
-          "description": "Mauricio Pochettino has said Manchester United will stick to their pre-match plans before facing RB Leipzig despite having their preparations disrupted before playing Coventry.",
-          "published": "2026-12-07T15:36:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756864_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest"
         }
       ]
     },
@@ -1848,15 +1751,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.14,
-          "a": 16,
-          "d": 9.5
+          "h": 1.19,
+          "a": 12,
+          "d": 8
         }
       },
       "fair": {
-        "h": 1.19,
-        "d": 9.93,
-        "a": 16.72
+        "h": 1.25,
+        "d": 8.39,
+        "a": 12.58
       },
       "open": {
         "h": 1.15,
@@ -1865,45 +1768,45 @@
       },
       "movement": [
         1.15,
-        1.14
+        1.19
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 4.5,
+        "line": 3.5,
         "over": {
-          "o": 2.3,
+          "o": 1.65,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.63,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 2.41
+        "fairOver": 1.73
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
+        {
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
+        },
         {
           "headline": "Burley: Arteta has made Arsenal too robotic",
           "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
           "published": "2026-12-07T23:24:47Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
-          "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
-          "published": "2026-12-07T23:22:19Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         }
       ]
     },
@@ -1924,15 +1827,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.95,
-          "a": 3.3,
-          "d": 4.2
+          "h": 2,
+          "a": 3.2,
+          "d": 4.1
         }
       },
       "fair": {
-        "h": 2.06,
-        "d": 4.43,
-        "a": 3.48
+        "h": 2.11,
+        "d": 4.33,
+        "a": 3.38
       },
       "open": {
         "h": 1.71,
@@ -1941,7 +1844,7 @@
       },
       "movement": [
         1.71,
-        1.95
+        2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1975,11 +1878,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
         },
         {
-          "headline": "Mauricio Pochettino: Man United pre-match plans unchanged after fan protest",
-          "description": "Mauricio Pochettino has said Manchester United will stick to their pre-match plans before facing RB Leipzig despite having their preparations disrupted before playing Coventry.",
-          "published": "2026-12-07T15:36:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756864_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest"
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
         }
       ]
     },
@@ -2001,14 +1904,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.8,
-          "a": 3.9,
+          "a": 3.8,
           "d": 4.3
         }
       },
       "fair": {
-        "h": 1.88,
-        "d": 4.49,
-        "a": 4.07
+        "h": 1.89,
+        "d": 4.52,
+        "a": 3.99
       },
       "open": {
         "h": 1.77,
@@ -2026,16 +1929,23 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "under": {
           "o": 1.77,
           "b": "DraftKings"
         },
-        "fairOver": 2.16
+        "under": {
+          "o": 2.05,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.86
       },
       "newsItems": [
+        {
+          "headline": "ESPN FC's favorite home, away and third kits from Champions League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Champions League clubs (and a few past winners) to come up with ESPN's favorite shirts.",
+          "published": "2026-12-08T08:47:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_02_16x9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50685351/espn-fc-favorite-champions-league-kits"
+        },
         {
           "headline": "How must Pochettino manage Man United's fans and players during this difficult period?",
           "description": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
@@ -2044,147 +1954,66 @@
           "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period"
         },
         {
-          "headline": "Burley: Arteta has made Arsenal too robotic",
-          "description": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
-          "published": "2026-12-07T23:24:47Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Burley_Arteta_has_made_Arsenal_too_robotic_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic"
-        },
-        {
-          "headline": "Onuoha: Someone will end up looking silly over Man City case",
-          "description": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
-          "published": "2026-12-07T23:22:11Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7/dm_261207_COM_SOC_ANALYSIS_Onuoha_Someone_will_end_up_looking_silly_over_Man_City_case_2026_12_7.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case"
+          "headline": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+          "description": "There's no obvious favorite to win the UEFA Champions League this season anymore. What is each team's flaw that might unravel their hopes?",
+          "published": "2026-12-08T08:34:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern"
         }
       ]
     },
     {
-      "id": "esp-401876377",
+      "id": "esp-401876375",
       "leagueId": "ligue1",
-      "home": "Troyes",
-      "away": "Lyon",
-      "homeAbbr": "TRY",
-      "awayAbbr": "LYON",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T14:00Z",
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "homeAbbr": "AUX",
+      "awayAbbr": "TOU",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "startsIn": "12/11/2026, 7:45:00 PM",
+      "commenceISO": "2026-12-11T19:45Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 2
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
-          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
-          "published": "2026-12-05T00:38:51Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
-        },
-        {
-          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
-          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
-          "published": "2026-12-03T23:41:29Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
-        },
-        {
-          "headline": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "published": "2026-12-02T09:12:07Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+      "prices": {
+        "DraftKings": {
+          "h": 4,
+          "a": 1.83,
+          "d": 3.7
         }
-      ]
-    },
-    {
-      "id": "esp-401876380",
-      "leagueId": "ligue1",
-      "home": "Stade Rennais",
-      "away": "Brest",
-      "homeAbbr": "REN",
-      "awayAbbr": "BRE",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T16:15Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 4,
-        "away": 3
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "fair": {
+        "h": 4.27,
+        "d": 3.95,
+        "a": 1.95
+      },
+      "open": {
+        "h": 3.35,
+        "d": 3.55,
+        "a": 2.05
+      },
+      "movement": [
+        3.35,
+        4
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
-      "newsItems": [
-        {
-          "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
-          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
-          "published": "2026-12-05T00:38:51Z",
-          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 1.77,
+          "b": "DraftKings"
         },
-        {
-          "headline": "Luis Enrique reveals he has 'already finished' GTA VI",
-          "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
-          "published": "2026-12-03T23:41:29Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI/dm_261203_Luis_Enrique_reveals_he_has_already_finished_GTA_VI.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi"
+        "under": {
+          "o": 2,
+          "b": "DraftKings"
         },
-        {
-          "headline": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "published": "2026-12-02T09:12:07Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        }
-      ]
-    },
-    {
-      "id": "esp-401876383",
-      "leagueId": "ligue1",
-      "home": "Marseille",
-      "away": "Nice",
-      "homeAbbr": "OLM",
-      "awayAbbr": "NICE",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-06T19:45Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 1,
-        "away": 0
+        "fairOver": 1.89
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
       "newsItems": [
         {
           "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
@@ -2226,15 +2055,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.25,
-          "a": 2.15,
-          "d": 3.65
+          "h": 3.4,
+          "a": 2.05,
+          "d": 3.7
         }
       },
       "fair": {
-        "h": 3.4,
-        "d": 3.82,
-        "a": 2.25
+        "h": 3.58,
+        "d": 3.89,
+        "a": 2.16
       },
       "open": {
         "h": 3.3,
@@ -2243,7 +2072,7 @@
       },
       "movement": [
         3.3,
-        3.25
+        3.4
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2252,14 +2081,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.71,
+          "o": 1.65,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.81
+        "fairOver": 1.75
       },
       "newsItems": [
         {
@@ -2378,15 +2207,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.15,
-          "a": 2.25,
-          "d": 3.45
+          "h": 3.25,
+          "a": 2.15,
+          "d": 3.55
         }
       },
       "fair": {
-        "h": 3.31,
-        "d": 3.63,
-        "a": 2.37
+        "h": 3.43,
+        "d": 3.74,
+        "a": 2.27
       },
       "open": {
         "h": 3.2,
@@ -2395,7 +2224,7 @@
       },
       "movement": [
         3.2,
-        3.15
+        3.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2404,14 +2233,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.87,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.91,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 1.9
       },
       "newsItems": [
         {
@@ -2454,15 +2283,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.69,
-          "a": 4.5,
-          "d": 4.2
+          "h": 1.63,
+          "a": 5,
+          "d": 4.3
         }
       },
       "fair": {
-        "h": 1.78,
-        "d": 4.42,
-        "a": 4.73
+        "h": 1.71,
+        "d": 4.5,
+        "a": 5.23
       },
       "open": {
         "h": 1.77,
@@ -2471,7 +2300,7 @@
       },
       "movement": [
         1.77,
-        1.69
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2480,14 +2309,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.65,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.73
       },
       "newsItems": [
         {
@@ -2530,15 +2359,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.67,
-          "a": 4.7,
-          "d": 4.3
+          "h": 1.63,
+          "a": 4.9,
+          "d": 4.4
         }
       },
       "fair": {
-        "h": 1.74,
-        "d": 4.49,
-        "a": 4.91
+        "h": 1.7,
+        "d": 4.6,
+        "a": 5.12
       },
       "open": {
         "h": 1.67,
@@ -2547,7 +2376,7 @@
       },
       "movement": [
         1.67,
-        1.67
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2556,14 +2385,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.25,
+          "o": 2.2,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.65,
           "b": "DraftKings"
         },
-        "fairOver": 2.36
+        "fairOver": 2.33
       },
       "newsItems": [
         {
@@ -2606,15 +2435,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.77,
-          "a": 4.6,
-          "d": 3.75
+          "h": 1.74,
+          "a": 4.7,
+          "d": 3.8
         }
       },
       "fair": {
-        "h": 1.86,
-        "d": 3.93,
-        "a": 4.83
+        "h": 1.83,
+        "d": 3.99,
+        "a": 4.94
       },
       "open": {
         "h": 1.77,
@@ -2623,7 +2452,7 @@
       },
       "movement": [
         1.77,
-        1.77
+        1.74
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2636,10 +2465,10 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.77,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.13
+        "fairOver": 2.11
       },
       "newsItems": [
         {
@@ -2682,15 +2511,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.49,
-          "a": 6.5,
-          "d": 4.6
+          "h": 1.44,
+          "a": 7,
+          "d": 4.7
         }
       },
       "fair": {
-        "h": 1.55,
-        "d": 4.79,
-        "a": 6.78
+        "h": 1.51,
+        "d": 4.94,
+        "a": 7.35
       },
       "open": {
         "h": 1.54,
@@ -2699,7 +2528,7 @@
       },
       "movement": [
         1.54,
-        1.49
+        1.44
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2708,14 +2537,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.65,
+          "o": 1.67,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.25,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.73
+        "fairOver": 1.76
       },
       "newsItems": [
         {
@@ -2758,15 +2587,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.3,
-          "a": 2.85,
-          "d": 3.75
+          "h": 2.25,
+          "a": 3.05,
+          "d": 3.6
         }
       },
       "fair": {
-        "h": 2.42,
-        "d": 3.95,
-        "a": 3
+        "h": 2.36,
+        "d": 3.78,
+        "a": 3.2
       },
       "open": {
         "h": 2.3,
@@ -2775,7 +2604,7 @@
       },
       "movement": [
         2.3,
-        2.3
+        2.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2784,14 +2613,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.59,
+          "o": 1.71,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.1,
           "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "fairOver": 1.81
       },
       "newsItems": [
         {
@@ -3105,28 +2934,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-08T00:43:05.005Z",
-  "generatedAt": "2026-12-08T00:43:05.005Z",
+  "updatedAt": "2026-12-08T11:44:24.724Z",
+  "generatedAt": "2026-12-08T11:44:24.724Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-08T00:43:05.005Z",
-    "scoresUpdatedAt": "2026-12-08T00:43:05.005Z",
+    "oddsUpdatedAt": "2026-12-08T11:44:24.724Z",
+    "scoresUpdatedAt": "2026-12-08T11:44:24.724Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 50
+      "real": 46
     },
-    "historyPoints": 6151,
+    "historyPoints": 6157,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-08T00:43:05.005Z",
+        "updatedAt": "2026-12-08T11:44:24.724Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -3174,9 +3003,9 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-08T00:43:05.618Z",
+        "lastOk": "2026-12-08T11:44:25.446Z",
         "lastError": null,
-        "count": 50
+        "count": 46
       },
       "sportybet": {
         "ok": false,
@@ -3188,21 +3017,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-08T00:43:14.742Z",
+        "lastOk": "2026-12-08T11:44:35.152Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-08T00:43:15.388Z",
+        "lastOk": "2026-12-08T11:44:36.208Z",
         "lastError": null,
-        "count": 50
+        "count": 46
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-08T00:43:15.389Z",
+        "lastOk": "2026-12-08T11:44:36.209Z",
         "lastError": null,
         "count": 0
       }
