@@ -54,18 +54,18 @@
       },
       "newsItems": [
         {
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+        },
+        {
           "headline": "Newcastle plan to build new stadium and knock down St James' Park",
           "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
           "published": "2026-12-16T13:09:53Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760636_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
           "headline": "Jurriën Timber signs new Arsenal contract through to 2031",
@@ -93,15 +93,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.38,
-          "a": 7.5,
-          "d": 4.9
+          "h": 1.39,
+          "a": 8,
+          "d": 5
         }
       },
       "fair": {
-        "h": 1.47,
-        "d": 5.2,
-        "a": 7.97
+        "h": 1.45,
+        "d": 5.22,
+        "a": 8.36
       },
       "open": {
         "h": 1.49,
@@ -110,7 +110,7 @@
       },
       "movement": [
         1.49,
-        1.38
+        1.39
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -119,14 +119,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.3,
+          "o": 2.35,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.59,
           "b": "DraftKings"
         },
-        "fairOver": 2.45
+        "fairOver": 2.48
       },
       "newsItems": [
         {
@@ -144,11 +144,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
         },
         {
-          "headline": "Newcastle plan to build new stadium and knock down St James' Park",
-          "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
-          "published": "2026-12-16T13:09:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760636_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium"
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         }
       ]
     },
@@ -170,14 +170,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.8,
-          "a": 4.3,
-          "d": 3.7
+          "a": 4.4,
+          "d": 3.75
         }
       },
       "fair": {
-        "h": 1.91,
-        "d": 3.92,
-        "a": 4.55
+        "h": 1.89,
+        "d": 3.94,
+        "a": 4.62
       },
       "open": {
         "h": 1.87,
@@ -199,16 +199,16 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.8,
+          "o": 1.83,
           "b": "DraftKings"
         },
-        "fairOver": 2.08
+        "fairOver": 2.07
       },
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
           "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
+          "published": "2026-12-16T14:42:17Z",
           "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
@@ -245,15 +245,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.24,
-          "a": 9.5,
-          "d": 7
+          "h": 1.25,
+          "a": 10,
+          "d": 6.5
         }
       },
       "fair": {
-        "h": 1.31,
-        "d": 7.38,
-        "a": 10.02
+        "h": 1.32,
+        "d": 6.85,
+        "a": 10.54
       },
       "open": {
         "h": 1.19,
@@ -262,7 +262,7 @@
       },
       "movement": [
         1.19,
-        1.24
+        1.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -275,16 +275,16 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.77,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.13
+        "fairOver": 2.11
       },
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
           "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
+          "published": "2026-12-16T14:42:17Z",
           "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
@@ -321,15 +321,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.91,
-          "a": 3.7,
-          "d": 3.8
+          "h": 1.83,
+          "a": 3.95,
+          "d": 3.95
         }
       },
       "fair": {
-        "h": 2.02,
-        "d": 4.02,
-        "a": 3.91
+        "h": 1.93,
+        "d": 4.16,
+        "a": 4.16
       },
       "open": {
         "h": 1.77,
@@ -338,7 +338,7 @@
       },
       "movement": [
         1.77,
-        1.91
+        1.83
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -351,16 +351,16 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.2,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.75
+        "fairOver": 1.73
       },
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
           "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
+          "published": "2026-12-16T14:42:17Z",
           "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
@@ -434,18 +434,18 @@
       },
       "newsItems": [
         {
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+        },
+        {
           "headline": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
           "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tu",
           "published": "2026-12-16T12:28:17Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
           "headline": "Celta Vigo goalkeeper Radu saves penalty days after robbery at his home",
@@ -475,13 +475,13 @@
         "DraftKings": {
           "h": 2.1,
           "a": 3.55,
-          "d": 3.35
+          "d": 3.4
         }
       },
       "fair": {
-        "h": 2.22,
-        "d": 3.54,
-        "a": 3.75
+        "h": 2.21,
+        "d": 3.58,
+        "a": 3.73
       },
       "open": {
         "h": 2.15,
@@ -503,10 +503,10 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.71,
+          "o": 1.74,
           "b": "DraftKings"
         },
-        "fairOver": 2.23
+        "fairOver": 2.21
       },
       "newsItems": [
         {
@@ -524,11 +524,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50783407/espanyol-vs-celta-vigo-game-highlights"
         },
         {
-          "headline": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
-          "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tu",
-          "published": "2026-12-16T12:28:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         }
       ]
     },
@@ -549,15 +549,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3,
+          "h": 3.05,
           "a": 2.25,
-          "d": 3.55
+          "d": 3.6
         }
       },
       "fair": {
-        "h": 3.18,
-        "d": 3.76,
-        "a": 2.38
+        "h": 3.2,
+        "d": 3.78,
+        "a": 2.36
       },
       "open": {
         "h": 2.7,
@@ -566,7 +566,7 @@
       },
       "movement": [
         2.7,
-        3
+        3.05
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -575,11 +575,11 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.71,
+          "o": 1.74,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.05,
+          "o": 2.1,
           "b": "DraftKings"
         },
         "fairOver": 1.83
@@ -593,18 +593,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50778902/jose-mourinho-la-liga-pep-guardiola-record-previously-held"
         },
         {
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+        },
+        {
           "headline": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
           "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tu",
           "published": "2026-12-16T12:28:17Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         }
       ]
     },
@@ -626,14 +626,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.13,
-          "a": 15,
-          "d": 10
+          "a": 16,
+          "d": 10.5
         }
       },
       "fair": {
-        "h": 1.19,
-        "d": 10.52,
-        "a": 15.77
+        "h": 1.18,
+        "d": 10.95,
+        "a": 16.68
       },
       "open": {
         "h": 1.11,
@@ -662,18 +662,18 @@
       },
       "newsItems": [
         {
+          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "published": "2026-12-16T14:42:17Z",
+          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+        },
+        {
           "headline": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
           "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tu",
           "published": "2026-12-16T12:28:17Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T11:58:02Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
           "headline": "José Mourinho breaks LaLiga record previously held by Pep Guardiola after Real Madrid win",
@@ -685,102 +685,977 @@
       ]
     },
     {
-      "id": "esp-401910115",
+      "id": "esp-401910117",
       "leagueId": "nba",
-      "home": "Cleveland Cavaliers",
-      "away": "San Antonio Spurs",
-      "homeAbbr": "CLE",
-      "awayAbbr": "SA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-16T01:00Z",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "homeAbbr": "BOS",
+      "awayAbbr": "WSH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "startsIn": "12/17/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 113,
-        "away": 117
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.18,
+          "a": 5.09
+        }
+      },
+      "fair": {
+        "h": 1.23,
+        "d": null,
+        "a": 5.31
+      },
+      "open": {
+        "h": 1.18,
+        "d": null,
+        "a": 5.19
+      },
+      "movement": [
+        1.18,
+        1.18
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 217.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
       "newsItems": [
         {
-          "headline": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
-          "description": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers.",
-          "published": "2026-12-16T12:10:52Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760594_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
         },
         {
-          "headline": "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers",
-          "description": "- Victor Wembanyama scored 19 of his 39 points in the fourth quarter - including nine straight points during a decisive stretch - and the San Antonio Spurs beat the Cleveland Cavaliers 117-113 for their fifth straight wi",
-          "published": "2026-12-16T05:41:57Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910115.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910115"
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
         },
         {
-          "headline": "NBA Power Rankings: Every team's most impactful bench player",
-          "description": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-          "published": "2026-12-16T13:25:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/nba_power_rankings_26_12_09_16x9_1296x729.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
         }
       ]
     },
     {
-      "id": "esp-401910116",
+      "id": "esp-401910118",
       "leagueId": "nba",
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets",
-      "homeAbbr": "POR",
-      "awayAbbr": "DEN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-16T04:00Z",
+      "home": "Charlotte Hornets",
+      "away": "LA Clippers",
+      "homeAbbr": "CHA",
+      "awayAbbr": "LAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "startsIn": "12/17/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 111,
-        "away": 120
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.63,
+          "a": 2.35
+        }
+      },
+      "fair": {
+        "h": 1.69,
+        "d": null,
+        "a": 2.44
+      },
+      "open": {
+        "h": 1.72,
+        "d": null,
+        "a": 2.18
+      },
+      "movement": [
+        1.72,
+        1.63
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 210.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
       "newsItems": [
         {
-          "headline": "Denver Nuggets vs. Portland Trail Blazers: Game Highlights",
-          "description": "Denver Nuggets vs. Portland Trail Blazers: Game Highlights",
-          "published": "2026-12-16T07:16:39Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/14efcc7f-d3fb-4ace-bb7b-250310dd1c96/14efcc7f-d3fb-4ace-bb7b-250310dd1c96.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50796351/game-highlights"
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
         },
         {
-          "headline": "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers",
-          "description": "— Nikola Jokic scored 30 points before he was ejected in the fourth quarter for an altercation with Portland guard Ja Morant, and the Denver Nuggets handed the Trail Blazers their fourth straight loss with a 120-111 vict",
-          "published": "2026-12-16T07:14:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910116.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910116"
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
         },
         {
-          "headline": "NBA Power Rankings: Every team's most impactful bench player",
-          "description": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-          "published": "2026-12-16T13:25:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1208/nba_power_rankings_26_12_09_16x9_1296x729.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910119",
+      "leagueId": "nba",
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns",
+      "homeAbbr": "DET",
+      "awayAbbr": "PHX",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "startsIn": "12/17/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-17T00:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.5,
+          "a": 2.68
+        }
+      },
+      "fair": {
+        "h": 1.56,
+        "d": null,
+        "a": 2.79
+      },
+      "open": {
+        "h": 1.52,
+        "d": null,
+        "a": 2.6
+      },
+      "movement": [
+        1.52,
+        1.5
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 214.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.02
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910120",
+      "leagueId": "nba",
+      "home": "Indiana Pacers",
+      "away": "Golden State Warriors",
+      "homeAbbr": "IND",
+      "awayAbbr": "GS",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "startsIn": "12/17/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-17T00:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.47,
+          "a": 2.78
+        }
+      },
+      "fair": {
+        "h": 1.53,
+        "d": null,
+        "a": 2.89
+      },
+      "open": {
+        "h": 1.88,
+        "d": null,
+        "a": 1.97
+      },
+      "movement": [
+        1.88,
+        1.47
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 226.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910121",
+      "leagueId": "nba",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "homeAbbr": "ORL",
+      "awayAbbr": "CLE",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "startsIn": "12/17/2026, 12:00:00 AM",
+      "commenceISO": "2026-12-17T00:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.74,
+          "a": 2.15
+        }
+      },
+      "fair": {
+        "h": 1.81,
+        "d": null,
+        "a": 2.24
+      },
+      "open": {
+        "h": 1.62,
+        "d": null,
+        "a": 2.35
+      },
+      "movement": [
+        1.62,
+        1.74
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 220.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910122",
+      "leagueId": "nba",
+      "home": "Brooklyn Nets",
+      "away": "Dallas Mavericks",
+      "homeAbbr": "BKN",
+      "awayAbbr": "DAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "startsIn": "12/17/2026, 12:30:00 AM",
+      "commenceISO": "2026-12-17T00:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.59,
+          "a": 1.52
+        }
+      },
+      "fair": {
+        "h": 2.7,
+        "d": null,
+        "a": 1.59
+      },
+      "open": {
+        "h": 2.28,
+        "d": null,
+        "a": 1.66
+      },
+      "movement": [
+        2.28,
+        2.59
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910123",
+      "leagueId": "nba",
+      "home": "Toronto Raptors",
+      "away": "San Antonio Spurs",
+      "homeAbbr": "TOR",
+      "awayAbbr": "SA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "startsIn": "12/17/2026, 12:30:00 AM",
+      "commenceISO": "2026-12-17T00:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.58,
+          "a": 2.45
+        }
+      },
+      "fair": {
+        "h": 1.64,
+        "d": null,
+        "a": 2.55
+      },
+      "open": {
+        "h": 2.04,
+        "d": null,
+        "a": 1.81
+      },
+      "movement": [
+        2.04,
+        1.58
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 217.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.94,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910124",
+      "leagueId": "nba",
+      "home": "Chicago Bulls",
+      "away": "Utah Jazz",
+      "homeAbbr": "CHI",
+      "awayAbbr": "UTAH",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "startsIn": "12/17/2026, 1:00:00 AM",
+      "commenceISO": "2026-12-17T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.93,
+          "a": 1.91
+        }
+      },
+      "fair": {
+        "h": 2.01,
+        "d": null,
+        "a": 1.99
+      },
+      "open": {
+        "h": 1.86,
+        "d": null,
+        "a": 1.98
+      },
+      "movement": [
+        1.86,
+        1.93
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 236.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910125",
+      "leagueId": "nba",
+      "home": "Memphis Grizzlies",
+      "away": "Miami Heat",
+      "homeAbbr": "MEM",
+      "awayAbbr": "MIA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "startsIn": "12/17/2026, 1:00:00 AM",
+      "commenceISO": "2026-12-17T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.98,
+          "a": 1.86
+        }
+      },
+      "fair": {
+        "h": 2.06,
+        "d": null,
+        "a": 1.94
+      },
+      "open": {
+        "h": 2.06,
+        "d": null,
+        "a": 1.79
+      },
+      "movement": [
+        2.06,
+        1.98
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 228.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.03
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910126",
+      "leagueId": "nba",
+      "home": "New Orleans Pelicans",
+      "away": "New York Knicks",
+      "homeAbbr": "NO",
+      "awayAbbr": "NY",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "startsIn": "12/17/2026, 1:00:00 AM",
+      "commenceISO": "2026-12-17T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.99,
+          "a": 1.41
+        }
+      },
+      "fair": {
+        "h": 3.12,
+        "d": null,
+        "a": 1.47
+      },
+      "open": {
+        "h": 2.99,
+        "d": null,
+        "a": 1.41
+      },
+      "movement": [
+        2.99,
+        2.99
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.94,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910127",
+      "leagueId": "nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "homeAbbr": "OKC",
+      "awayAbbr": "SAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "startsIn": "12/17/2026, 1:00:00 AM",
+      "commenceISO": "2026-12-17T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.14,
+          "a": 6.03
+        }
+      },
+      "fair": {
+        "h": 1.19,
+        "d": null,
+        "a": 6.29
+      },
+      "open": {
+        "h": 1.1,
+        "d": null,
+        "a": 7.4
+      },
+      "movement": [
+        1.1,
+        1.14
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910128",
+      "leagueId": "nba",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "homeAbbr": "HOU",
+      "awayAbbr": "MIL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "startsIn": "12/17/2026, 1:30:00 AM",
+      "commenceISO": "2026-12-17T01:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.11,
+          "a": 7.2
+        }
+      },
+      "fair": {
+        "h": 1.15,
+        "d": null,
+        "a": 7.49
+      },
+      "open": {
+        "h": 1.1,
+        "d": null,
+        "a": 7.4
+      },
+      "movement": [
+        1.1,
+        1.11
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 229.5,
+        "over": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.96
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910129",
+      "leagueId": "nba",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "homeAbbr": "MIN",
+      "awayAbbr": "LAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "startsIn": "12/17/2026, 2:30:00 AM",
+      "commenceISO": "2026-12-17T02:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.65,
+          "a": 2.3
+        }
+      },
+      "fair": {
+        "h": 1.72,
+        "d": null,
+        "a": 2.39
+      },
+      "open": {
+        "h": 1.79,
+        "d": null,
+        "a": 2.08
+      },
+      "movement": [
+        1.79,
+        1.65
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 223.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
+          "published": "2026-12-16T22:04:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+        },
+        {
+          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
+          "published": "2026-12-16T21:13:08Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+        },
+        {
+          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+          "published": "2026-12-16T21:53:15Z",
+          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
         }
       ]
     },
@@ -801,14 +1676,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.41,
-          "a": 1.17
+          "h": 5.88,
+          "a": 1.15
         }
       },
       "fair": {
-        "h": 5.62,
+        "h": 6.11,
         "d": null,
-        "a": 1.22
+        "a": 1.2
       },
       "open": {
         "h": 1.7,
@@ -817,7 +1692,7 @@
       },
       "movement": [
         1.7,
-        5.41
+        5.88
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -826,36 +1701,36 @@
       "totals": {
         "line": 50.5,
         "over": {
-          "o": 1.92,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.91,
+          "o": 1.94,
           "b": "DraftKings"
         },
-        "fairOver": 2.01
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -876,12 +1751,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.8,
-          "a": 1.15
+          "h": 5.66,
+          "a": 1.16
         }
       },
       "fair": {
-        "h": 6.04,
+        "h": 5.88,
         "d": null,
         "a": 1.2
       },
@@ -892,7 +1767,7 @@
       },
       "movement": [
         1.87,
-        5.8
+        5.66
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -912,25 +1787,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -951,14 +1826,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.63,
-          "a": 2.34
+          "h": 1.67,
+          "a": 2.26
         }
       },
       "fair": {
-        "h": 1.7,
+        "h": 1.74,
         "d": null,
-        "a": 2.44
+        "a": 2.35
       },
       "open": {
         "h": 1.54,
@@ -967,7 +1842,7 @@
       },
       "movement": [
         1.54,
-        1.63
+        1.67
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -976,36 +1851,36 @@
       "totals": {
         "line": 56.5,
         "over": {
-          "o": 1.88,
+          "o": 1.85,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.98,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 1.93
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1027,13 +1902,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.11,
-          "a": 7.2
+          "a": 7
         }
       },
       "fair": {
-        "h": 1.15,
+        "h": 1.16,
         "d": null,
-        "a": 7.49
+        "a": 7.31
       },
       "open": {
         "h": 1.17,
@@ -1062,25 +1937,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         }
       ]
     },
@@ -1101,14 +1976,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.88,
-          "a": 1.96
+          "h": 1.93,
+          "a": 1.91
         }
       },
       "fair": {
-        "h": 1.96,
+        "h": 2.01,
         "d": null,
-        "a": 2.04
+        "a": 1.99
       },
       "open": {
         "h": 2.05,
@@ -1117,7 +1992,7 @@
       },
       "movement": [
         2.05,
-        1.88
+        1.93
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1126,36 +2001,36 @@
       "totals": {
         "line": 48.5,
         "over": {
-          "o": 1.96,
+          "o": 1.95,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.87,
           "b": "DraftKings"
         },
-        "fairOver": 2.05
+        "fairOver": 2.04
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1176,14 +2051,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.67,
+          "h": 1.66,
           "a": 2.27
         }
       },
       "fair": {
-        "h": 1.74,
+        "h": 1.73,
         "d": null,
-        "a": 2.36
+        "a": 2.37
       },
       "open": {
         "h": 1.44,
@@ -1192,7 +2067,7 @@
       },
       "movement": [
         1.44,
-        1.67
+        1.66
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1212,25 +2087,25 @@
       },
       "newsItems": [
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
-          "description": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
-          "published": "2026-12-16T13:49:45Z",
-          "image": "https://a.espncdn.com/photo/2022/0603/r1020974_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1251,14 +2126,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.73,
-          "a": 2.16
+          "h": 1.74,
+          "a": 2.15
         }
       },
       "fair": {
-        "h": 1.8,
+        "h": 1.81,
         "d": null,
-        "a": 2.25
+        "a": 2.24
       },
       "open": {
         "h": 2.14,
@@ -1267,45 +2142,45 @@
       },
       "movement": [
         2.14,
-        1.73
+        1.74
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 38.5,
+        "line": 39.5,
         "over": {
-          "o": 1.86,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.97,
+          "o": 1.95,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 1.96
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1326,14 +2201,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.33,
-          "a": 3.45
+          "h": 1.28,
+          "a": 3.82
         }
       },
       "fair": {
-        "h": 1.39,
+        "h": 1.34,
         "d": null,
-        "a": 3.59
+        "a": 3.98
       },
       "open": {
         "h": 1.49,
@@ -1342,7 +2217,7 @@
       },
       "movement": [
         1.49,
-        1.33
+        1.28
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1362,25 +2237,25 @@
       },
       "newsItems": [
         {
-          "headline": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
-          "description": "Buccaneers running back Bucky Irving wrote that he is \"closing a chapter\" on social media, as sources told ESPN that he is not expected at the team facility as he deals with an ankle injury.",
-          "published": "2026-12-16T13:57:46Z",
-          "image": "https://a.espncdn.com/photo/2026/1103/r1740539_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1401,14 +2276,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.43,
-          "a": 2.95
+          "h": 1.41,
+          "a": 3.02
         }
       },
       "fair": {
-        "h": 1.48,
+        "h": 1.47,
         "d": null,
-        "a": 3.06
+        "a": 3.14
       },
       "open": {
         "h": 1.54,
@@ -1417,7 +2292,7 @@
       },
       "movement": [
         1.54,
-        1.43
+        1.41
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1437,25 +2312,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1476,14 +2351,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.66,
-          "a": 1.51
+          "h": 2.61,
+          "a": 1.52
         }
       },
       "fair": {
-        "h": 2.76,
+        "h": 2.72,
         "d": null,
-        "a": 1.57
+        "a": 1.58
       },
       "open": {
         "h": 2.2,
@@ -1492,7 +2367,7 @@
       },
       "movement": [
         2.2,
-        2.66
+        2.61
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1512,25 +2387,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1551,14 +2426,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.57,
-          "a": 2.47
+          "h": 1.65,
+          "a": 2.31
         }
       },
       "fair": {
-        "h": 1.64,
+        "h": 1.71,
         "d": null,
-        "a": 2.57
+        "a": 2.4
       },
       "open": {
         "h": 1.65,
@@ -1567,7 +2442,7 @@
       },
       "movement": [
         1.65,
-        1.57
+        1.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1576,36 +2451,36 @@
       "totals": {
         "line": 42.5,
         "over": {
-          "o": 1.92,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.91,
+          "o": 1.94,
           "b": "DraftKings"
         },
-        "fairOver": 2.01
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1626,14 +2501,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.88,
-          "a": 1.44
+          "h": 2.81,
+          "a": 1.46
         }
       },
       "fair": {
-        "h": 3,
+        "h": 2.92,
         "d": null,
-        "a": 1.5
+        "a": 1.52
       },
       "open": {
         "h": 2,
@@ -1642,7 +2517,7 @@
       },
       "movement": [
         2,
-        2.88
+        2.81
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1662,25 +2537,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+          "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
+          "published": "2026-12-16T20:46:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756673_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         }
       ]
     },
@@ -1701,14 +2576,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.3,
-          "a": 1.36
+          "h": 3.61,
+          "a": 1.31
         }
       },
       "fair": {
-        "h": 3.43,
+        "h": 3.76,
         "d": null,
-        "a": 1.41
+        "a": 1.36
       },
       "open": {
         "h": 2.8,
@@ -1717,45 +2592,45 @@
       },
       "movement": [
         2.8,
-        3.3
+        3.61
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 44.5,
+        "line": 45.5,
         "over": {
-          "o": 1.86,
+          "o": 1.94,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.97,
+          "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 2.03
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1812,25 +2687,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1852,13 +2727,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.47,
-          "a": 2.79
+          "a": 2.78
         }
       },
       "fair": {
         "h": 1.53,
         "d": null,
-        "a": 2.9
+        "a": 2.89
       },
       "open": {
         "h": 2.05,
@@ -1874,38 +2749,38 @@
       "real": true,
       "sample": false,
       "totals": {
-        "line": 45.5,
+        "line": 44.5,
         "over": {
-          "o": 1.91,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.92,
+          "o": 1.95,
           "b": "DraftKings"
         },
-        "fairOver": 1.99
+        "fairOver": 1.96
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
         }
       ]
     },
@@ -1926,14 +2801,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.17,
-          "a": 5.46
+          "h": 1.16,
+          "a": 5.6
         }
       },
       "fair": {
         "h": 1.21,
         "d": null,
-        "a": 5.67
+        "a": 5.83
       },
       "open": {
         "h": 1.7,
@@ -1942,45 +2817,45 @@
       },
       "movement": [
         1.7,
-        1.17
+        1.16
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 38.5,
+        "line": 37.5,
         "over": {
-          "o": 1.89,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.93,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 2
       },
       "newsItems": [
         {
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "published": "2026-12-16T12:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760547_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+          "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+          "description": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
+          "published": "2026-12-16T21:44:48Z",
+          "image": "https://a.espncdn.com/photo/2026/1115/r1746203_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip"
         },
         {
-          "headline": "Should the Browns look to build around Shedeur Sanders?",
-          "description": "Should the Browns look to build around Shedeur Sanders?",
-          "published": "2026-12-16T14:03:34Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "description": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
-          "published": "2026-12-16T13:50:44Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_084424453_3792973/ss_20261216_084424453_3792973.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future"
+          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
+          "published": "2026-12-16T21:44:22Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
         }
       ]
     },
@@ -2690,9 +3565,16 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+          "description": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
+          "published": "2026-12-16T20:08:12Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+        },
+        {
           "headline": "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final",
           "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on ",
-          "published": "2026-12-16T07:23:13Z",
+          "published": "2026-12-16T15:09:50Z",
           "image": "https://a.espncdn.com/photo/2026/1215/r1760230_1296x729_16-9.png",
           "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
         },
@@ -2702,13 +3584,6 @@
           "published": "2026-12-14T15:25:51Z",
           "image": "https://a.espncdn.com/photo/2026/1214/r1759821_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun"
-        },
-        {
-          "headline": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-          "description": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-          "published": "2026-12-14T13:55:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
         }
       ]
     },
@@ -2740,9 +3615,16 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+          "description": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
+          "published": "2026-12-16T20:08:12Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+        },
+        {
           "headline": "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final",
           "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on ",
-          "published": "2026-12-16T07:23:13Z",
+          "published": "2026-12-16T15:09:50Z",
           "image": "https://a.espncdn.com/photo/2026/1215/r1760230_1296x729_16-9.png",
           "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
         },
@@ -2752,13 +3634,6 @@
           "published": "2026-12-14T15:25:51Z",
           "image": "https://a.espncdn.com/photo/2026/1214/r1759821_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun"
-        },
-        {
-          "headline": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-          "description": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-          "published": "2026-12-14T13:55:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
         }
       ]
     },
@@ -2790,9 +3665,16 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+          "description": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
+          "published": "2026-12-16T20:08:12Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+        },
+        {
           "headline": "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final",
           "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on ",
-          "published": "2026-12-16T07:23:13Z",
+          "published": "2026-12-16T15:09:50Z",
           "image": "https://a.espncdn.com/photo/2026/1215/r1760230_1296x729_16-9.png",
           "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
         },
@@ -2802,13 +3684,6 @@
           "published": "2026-12-14T15:25:51Z",
           "image": "https://a.espncdn.com/photo/2026/1214/r1759821_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun"
-        },
-        {
-          "headline": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-          "description": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-          "published": "2026-12-14T13:55:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
         }
       ]
     },
@@ -2905,15 +3780,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.71,
-          "a": 4.2,
-          "d": 4
+          "h": 1.77,
+          "a": 4,
+          "d": 3.95
         }
       },
       "fair": {
-        "h": 1.83,
-        "d": 4.29,
-        "a": 4.51
+        "h": 1.89,
+        "d": 4.22,
+        "a": 4.27
       },
       "open": {
         "h": 1.69,
@@ -2922,7 +3797,7 @@
       },
       "movement": [
         1.69,
-        1.71
+        1.77
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2931,14 +3806,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.57,
+          "o": 1.61,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.25,
+          "o": 2.2,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.73
       },
       "newsItems": [
         {
@@ -3055,28 +3930,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-16T14:05:21.190Z",
-  "generatedAt": "2026-12-16T14:05:21.190Z",
+  "updatedAt": "2026-12-16T22:17:22.630Z",
+  "generatedAt": "2026-12-16T22:17:22.630Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-16T14:05:21.190Z",
-    "scoresUpdatedAt": "2026-12-16T14:05:21.190Z",
+    "oddsUpdatedAt": "2026-12-16T22:17:22.630Z",
+    "scoresUpdatedAt": "2026-12-16T22:17:22.630Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 44
+      "real": 55
     },
-    "historyPoints": 6168,
+    "historyPoints": 6194,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-16T14:05:21.190Z",
+        "updatedAt": "2026-12-16T22:17:22.630Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -3124,9 +3999,9 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T14:05:22.309Z",
+        "lastOk": "2026-12-16T22:17:23.374Z",
         "lastError": null,
-        "count": 44
+        "count": 55
       },
       "sportybet": {
         "ok": false,
@@ -3138,21 +4013,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T14:05:29.994Z",
+        "lastOk": "2026-12-16T22:17:31.586Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T14:05:30.603Z",
+        "lastOk": "2026-12-16T22:17:32.263Z",
         "lastError": null,
-        "count": 44
+        "count": 55
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T14:05:30.604Z",
+        "lastOk": "2026-12-16T22:17:32.263Z",
         "lastError": null,
         "count": 0
       }
