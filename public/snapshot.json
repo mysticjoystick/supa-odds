@@ -47,19 +47,12 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.69
+        "fairOver": 1.7
       },
       "newsItems": [
-        {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
-        },
         {
           "headline": "Newcastle plan to build new stadium and knock down St James' Park",
           "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
@@ -73,6 +66,13 @@
           "published": "2026-12-16T10:40:58Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760619_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
+        },
+        {
+          "headline": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+          "description": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
+          "published": "2026-12-16T09:22:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741753_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit"
         }
       ]
     },
@@ -144,11 +144,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+          "headline": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
+          "description": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
+          "published": "2026-12-16T00:13:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760482_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment"
         }
       ]
     },
@@ -206,13 +206,6 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
-        },
-        {
           "headline": "Newcastle plan to build new stadium and knock down St James' Park",
           "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
           "published": "2026-12-16T13:09:53Z",
@@ -225,6 +218,13 @@
           "published": "2026-12-16T10:40:58Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760619_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
+        },
+        {
+          "headline": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+          "description": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
+          "published": "2026-12-16T09:22:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741753_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit"
         }
       ]
     },
@@ -282,13 +282,6 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
-        },
-        {
           "headline": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
           "description": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
           "published": "2026-12-16T09:22:41Z",
@@ -301,6 +294,13 @@
           "published": "2026-12-15T23:20:54Z",
           "image": "https://a.espncdn.com/photo/2026/1215/r1760369_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
+        },
+        {
+          "headline": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
+          "description": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
+          "published": "2026-12-16T00:13:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760482_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment"
         }
       ]
     },
@@ -358,13 +358,6 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
-        },
-        {
           "headline": "Newcastle plan to build new stadium and knock down St James' Park",
           "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
           "published": "2026-12-16T13:09:53Z",
@@ -377,6 +370,13 @@
           "published": "2026-12-16T10:40:58Z",
           "image": "https://a.espncdn.com/photo/2026/1216/r1760619_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
+        },
+        {
+          "headline": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+          "description": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
+          "published": "2026-12-16T09:22:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741753_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit"
         }
       ]
     },
@@ -434,10 +434,10 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "headline": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
+          "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
+          "published": "2026-12-16T22:39:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760923_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
@@ -524,10 +524,10 @@
           "url": "https://www.espn.com/video/clip/_/id/50783407/espanyol-vs-celta-vigo-game-highlights"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "headline": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
+          "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
+          "published": "2026-12-16T22:39:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760923_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         }
       ]
@@ -575,14 +575,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.74,
+          "o": 1.77,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.05,
           "b": "DraftKings"
         },
-        "fairOver": 1.83
+        "fairOver": 1.86
       },
       "newsItems": [
         {
@@ -593,10 +593,10 @@
           "url": "https://www.espn.com/soccer/story/_/id/50778902/jose-mourinho-la-liga-pep-guardiola-record-previously-held"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "headline": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
+          "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
+          "published": "2026-12-16T22:39:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760923_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
@@ -662,10 +662,10 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-          "published": "2026-12-16T14:42:17Z",
-          "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "headline": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
+          "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
+          "published": "2026-12-16T22:39:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760923_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
         },
         {
@@ -695,67 +695,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "startsIn": "12/17/2026, 12:00:00 AM",
       "commenceISO": "2026-12-17T00:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.18,
-          "a": 5.09
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 115,
+        "away": 114
       },
-      "fair": {
-        "h": 1.23,
-        "d": null,
-        "a": 5.31
-      },
-      "open": {
-        "h": 1.18,
-        "d": null,
-        "a": 5.19
-      },
-      "movement": [
-        1.18,
-        1.18
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "22.8",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 217.5,
-        "over": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.98
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -768,69 +743,44 @@
       "awayAbbr": "LAC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "startsIn": "12/17/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 109,
+        "away": 86
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.63,
-          "a": 2.35
-        }
-      },
-      "fair": {
-        "h": 1.69,
-        "d": null,
-        "a": 2.44
-      },
-      "open": {
-        "h": 1.72,
-        "d": null,
-        "a": 2.18
-      },
-      "movement": [
-        1.72,
-        1.63
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 210.5,
-        "over": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.98
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Brandon Miller scores 23 points as the Hornets beat the Clippers 109-86 for their third straight win",
+          "description": "— Brandon Miller had 23 points and 13 rebounds, and the Charlotte Hornets beat the Los Angeles Clippers 109-86 on Wednesday night for a season-high third straight victory.",
+          "published": "2026-12-17T02:24:42Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910118.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910118"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         }
       ]
     },
@@ -843,69 +793,44 @@
       "awayAbbr": "PHX",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "startsIn": "12/17/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 108,
+        "away": 120
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.5,
-          "a": 2.68
-        }
-      },
-      "fair": {
-        "h": 1.56,
-        "d": null,
-        "a": 2.79
-      },
-      "open": {
-        "h": 1.52,
-        "d": null,
-        "a": 2.6
-      },
-      "movement": [
-        1.52,
-        1.5
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 214.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Devin Booker puts up 40 as Suns cruise past Pistons",
+          "description": "Devin Booker puts up 40 as Suns cruise past Pistons",
+          "published": "2026-12-17T02:35:53Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_213107656_3794238/ss_20261216_213107656_3794238.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50804997/devin-booker-puts-40-suns-cruise-pistons"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         }
       ]
     },
@@ -918,69 +843,44 @@
       "awayAbbr": "GS",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "startsIn": "12/17/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 129,
+        "away": 106
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.47,
-          "a": 2.78
-        }
-      },
-      "fair": {
-        "h": 1.53,
-        "d": null,
-        "a": 2.89
-      },
-      "open": {
-        "h": 1.88,
-        "d": null,
-        "a": 1.97
-      },
-      "movement": [
-        1.88,
-        1.47
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 226.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Tyrese Haliburton's injury woes continue as Pacers star exits with sore left leg",
+          "description": "Tyrese Haliburton left in the third quarter of Wednesday night's game against the Warriors with left leg soreness, the latest in a frustrating string of injuries for the Pacers star.",
+          "published": "2026-12-17T02:23:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1760994_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg"
         }
       ]
     },
@@ -993,69 +893,44 @@
       "awayAbbr": "CLE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "startsIn": "12/17/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-17T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 112,
+        "away": 130
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.74,
-          "a": 2.15
-        }
-      },
-      "fair": {
-        "h": 1.81,
-        "d": null,
-        "a": 2.24
-      },
-      "open": {
-        "h": 1.62,
-        "d": null,
-        "a": 2.35
-      },
-      "movement": [
-        1.62,
-        1.74
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 220.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1070,67 +945,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
       "startsIn": "12/17/2026, 12:30:00 AM",
       "commenceISO": "2026-12-17T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.59,
-          "a": 1.52
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 98,
+        "away": 107
       },
-      "fair": {
-        "h": 2.7,
-        "d": null,
-        "a": 1.59
-      },
-      "open": {
-        "h": 2.28,
-        "d": null,
-        "a": 1.66
-      },
-      "movement": [
-        2.28,
-        2.59
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "4:41",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 224.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Brandon Miller scores 23 points as the Hornets beat the Clippers 109-86 for their third straight win",
+          "description": "— Brandon Miller had 23 points and 13 rebounds, and the Charlotte Hornets beat the Los Angeles Clippers 109-86 on Wednesday night for a season-high third straight victory.",
+          "published": "2026-12-17T02:24:42Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910118.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910118"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         }
       ]
     },
@@ -1145,67 +995,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "startsIn": "12/17/2026, 12:30:00 AM",
       "commenceISO": "2026-12-17T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.58,
-          "a": 2.45
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 84,
+        "away": 100
       },
-      "fair": {
-        "h": 1.64,
-        "d": null,
-        "a": 2.55
-      },
-      "open": {
-        "h": 2.04,
-        "d": null,
-        "a": 1.81
-      },
-      "movement": [
-        2.04,
-        1.58
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "5:22",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 217.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1220,67 +1045,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "startsIn": "12/17/2026, 1:00:00 AM",
       "commenceISO": "2026-12-17T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.93,
-          "a": 1.91
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 86,
+        "away": 60
       },
-      "fair": {
-        "h": 2.01,
-        "d": null,
-        "a": 1.99
-      },
-      "open": {
-        "h": 1.86,
-        "d": null,
-        "a": 1.98
-      },
-      "movement": [
-        1.86,
-        1.93
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "6:24",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 236.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1295,67 +1095,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "startsIn": "12/17/2026, 1:00:00 AM",
       "commenceISO": "2026-12-17T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.98,
-          "a": 1.86
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 72,
+        "away": 73
       },
-      "fair": {
-        "h": 2.06,
-        "d": null,
-        "a": 1.94
-      },
-      "open": {
-        "h": 2.06,
-        "d": null,
-        "a": 1.79
-      },
-      "movement": [
-        2.06,
-        1.98
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "2:50",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 228.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.03
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1370,67 +1145,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "startsIn": "12/17/2026, 1:00:00 AM",
       "commenceISO": "2026-12-17T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.99,
-          "a": 1.41
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 74,
+        "away": 74
       },
-      "fair": {
-        "h": 3.12,
-        "d": null,
-        "a": 1.47
-      },
-      "open": {
-        "h": 2.99,
-        "d": null,
-        "a": 1.41
-      },
-      "movement": [
-        2.99,
-        2.99
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "5:18",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 224.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1445,67 +1195,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
       "startsIn": "12/17/2026, 1:00:00 AM",
       "commenceISO": "2026-12-17T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.14,
-          "a": 6.03
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 70,
+        "away": 57
       },
-      "fair": {
-        "h": 1.19,
-        "d": null,
-        "a": 6.29
-      },
-      "open": {
-        "h": 1.1,
-        "d": null,
-        "a": 7.4
-      },
-      "movement": [
-        1.1,
-        1.14
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "5:21",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 224.5,
-        "over": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.98
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1520,67 +1245,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
       "startsIn": "12/17/2026, 1:30:00 AM",
       "commenceISO": "2026-12-17T01:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.11,
-          "a": 7.2
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 69,
+        "away": 43
       },
-      "fair": {
-        "h": 1.15,
-        "d": null,
-        "a": 7.49
-      },
-      "open": {
-        "h": 1.1,
-        "d": null,
-        "a": 7.4
-      },
-      "movement": [
-        1.1,
-        1.11
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0.0",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 229.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Mavericks' Kyrie Irving exits return with left knee soreness",
+          "description": "Mavericks guard Kyrie Irving exited his return from a thumb fracture early on Wednesday due to left knee soreness.",
+          "published": "2026-12-17T02:33:57Z",
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761016_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
         }
       ]
     },
@@ -1593,22 +1293,22 @@
       "awayAbbr": "LAL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "startsIn": "12/17/2026, 2:30:00 AM",
-      "commenceISO": "2026-12-17T02:30Z",
+      "startsIn": "12/17/2026, 2:47:00 AM",
+      "commenceISO": "2026-12-17T02:47Z",
       "live": false,
       "status": "upcoming",
       "score": null,
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.65,
-          "a": 2.3
+          "h": 2.01,
+          "a": 1.84
         }
       },
       "fair": {
-        "h": 1.72,
+        "h": 2.09,
         "d": null,
-        "a": 2.39
+        "a": 1.92
       },
       "open": {
         "h": 1.79,
@@ -1617,45 +1317,45 @@
       },
       "movement": [
         1.79,
-        1.65
+        2.01
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 223.5,
+        "line": 222.5,
         "over": {
-          "o": 1.89,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.93,
           "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
-          "description": "The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow.",
-          "published": "2026-12-16T22:04:00Z",
-          "image": "https://a.espncdn.com/photo/2026/1112/r1744674_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+          "headline": "Brandon Miller scores 23 points as the Hornets beat the Clippers 109-86 for their third straight win",
+          "description": "— Brandon Miller had 23 points and 13 rebounds, and the Charlotte Hornets beat the Los Angeles Clippers 109-86 on Wednesday night for a season-high third straight victory.",
+          "published": "2026-12-17T02:24:42Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910118.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910118"
         },
         {
-          "headline": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "description": "Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams",
-          "published": "2026-12-16T21:13:08Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams"
+          "headline": "Wearing Red Wings-themed shoes, Booker scores 40 points in Suns' win over Pistons",
+          "description": "Devin Booker scored 40 points against his home-state Pistons, helping the Phoenix Suns beat Detroit 120-108 on Wednesday night.",
+          "published": "2026-12-17T02:38:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910119.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910119"
         },
         {
-          "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-          "description": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-          "published": "2026-12-16T21:53:15Z",
-          "image": "https://a.espncdn.com/photo/2023/0410/r1157084_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+          "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-17T02:39:51Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48/7b7a2daf-920d-45bc-95ab-86ae3a0bdf48.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
         }
       ]
     },
@@ -1676,12 +1376,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.88,
+          "h": 5.75,
           "a": 1.15
         }
       },
       "fair": {
-        "h": 6.11,
+        "h": 6,
         "d": null,
         "a": 1.2
       },
@@ -1692,7 +1392,7 @@
       },
       "movement": [
         1.7,
-        5.88
+        5.75
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1712,25 +1412,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -1787,25 +1487,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -1862,25 +1562,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -1902,13 +1602,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.11,
-          "a": 7
+          "a": 6.96
         }
       },
       "fair": {
         "h": 1.16,
         "d": null,
-        "a": 7.31
+        "a": 7.27
       },
       "open": {
         "h": 1.17,
@@ -1937,25 +1637,25 @@
       },
       "newsItems": [
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -1976,14 +1676,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.93,
-          "a": 1.91
+          "h": 1.96,
+          "a": 1.88
         }
       },
       "fair": {
-        "h": 2.01,
+        "h": 2.04,
         "d": null,
-        "a": 1.99
+        "a": 1.96
       },
       "open": {
         "h": 2.05,
@@ -1992,7 +1692,7 @@
       },
       "movement": [
         2.05,
-        1.93
+        1.96
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2012,25 +1712,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Inside Anthony Richardson's 'terrifying' eye injury",
+          "description": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
+          "published": "2026-12-17T00:40:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760947_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         }
       ]
     },
@@ -2051,14 +1751,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.66,
+          "h": 1.67,
           "a": 2.27
         }
       },
       "fair": {
-        "h": 1.73,
+        "h": 1.74,
         "d": null,
-        "a": 2.37
+        "a": 2.36
       },
       "open": {
         "h": 1.44,
@@ -2067,7 +1767,7 @@
       },
       "movement": [
         1.44,
-        1.66
+        1.67
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2094,18 +1794,18 @@
           "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         }
       ]
     },
@@ -2126,14 +1826,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.74,
-          "a": 2.15
+          "h": 1.73,
+          "a": 2.16
         }
       },
       "fair": {
-        "h": 1.81,
+        "h": 1.8,
         "d": null,
-        "a": 2.24
+        "a": 2.25
       },
       "open": {
         "h": 2.14,
@@ -2142,7 +1842,7 @@
       },
       "movement": [
         2.14,
-        1.74
+        1.73
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2162,25 +1862,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2201,14 +1901,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.28,
-          "a": 3.82
+          "h": 1.31,
+          "a": 3.61
         }
       },
       "fair": {
-        "h": 1.34,
+        "h": 1.36,
         "d": null,
-        "a": 3.98
+        "a": 3.76
       },
       "open": {
         "h": 1.49,
@@ -2217,7 +1917,7 @@
       },
       "movement": [
         1.49,
-        1.28
+        1.31
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2237,25 +1937,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2277,13 +1977,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.41,
-          "a": 3.02
+          "a": 3.01
         }
       },
       "fair": {
         "h": 1.47,
         "d": null,
-        "a": 3.14
+        "a": 3.13
       },
       "open": {
         "h": 1.54,
@@ -2312,25 +2012,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         }
       ]
     },
@@ -2351,12 +2051,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.61,
+          "h": 2.63,
           "a": 1.52
         }
       },
       "fair": {
-        "h": 2.72,
+        "h": 2.73,
         "d": null,
         "a": 1.58
       },
@@ -2367,7 +2067,7 @@
       },
       "movement": [
         2.2,
-        2.61
+        2.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2387,25 +2087,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2426,14 +2126,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.65,
-          "a": 2.31
+          "h": 1.67,
+          "a": 2.26
         }
       },
       "fair": {
-        "h": 1.71,
+        "h": 1.74,
         "d": null,
-        "a": 2.4
+        "a": 2.35
       },
       "open": {
         "h": 1.65,
@@ -2442,7 +2142,7 @@
       },
       "movement": [
         1.65,
-        1.65
+        1.67
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2462,25 +2162,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         }
       ]
     },
@@ -2501,14 +2201,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.81,
-          "a": 1.46
+          "h": 2.78,
+          "a": 1.47
         }
       },
       "fair": {
-        "h": 2.92,
+        "h": 2.89,
         "d": null,
-        "a": 1.52
+        "a": 1.53
       },
       "open": {
         "h": 2,
@@ -2517,7 +2217,7 @@
       },
       "movement": [
         2,
-        2.81
+        2.78
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2537,25 +2237,25 @@
       },
       "newsItems": [
         {
-          "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-          "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
-          "published": "2026-12-16T20:46:54Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756673_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2612,25 +2312,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2687,25 +2387,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2726,14 +2426,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.47,
-          "a": 2.78
+          "h": 1.46,
+          "a": 2.82
         }
       },
       "fair": {
-        "h": 1.53,
+        "h": 1.52,
         "d": null,
-        "a": 2.89
+        "a": 2.93
       },
       "open": {
         "h": 2.05,
@@ -2742,7 +2442,7 @@
       },
       "movement": [
         2.05,
-        1.47
+        1.46
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2762,25 +2462,25 @@
       },
       "newsItems": [
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "description": "Why Cockcroft has the Packers as this week’s streaming defense to get",
-          "published": "2026-12-16T21:31:58Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801988/why-cockcroft-packers-weeks-streaming-defense-get"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -2802,13 +2502,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.16,
-          "a": 5.6
+          "a": 5.59
         }
       },
       "fair": {
         "h": 1.21,
         "d": null,
-        "a": 5.83
+        "a": 5.82
       },
       "open": {
         "h": 1.7,
@@ -2837,25 +2537,25 @@
       },
       "newsItems": [
         {
-          "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
-          "description": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
-          "published": "2026-12-16T21:44:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1115/r1746203_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip"
+          "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
+          "published": "2026-12-17T02:29:35Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi"
         },
         {
-          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
-          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
-          "published": "2026-12-16T22:04:08Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50802795/justin-jefferson-fairview-masonic-childrens-hospital-fashion-show"
         },
         {
-          "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
-          "published": "2026-12-16T21:44:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50801991/why-fantasy-managers-write-matthew-stafford-week-15"
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
         }
       ]
     },
@@ -3780,15 +3480,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.77,
-          "a": 4,
+          "h": 1.74,
+          "a": 4.2,
           "d": 3.95
         }
       },
       "fair": {
-        "h": 1.89,
-        "d": 4.22,
-        "a": 4.27
+        "h": 1.85,
+        "d": 4.21,
+        "a": 4.48
       },
       "open": {
         "h": 1.69,
@@ -3797,7 +3497,7 @@
       },
       "movement": [
         1.69,
-        1.77
+        1.74
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3930,12 +3630,12 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-16T22:17:22.630Z",
-  "generatedAt": "2026-12-16T22:17:22.630Z",
+  "updatedAt": "2026-12-17T02:42:17.573Z",
+  "generatedAt": "2026-12-17T02:42:17.573Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-16T22:17:22.630Z",
-    "scoresUpdatedAt": "2026-12-16T22:17:22.630Z",
+    "oddsUpdatedAt": "2026-12-17T02:42:17.573Z",
+    "scoresUpdatedAt": "2026-12-17T02:42:17.573Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
@@ -3944,14 +3644,14 @@
     "counts": {
       "real": 55
     },
-    "historyPoints": 6194,
+    "historyPoints": 6170,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-16T22:17:22.630Z",
+        "updatedAt": "2026-12-17T02:42:17.573Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -3999,7 +3699,7 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T22:17:23.374Z",
+        "lastOk": "2026-12-17T02:42:18.104Z",
         "lastError": null,
         "count": 55
       },
@@ -4013,21 +3713,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T22:17:31.586Z",
+        "lastOk": "2026-12-17T02:42:27.812Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T22:17:32.263Z",
+        "lastOk": "2026-12-17T02:42:28.261Z",
         "lastError": null,
         "count": 55
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-16T22:17:32.263Z",
+        "lastOk": "2026-12-17T02:42:28.262Z",
         "lastError": null,
         "count": 0
       }
