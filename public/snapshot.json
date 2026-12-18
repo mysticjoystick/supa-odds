@@ -23,8 +23,8 @@
         },
         "SportyBet": {
           "h": 2.02,
-          "d": 3.92,
-          "a": 3.71
+          "d": 3.94,
+          "a": 3.68
         }
       },
       "fair": {
@@ -57,7 +57,7 @@
         },
         "fairOver": 1.7
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Are Man United right to target Simakan in January?",
@@ -105,8 +105,8 @@
         },
         "SportyBet": {
           "h": 1.42,
-          "d": 5.44,
-          "a": 7.63
+          "d": 5.43,
+          "a": 7.49
         }
       },
       "fair": {
@@ -139,7 +139,7 @@
         },
         "fairOver": 2.48
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Is Maresca wrong to criticise Cherki's work ethic?",
@@ -221,7 +221,7 @@
         },
         "fairOver": 2.07
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Are Man United right to target Simakan in January?",
@@ -268,9 +268,9 @@
           "d": 6.5
         },
         "SportyBet": {
-          "h": 1.28,
-          "d": 7.06,
-          "a": 10.54
+          "h": 1.26,
+          "d": 7.25,
+          "a": 10.95
         }
       },
       "fair": {
@@ -303,7 +303,7 @@
         },
         "fairOver": 2.11
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Is Maresca wrong to criticise Cherki's work ethic?",
@@ -350,9 +350,9 @@
           "d": 3.95
         },
         "SportyBet": {
-          "h": 1.91,
-          "d": 3.99,
-          "a": 4.09
+          "h": 1.89,
+          "d": 4.01,
+          "a": 4.12
         }
       },
       "fair": {
@@ -385,7 +385,7 @@
         },
         "fairOver": 1.71
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Is Maresca wrong to criticise Cherki's work ethic?",
@@ -467,7 +467,7 @@
         },
         "fairOver": 2.26
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
@@ -514,9 +514,9 @@
           "d": 3.35
         },
         "SportyBet": {
-          "h": 2.24,
+          "h": 2.26,
           "d": 3.42,
-          "a": 3.56
+          "a": 3.51
         }
       },
       "fair": {
@@ -549,7 +549,7 @@
         },
         "fairOver": 2.21
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Celta Vigo goalkeeper Radu saves penalty days after robbery at his home",
@@ -631,7 +631,7 @@
         },
         "fairOver": 1.86
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "José Mourinho breaks LaLiga record previously held by Pep Guardiola after Real Madrid win",
@@ -679,8 +679,8 @@
         },
         "SportyBet": {
           "h": 1.14,
-          "d": 11.63,
-          "a": 18.07
+          "d": 11.6,
+          "a": 17.62
         }
       },
       "fair": {
@@ -713,7 +713,7 @@
         },
         "fairOver": 1.98
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
@@ -747,69 +747,44 @@
       "awayAbbr": "POR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "startsIn": "12/18/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-18T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 100,
+        "away": 108
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.04,
-          "a": 1.81
-        }
-      },
-      "fair": {
-        "h": 2.13,
-        "d": null,
-        "a": 1.89
-      },
-      "open": {
-        "h": 1.94,
-        "d": null,
-        "a": 1.89
-      },
-      "movement": [
-        1.94,
-        2.04
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 227.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "description": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "published": "2026-12-17T22:40:04Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters"
+          "headline": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+          "description": "— Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
+          "published": "2026-12-18T04:31:52Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910120.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910120"
         },
         {
-          "headline": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "description": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "published": "2026-12-17T22:38:13Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers"
+          "headline": "Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
+          "description": "— Ja Morant had 21 points and 13 assists, Deni Avdija added 22 points and 10 rebounds and the Portland Trail Blazers beat the Indiana Pacers 108-100 on Thursday night to end a four-game losing streak.",
+          "published": "2026-12-18T02:55:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910130.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910130"
         },
         {
-          "headline": "Sources: NBA proposes part of expansion draft structure",
-          "description": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-          "published": "2026-12-17T22:29:58Z",
-          "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure"
+          "headline": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+          "description": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+          "published": "2026-12-18T02:45:19Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/cddf0ae0-1f1b-43d9-8b17-b92f82763185/cddf0ae0-1f1b-43d9-8b17-b92f82763185.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50814666/game-highlights"
         }
       ]
     },
@@ -822,69 +797,44 @@
       "awayAbbr": "DAL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "startsIn": "12/18/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-18T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 111,
+        "away": 108
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.32,
-          "a": 3.5
-        }
-      },
-      "fair": {
-        "h": 1.38,
-        "d": null,
-        "a": 3.65
-      },
-      "open": {
-        "h": 1.45,
-        "d": null,
-        "a": 2.85
-      },
-      "movement": [
-        1.45,
-        1.32
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 225.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
         {
-          "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "description": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "published": "2026-12-17T22:40:04Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters"
+          "headline": "Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+          "description": "— Tyrese Maxey scored 31 points, Joel Embiid had 30 and the Philadelphia 76ers spoiled Cooper Flagg's first career triple-double with a 111-108 win over the Dallas Mavericks on Thursday night that snapped a four-game los",
+          "published": "2026-12-18T02:41:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910131.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910131"
         },
         {
-          "headline": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "description": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "published": "2026-12-17T22:38:13Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers"
+          "headline": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+          "description": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+          "published": "2026-12-18T02:48:59Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/60ac26a5-e098-4d2b-8179-438810a83e97/60ac26a5-e098-4d2b-8179-438810a83e97.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights"
         },
         {
-          "headline": "Sources: NBA proposes part of expansion draft structure",
-          "description": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-          "published": "2026-12-17T22:29:58Z",
-          "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure"
+          "headline": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+          "description": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+          "published": "2026-12-18T04:39:49Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/04615f88-ccab-43a0-8e31-bbb4e4851caf/04615f88-ccab-43a0-8e31-bbb4e4851caf.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights"
         }
       ]
     },
@@ -897,69 +847,44 @@
       "awayAbbr": "ATL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "startsIn": "12/18/2026, 2:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-18T02:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 115,
+        "away": 122
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.56,
-          "a": 2.49
-        }
-      },
-      "fair": {
-        "h": 1.63,
-        "d": null,
-        "a": 2.6
-      },
-      "open": {
-        "h": 1.41,
-        "d": null,
-        "a": 3
-      },
-      "movement": [
-        1.41,
-        1.56
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 234.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
         {
-          "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "description": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "published": "2026-12-17T22:40:04Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters"
+          "headline": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+          "description": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+          "published": "2026-12-18T04:39:49Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/04615f88-ccab-43a0-8e31-bbb4e4851caf/04615f88-ccab-43a0-8e31-bbb4e4851caf.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights"
         },
         {
-          "headline": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "description": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "published": "2026-12-17T22:38:13Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers"
+          "headline": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+          "description": "— Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
+          "published": "2026-12-18T04:31:52Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910120.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910120"
         },
         {
-          "headline": "Sources: NBA proposes part of expansion draft structure",
-          "description": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-          "published": "2026-12-17T22:29:58Z",
-          "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure"
+          "headline": "Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
+          "description": "— Ja Morant had 21 points and 13 assists, Deni Avdija added 22 points and 10 rebounds and the Portland Trail Blazers beat the Indiana Pacers 108-100 on Thursday night to end a four-game losing streak.",
+          "published": "2026-12-18T02:55:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910130.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910130"
         }
       ]
     },
@@ -972,69 +897,44 @@
       "awayAbbr": "SF",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "startsIn": "12/18/2026, 1:15:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-18T01:15Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 21,
+        "away": 31
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 5.24,
-          "a": 1.18
-        }
-      },
-      "fair": {
-        "h": 5.44,
-        "d": null,
-        "a": 1.23
-      },
-      "open": {
-        "h": 1.7,
-        "d": null,
-        "a": 2.2
-      },
-      "movement": [
-        1.7,
-        5.24
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 50.5,
-        "over": {
-          "o": 1.85,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.98,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.93
-      },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+          "description": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+          "published": "2026-12-18T04:42:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761480_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf"
         }
       ]
     },
@@ -1091,25 +991,25 @@
       },
       "newsItems": [
         {
-          "headline": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-          "description": "— The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.",
-          "published": "2026-12-17T23:22:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873125.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873125"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
-          "description": "The Seahawks expect Zach Charbonnet to play against the Eagles on Saturday at Lincoln Financial Field despite listing the running back as questionable.",
-          "published": "2026-12-17T23:36:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1756018_600x600_1-1.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1166,25 +1066,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T03:52:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         }
       ]
     },
@@ -1241,25 +1141,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1316,25 +1216,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1355,14 +1255,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.67,
-          "a": 2.27
+          "h": 1.66,
+          "a": 2.28
         }
       },
       "fair": {
-        "h": 1.74,
+        "h": 1.73,
         "d": null,
-        "a": 2.36
+        "a": 2.37
       },
       "open": {
         "h": 1.44,
@@ -1371,7 +1271,7 @@
       },
       "movement": [
         1.44,
-        1.67
+        1.66
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1391,25 +1291,25 @@
       },
       "newsItems": [
         {
-          "headline": "Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position",
-          "description": "— New York Giants coach John Harbaugh will be facing a former assistant for the second straight week when the Cleveland Browns visit MetLife Stadium this weekend.",
-          "published": "2026-12-17T23:26:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873130.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873130"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1430,14 +1330,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.74,
-          "a": 2.15
+          "h": 1.73,
+          "a": 2.16
         }
       },
       "fair": {
-        "h": 1.81,
+        "h": 1.8,
         "d": null,
-        "a": 2.24
+        "a": 2.25
       },
       "open": {
         "h": 2.14,
@@ -1446,7 +1346,7 @@
       },
       "movement": [
         2.14,
-        1.74
+        1.73
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1466,25 +1366,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1505,14 +1405,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.31,
-          "a": 3.64
+          "h": 1.3,
+          "a": 3.65
         }
       },
       "fair": {
         "h": 1.36,
         "d": null,
-        "a": 3.78
+        "a": 3.81
       },
       "open": {
         "h": 1.49,
@@ -1521,7 +1421,7 @@
       },
       "movement": [
         1.49,
-        1.31
+        1.3
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1541,25 +1441,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1616,25 +1516,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1691,25 +1591,25 @@
       },
       "newsItems": [
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1766,25 +1666,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1841,25 +1741,25 @@
       },
       "newsItems": [
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position",
-          "description": "— New York Giants coach John Harbaugh will be facing a former assistant for the second straight week when the Cleveland Browns visit MetLife Stadium this weekend.",
-          "published": "2026-12-17T23:26:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873130.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873130"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1880,12 +1780,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.46,
+          "h": 3.47,
           "a": 1.33
         }
       },
       "fair": {
-        "h": 3.6,
+        "h": 3.61,
         "d": null,
         "a": 1.38
       },
@@ -1896,7 +1796,7 @@
       },
       "movement": [
         2.8,
-        3.46
+        3.47
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1916,25 +1816,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -1955,14 +1855,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.53,
-          "a": 2.58
+          "h": 1.48,
+          "a": 2.74
         }
       },
       "fair": {
-        "h": 1.59,
+        "h": 1.54,
         "d": null,
-        "a": 2.69
+        "a": 2.85
       },
       "open": {
         "h": 1.42,
@@ -1971,7 +1871,7 @@
       },
       "movement": [
         1.42,
-        1.53
+        1.48
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1991,25 +1891,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -2030,14 +1930,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.47,
-          "a": 2.79
+          "h": 1.49,
+          "a": 2.72
         }
       },
       "fair": {
-        "h": 1.53,
+        "h": 1.55,
         "d": null,
-        "a": 2.9
+        "a": 2.83
       },
       "open": {
         "h": 2.05,
@@ -2046,7 +1946,7 @@
       },
       "movement": [
         2.05,
-        1.47
+        1.49
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2066,25 +1966,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T03:52:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         }
       ]
     },
@@ -2141,25 +2041,25 @@
       },
       "newsItems": [
         {
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "description": "— The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-          "published": "2026-12-17T23:44:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873137"
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "— Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+          "published": "2026-12-18T04:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/recap?gameId=401873124"
         },
         {
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "description": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-          "published": "2026-12-17T23:36:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873129"
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's Los Angeles versus San Francisco game at SoFi Stadium.",
+          "published": "2026-12-18T04:36:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761436_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert"
         },
         {
-          "headline": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-          "description": "— The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-          "published": "2026-12-17T23:32:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873135.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/preview?gameId=401873135"
+          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "published": "2026-12-18T04:32:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
         }
       ]
     },
@@ -2186,8 +2086,8 @@
         },
         "SportyBet": {
           "h": 3.16,
-          "d": 4.1,
-          "a": 2.18
+          "d": 4.11,
+          "a": 2.17
         }
       },
       "fair": {
@@ -2220,7 +2120,7 @@
         },
         "fairOver": 1.9
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
@@ -2267,9 +2167,9 @@
           "d": 5.75
         },
         "SportyBet": {
-          "h": 8.98,
-          "d": 6.39,
-          "a": 1.33
+          "h": 9.41,
+          "d": 6.47,
+          "a": 1.32
         }
       },
       "fair": {
@@ -2293,16 +2193,16 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2,
+          "o": 2.05,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.77,
+          "o": 1.74,
           "b": "DraftKings"
         },
-        "fairOver": 2.13
+        "fairOver": 2.18
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
@@ -2344,20 +2244,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.34,
-          "a": 6.5,
-          "d": 5.5
+          "h": 1.31,
+          "a": 7,
+          "d": 5.75
         },
         "SportyBet": {
-          "h": 1.39,
-          "d": 6.23,
-          "a": 7.26
+          "h": 1.37,
+          "d": 6.41,
+          "a": 7.56
         }
       },
       "fair": {
-        "h": 1.45,
-        "d": 5.95,
-        "a": 7.03
+        "h": 1.41,
+        "d": 6.21,
+        "a": 7.56
       },
       "open": {
         "h": 1.17,
@@ -2366,7 +2266,7 @@
       },
       "movement": [
         1.17,
-        1.34
+        1.31
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2375,16 +2275,16 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.77,
+          "o": 1.71,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.05,
+          "o": 2.1,
           "b": "DraftKings"
         },
-        "fairOver": 1.86
+        "fairOver": 1.81
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
@@ -3026,20 +2926,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2,
-          "a": 3.9,
-          "d": 3.45
+          "h": 2.15,
+          "a": 3.55,
+          "d": 3.4
         },
         "SportyBet": {
-          "h": 2.05,
-          "d": 3.45,
-          "a": 3.96
+          "h": 2.18,
+          "d": 3.42,
+          "a": 3.6
         }
       },
       "fair": {
-        "h": 2.09,
-        "d": 3.61,
-        "a": 4.08
+        "h": 2.24,
+        "d": 3.54,
+        "a": 3.7
       },
       "open": {
         "h": 1.91,
@@ -3048,7 +2948,7 @@
       },
       "movement": [
         1.91,
-        2
+        2.15
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3066,7 +2966,7 @@
         },
         "fairOver": 2.18
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City",
@@ -3146,9 +3046,9 @@
           "o": 2.3,
           "b": "SportyBet"
         },
-        "fairOver": 1.74
+        "fairOver": 1.77
       },
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "newsItems": [
         {
           "headline": "Goalkeeper Ronald Koeman Jr. scores twice to secure dramatic comeback point in Eredivisie",
@@ -3187,7 +3087,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.33,
@@ -3259,26 +3159,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 2.21,
-          "d": 3.4,
-          "a": 3.52
+          "h": 2.18,
+          "d": 3.42,
+          "a": 3.59
         }
       },
       "fair": {
-        "h": 2.28,
-        "d": 3.5,
-        "a": 3.63
+        "h": 2.24,
+        "d": 3.52,
+        "a": 3.7
       },
       "open": {
-        "h": 2.21,
-        "d": 3.4,
-        "a": 3.52
+        "h": 2.18,
+        "d": 3.42,
+        "a": 3.59
       },
       "movement": [
-        2.21
+        2.18
       ],
       "totals": {
         "line": 2.5,
@@ -3331,7 +3231,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.4,
@@ -3403,23 +3303,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.4,
-          "d": 5.62,
-          "a": 7.34
+          "d": 5.6,
+          "a": 7.26
         }
       },
       "fair": {
         "h": 1.44,
-        "d": 5.78,
-        "a": 7.55
+        "d": 5.77,
+        "a": 7.48
       },
       "open": {
         "h": 1.4,
-        "d": 5.62,
-        "a": 7.34
+        "d": 5.6,
+        "a": 7.26
       },
       "movement": [
         1.4
@@ -3475,7 +3375,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.04,
@@ -3547,7 +3447,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.47,
@@ -3619,7 +3519,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -3691,7 +3591,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.1,
@@ -3763,7 +3663,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -3835,7 +3735,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -3907,7 +3807,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.14,
@@ -3979,7 +3879,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.57,
@@ -4051,26 +3951,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 1.12,
-          "d": 10.89,
-          "a": 18.27
+          "h": 1.11,
+          "d": 11.24,
+          "a": 18.66
         }
       },
       "fair": {
         "h": 1.16,
-        "d": 11.32,
-        "a": 18.99
+        "d": 11.73,
+        "a": 19.47
       },
       "open": {
-        "h": 1.12,
-        "d": 10.89,
-        "a": 18.27
+        "h": 1.11,
+        "d": 11.24,
+        "a": 18.66
       },
       "movement": [
-        1.12
+        1.11
       ],
       "totals": {
         "line": 2.5,
@@ -4123,7 +4023,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.96,
@@ -4195,7 +4095,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.36,
@@ -4267,7 +4167,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.61,
@@ -4339,7 +4239,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.19,
@@ -4411,7 +4311,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.82,
@@ -4483,7 +4383,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.47,
@@ -4555,7 +4455,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 11.23,
@@ -4579,14 +4479,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.35,
+          "o": 1.34,
           "b": "SportyBet"
         },
         "under": {
           "o": 3.25,
           "b": "SportyBet"
         },
-        "fairOver": 1.42
+        "fairOver": 1.41
       },
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
@@ -4627,7 +4527,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.97,
@@ -4699,7 +4599,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.66,
@@ -4771,7 +4671,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.5,
@@ -4843,7 +4743,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.04,
@@ -4915,38 +4815,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 1.87,
-          "d": 4.15,
-          "a": 4.1
+          "h": 1.84,
+          "d": 4.19,
+          "a": 4.19
         }
       },
       "fair": {
-        "h": 1.91,
-        "d": 4.23,
-        "a": 4.18
+        "h": 1.88,
+        "d": 4.28,
+        "a": 4.28
       },
       "open": {
-        "h": 1.87,
-        "d": 4.15,
-        "a": 4.1
+        "h": 1.84,
+        "d": 4.19,
+        "a": 4.19
       },
       "movement": [
-        1.87
+        1.84
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.54,
+          "o": 1.53,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.55,
+          "o": 2.6,
           "b": "SportyBet"
         },
-        "fairOver": 1.6
+        "fairOver": 1.59
       },
       "news": "Real odds via SportyBet feed (Bundesliga).",
       "newsItems": [
@@ -4987,26 +4887,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 2.12,
-          "d": 4.23,
-          "a": 3.22
+          "h": 2.05,
+          "d": 4.3,
+          "a": 3.34
         }
       },
       "fair": {
-        "h": 2.16,
-        "d": 4.31,
-        "a": 3.28
+        "h": 2.09,
+        "d": 4.38,
+        "a": 3.41
       },
       "open": {
-        "h": 2.12,
-        "d": 4.23,
-        "a": 3.22
+        "h": 2.05,
+        "d": 4.3,
+        "a": 3.34
       },
       "movement": [
-        2.12
+        2.05
       ],
       "totals": {
         "line": 2.5,
@@ -5059,7 +4959,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.98,
@@ -5131,7 +5031,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.03,
@@ -5203,7 +5103,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.21,
@@ -5275,7 +5175,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -5347,7 +5247,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.95,
@@ -5419,7 +5319,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.62,
@@ -5491,7 +5391,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -5563,7 +5463,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.32,
@@ -5635,7 +5535,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.08,
@@ -5707,7 +5607,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.33,
@@ -5779,7 +5679,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.36,
@@ -5851,7 +5751,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.62,
@@ -5923,7 +5823,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 7.98,
@@ -5995,7 +5895,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.54,
@@ -6067,7 +5967,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.67,
@@ -6139,7 +6039,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.76,
@@ -6211,7 +6111,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.98,
@@ -6283,7 +6183,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.52,
@@ -6355,7 +6255,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.6,
@@ -6427,7 +6327,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.93,
@@ -6499,7 +6399,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -6571,7 +6471,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.37,
@@ -6643,7 +6543,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.67,
@@ -6715,7 +6615,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -6787,7 +6687,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.89,
@@ -6859,7 +6759,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.73,
@@ -6931,7 +6831,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.88,
@@ -7003,7 +6903,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.57,
@@ -7075,7 +6975,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.39,
@@ -7147,7 +7047,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.6,
@@ -7219,7 +7119,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.33,
@@ -7291,7 +7191,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.46,
@@ -7315,14 +7215,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.75,
+          "o": 1.78,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.81
+        "fairOver": 1.85
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "newsItems": [
@@ -7363,7 +7263,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.13,
@@ -7435,7 +7335,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.1,
@@ -7507,7 +7407,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.62,
@@ -7579,7 +7479,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.05,
@@ -7651,7 +7551,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.48,
@@ -7723,7 +7623,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.16,
@@ -7795,7 +7695,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.59,
@@ -7867,7 +7767,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 4.69,
@@ -7939,7 +7839,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.14,
@@ -8011,7 +7911,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.27,
@@ -8083,7 +7983,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.86,
@@ -8155,38 +8055,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 3.5,
+          "h": 3.6,
           "d": 4,
-          "a": 1.95
+          "a": 1.91
         }
       },
       "fair": {
-        "h": 3.67,
-        "d": 4.19,
-        "a": 2.04
+        "h": 3.78,
+        "d": 4.21,
+        "a": 2.01
       },
       "open": {
-        "h": 3.5,
+        "h": 3.6,
         "d": 4,
-        "a": 1.95
+        "a": 1.91
       },
       "movement": [
-        3.5
+        3.6
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.52,
+          "o": 1.53,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.5,
+          "o": 2.45,
           "b": "SportyBet"
         },
-        "fairOver": 1.61
+        "fairOver": 1.62
       },
       "news": "Real odds via SportyBet feed (2. Bundesliga).",
       "newsItems": [
@@ -8227,7 +8127,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.85,
@@ -8299,7 +8199,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.65,
@@ -8371,7 +8271,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.87,
@@ -8443,7 +8343,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.4,
@@ -8515,7 +8415,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -8587,7 +8487,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.2,
@@ -8659,7 +8559,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.85,
@@ -8731,7 +8631,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.95,
@@ -8803,7 +8703,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.4,
@@ -8875,7 +8775,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.85,
@@ -8947,7 +8847,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.85,
@@ -9019,7 +8919,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.85,
@@ -9043,14 +8943,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.66,
+          "o": 1.68,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.77
+        "fairOver": 1.8
       },
       "news": "Real odds via SportyBet feed (LALIGA HYPERMOTION).",
       "newsItems": [
@@ -9091,7 +8991,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -9163,7 +9063,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.25,
@@ -9235,7 +9135,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.63,
@@ -9307,7 +9207,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -9379,7 +9279,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.41,
@@ -9451,26 +9351,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
-          "h": 5,
+          "h": 4.8,
           "d": 3.7,
-          "a": 1.7
+          "a": 1.72
         }
       },
       "fair": {
-        "h": 5.29,
+        "h": 5.09,
         "d": 3.92,
-        "a": 1.8
+        "a": 1.82
       },
       "open": {
-        "h": 5,
+        "h": 4.8,
         "d": 3.7,
-        "a": 1.7
+        "a": 1.72
       },
       "movement": [
-        5
+        4.8
       ],
       "totals": {
         "line": 2.5,
@@ -9523,7 +9423,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.4,
@@ -9595,7 +9495,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.4,
@@ -9667,7 +9567,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.49,
@@ -9739,7 +9639,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 5.2,
@@ -9811,7 +9711,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.7,
@@ -9872,7 +9772,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -9933,7 +9833,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.9,
@@ -9994,7 +9894,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.75,
@@ -10066,7 +9966,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -10138,7 +10038,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 3.75,
@@ -10210,7 +10110,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.5,
@@ -10282,7 +10182,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-17T23:50:03.658Z",
+      "sbAt": "2026-12-18T04:42:56.062Z",
       "prices": {
         "SportyBet": {
           "h": 2.1,
@@ -10431,12 +10331,12 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-17T23:50:03.658Z",
-  "generatedAt": "2026-12-17T23:50:03.658Z",
+  "updatedAt": "2026-12-18T04:42:56.062Z",
+  "generatedAt": "2026-12-18T04:42:56.062Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-17T23:50:03.658Z",
-    "scoresUpdatedAt": "2026-12-17T23:50:03.658Z",
+    "oddsUpdatedAt": "2026-12-18T04:42:56.062Z",
+    "scoresUpdatedAt": "2026-12-18T04:42:56.062Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
@@ -10445,18 +10345,18 @@
     "counts": {
       "real": 145
     },
-    "historyPoints": 6516,
+    "historyPoints": 6508,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-17T23:50:03.658Z",
+        "updatedAt": "2026-12-18T04:42:56.062Z",
         "source": "live feed"
       },
       "SportyBet": {
-        "updatedAt": "2026-12-17T23:50:03.658Z",
+        "updatedAt": "2026-12-18T04:42:56.062Z",
         "source": "live feed"
       },
       "Betway": {
@@ -10500,35 +10400,35 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-17T23:50:04.325Z",
+        "lastOk": "2026-12-18T04:42:56.764Z",
         "lastError": null,
         "count": 45
       },
       "sportybet": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-17T23:50:22.200Z",
+        "lastOk": "2026-12-18T04:43:12.634Z",
         "lastError": null,
         "count": 0
       },
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-17T23:50:22.540Z",
+        "lastOk": "2026-12-18T04:43:13.029Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-17T23:50:23.087Z",
+        "lastOk": "2026-12-18T04:43:13.709Z",
         "lastError": null,
         "count": 145
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-17T23:50:23.088Z",
+        "lastOk": "2026-12-18T04:43:13.710Z",
         "lastError": null,
         "count": 0
       }
