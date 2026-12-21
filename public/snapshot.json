@@ -228,6 +228,13 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -240,13 +247,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -278,6 +278,13 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -290,13 +297,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -335,18 +335,18 @@
           "url": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights"
         },
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
           "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
           "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
-        },
-        {
-          "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-          "published": "2026-12-20T22:27:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         }
       ]
     },
@@ -385,18 +385,18 @@
           "url": "https://www.espn.com/video/clip/_/id/50839434/getafe-vs-levante-game-highlights"
         },
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
           "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
           "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
-        },
-        {
-          "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-          "published": "2026-12-20T22:27:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         }
       ]
     },
@@ -428,6 +428,13 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -440,13 +447,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -478,25 +478,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
@@ -528,25 +528,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
@@ -559,15 +559,15 @@
       "awayAbbr": "PHX",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "startsIn": "12/20/2026, 9:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-20T21:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 89,
-        "away": 103
+        "home": 96,
+        "away": 105
       },
-      "minute": "1:44",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -578,25 +578,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Grizzlies' Cameron Boozer on verge of return from ankle injury",
-          "description": "Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that has kept him out since Nov. 21.",
-          "published": "2026-12-20T21:07:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1120/r1748454_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury"
+          "headline": "Devin Booker leads third-quarter rally as Suns defeat Grizzlies 105-96 for fourth straight win",
+          "description": "— Devin Booker scored 35 points — including 15 in the third quarter — to lead the Phoenix Suns to a 105-96 victory over the Memphis Grizzlies on Sunday.",
+          "published": "2026-12-20T23:50:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910151.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910151"
         },
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         }
       ]
     },
@@ -609,15 +609,15 @@
       "awayAbbr": "UTAH",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "startsIn": "12/20/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-20T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": 119,
+        "away": 115
       },
-      "minute": "11:42",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -628,25 +628,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         }
       ]
     },
@@ -659,15 +659,15 @@
       "awayAbbr": "SAC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "startsIn": "12/20/2026, 11:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-20T23:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 2
+        "home": 119,
+        "away": 107
       },
-      "minute": "11:06",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -678,25 +678,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Sacramento Kings vs. Miami Heat: Game Highlights",
+          "description": "Sacramento Kings vs. Miami Heat: Game Highlights",
+          "published": "2026-12-21T02:09:12Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/5decc6bb-5832-479d-ac82-925c69a67010/5decc6bb-5832-479d-ac82-925c69a67010.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50843978/game-highlights"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         }
       ]
     },
@@ -709,69 +709,44 @@
       "awayAbbr": "OKC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "startsIn": "12/21/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-21T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 110,
+        "away": 120
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.93,
-          "a": 1.91
-        }
-      },
-      "fair": {
-        "h": 2.01,
-        "d": null,
-        "a": 1.99
-      },
-      "open": {
-        "h": 2.03,
-        "d": null,
-        "a": 1.82
-      },
-      "movement": [
-        2.03,
-        1.93
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 229.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.9,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
-          "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-20T15:49:32Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762347_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50836816/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
@@ -784,69 +759,44 @@
       "awayAbbr": "SA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "startsIn": "12/21/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-21T00:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 96,
+        "away": 109
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 4.4,
-          "a": 1.23
-        }
-      },
-      "fair": {
-        "h": 4.58,
-        "d": null,
-        "a": 1.28
-      },
-      "open": {
-        "h": 4.32,
-        "d": null,
-        "a": 1.24
-      },
-      "movement": [
-        4.32,
-        4.4
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 225.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
@@ -861,67 +811,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "startsIn": "12/21/2026, 1:00:00 AM",
       "commenceISO": "2026-12-21T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.27,
-          "a": 3.93
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 74,
+        "away": 74
       },
-      "fair": {
-        "h": 1.32,
-        "d": null,
-        "a": 4.09
-      },
-      "open": {
-        "h": 1.43,
-        "d": null,
-        "a": 2.91
-      },
-      "movement": [
-        1.43,
-        1.27
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "9:31",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 214.5,
-        "over": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.98
-      },
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
@@ -936,67 +861,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
       "startsIn": "12/21/2026, 1:00:00 AM",
       "commenceISO": "2026-12-21T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.35,
-          "a": 1.62
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 59,
+        "away": 58
       },
-      "fair": {
-        "h": 2.45,
-        "d": null,
-        "a": 1.69
-      },
-      "open": {
-        "h": 2.65,
-        "d": null,
-        "a": 1.51
-      },
-      "movement": [
-        2.65,
-        2.35
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "8:17",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 232.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Jenkins details 'difficult day for Bucks' in wake of NBA probe",
+          "description": "In the wake of the NBA's punishment of the Bucks for cap circumvention, coach Taylor Jenkins said the organization is \"going to be better from this.\"",
+          "published": "2026-12-21T02:13:07Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762652_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         }
       ]
     },
@@ -1017,14 +917,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.55,
-          "a": 1.54
+          "h": 2.59,
+          "a": 1.53
         }
       },
       "fair": {
-        "h": 2.66,
+        "h": 2.69,
         "d": null,
-        "a": 1.6
+        "a": 1.59
       },
       "open": {
         "h": 2.28,
@@ -1033,66 +933,66 @@
       },
       "movement": [
         2.28,
-        2.55
+        2.59
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 224.5,
+        "line": 225.5,
         "over": {
-          "o": 1.87,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 2
       },
       "newsItems": [
         {
-          "headline": "Trey Murphy III scores 22 and makes a key steal as the Nets beat the Wizards 105-102",
-          "description": "— Trey Murphy III scored 22 points and had a game-clinching steal to lead the Brooklyn Nets to a 105-102 victory over the Washington Wizards on Sunday.",
-          "published": "2026-12-20T23:01:34Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910149.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401910149"
+          "headline": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
+          "description": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
+          "published": "2026-12-21T01:58:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910152"
         },
         {
-          "headline": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-          "description": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-          "published": "2026-12-20T23:00:53Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762515_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
+          "headline": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+          "description": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
+          "published": "2026-12-21T01:41:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910153.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401910153"
         },
         {
-          "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-          "published": "2026-12-20T22:14:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1205/r1755722_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+          "headline": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "description": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
+          "published": "2026-12-21T01:51:04Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/008b53af-2e00-4e14-9f21-8cb9c17c8a8f/008b53af-2e00-4e14-9f21-8cb9c17c8a8f.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights"
         }
       ]
     },
     {
-      "id": "esp-401873135",
+      "id": "esp-401873138",
       "leagueId": "nfl",
-      "home": "Arizona Cardinals",
-      "away": "New York Jets",
-      "homeAbbr": "ARI",
-      "awayAbbr": "NYJ",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-      "startsIn": "12/20/2026, 9:05:00 PM",
-      "commenceISO": "2026-12-20T21:05Z",
+      "home": "Minnesota Vikings",
+      "away": "Detroit Lions",
+      "homeAbbr": "MIN",
+      "awayAbbr": "DET",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+      "startsIn": "12/21/2026, 1:20:00 AM",
+      "commenceISO": "2026-12-21T01:20Z",
       "live": true,
       "status": "inplay",
       "score": {
-        "home": 0,
-        "away": 20
+        "home": 7,
+        "away": 10
       },
-      "minute": "6:23",
+      "minute": "3:33",
       "prices": {},
       "fair": null,
       "open": null,
@@ -1103,125 +1003,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873137",
-      "leagueId": "nfl",
-      "home": "Las Vegas Raiders",
-      "away": "Denver Broncos",
-      "homeAbbr": "LV",
-      "awayAbbr": "DEN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-      "startsIn": "12/20/2026, 9:25:00 PM",
-      "commenceISO": "2026-12-20T21:25Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 20,
-        "away": 17
-      },
-      "minute": "11:57",
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
-        },
-        {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
-        },
-        {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873136",
-      "leagueId": "nfl",
-      "home": "Los Angeles Rams",
-      "away": "Dallas Cowboys",
-      "homeAbbr": "LAR",
-      "awayAbbr": "DAL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-      "startsIn": "12/20/2026, 9:25:00 PM",
-      "commenceISO": "2026-12-20T21:25Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 10,
-        "away": 13
-      },
-      "minute": "8:23",
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
-          "description": "Cowboys wide receiver George Pickens was disciplined for off-field issues as he was kept off the field for the first series Sunday against the Rams.",
-          "published": "2026-12-20T22:27:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756690_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons"
-        },
-        {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
-        },
-        {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1253,25 +1053,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:12:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762560_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         }
       ]
     },
@@ -1303,25 +1103,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1353,25 +1153,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1403,25 +1203,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1453,25 +1253,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
-          "description": "— Spencer Rattler threw a 65-yard touchdown pass to Chris Olave and Chase Young had three of New Orleans' five takeaways to help the Saints rally from 11 points down in the second half to beat Tampa Bay 32-20 on Sunday a",
-          "published": "2026-12-20T22:12:33Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873134.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/recap?gameId=401873134"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1503,25 +1303,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1553,25 +1353,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
+          "description": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
+          "published": "2026-12-21T01:46:23Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762571_3_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:12:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762560_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         }
       ]
     },
@@ -1603,100 +1403,175 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
     {
-      "id": "esp-401873138",
+      "id": "esp-401873135",
       "leagueId": "nfl",
-      "home": "Minnesota Vikings",
-      "away": "Detroit Lions",
-      "homeAbbr": "MIN",
-      "awayAbbr": "DET",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-      "startsIn": "12/21/2026, 1:20:00 AM",
-      "commenceISO": "2026-12-21T01:20Z",
+      "home": "Arizona Cardinals",
+      "away": "New York Jets",
+      "homeAbbr": "ARI",
+      "awayAbbr": "NYJ",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-20T21:05Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 14,
+        "away": 35
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.55,
-          "a": 2.52
-        }
-      },
-      "fair": {
-        "h": 1.62,
-        "d": null,
-        "a": 2.63
-      },
-      "open": {
-        "h": 2.05,
-        "d": null,
-        "a": 1.8
-      },
-      "movement": [
-        2.05,
-        1.55
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 46.5,
-        "over": {
-          "o": 1.92,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.01
-      },
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:12:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762560_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873137",
+      "leagueId": "nfl",
+      "home": "Las Vegas Raiders",
+      "away": "Denver Broncos",
+      "homeAbbr": "LV",
+      "awayAbbr": "DEN",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-20T21:25Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 30,
+        "away": 31
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
+        },
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
+        },
+        {
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873136",
+      "leagueId": "nfl",
+      "home": "Los Angeles Rams",
+      "away": "Dallas Cowboys",
+      "homeAbbr": "LAR",
+      "awayAbbr": "DAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-20T21:25Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 30,
+        "away": 23
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
+        },
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
+        },
+        {
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1728,25 +1603,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1778,25 +1653,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1828,25 +1703,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -1890,38 +1765,38 @@
       "real": true,
       "sample": false,
       "totals": {
-        "line": 36.5,
+        "line": 37.5,
         "over": {
-          "o": 1.84,
-          "b": "DraftKings"
-        },
-        "under": {
           "o": 1.99,
           "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "under": {
+          "o": 1.84,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.08
       },
       "newsItems": [
         {
-          "headline": "Why Sean Tucker is a fantasy must-have",
-          "description": "Why Sean Tucker is a fantasy must-have",
-          "published": "2026-12-20T22:54:16Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50842025/why-sean-tucker-fantasy-have"
+          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "2026-12-21T02:08:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762638_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
         },
         {
-          "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "description": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
-          "published": "2026-12-20T22:50:49Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841978/why-elic-ayomanor-sneaky-boon-fantasy-managers"
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762619_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
         },
         {
-          "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "description": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
-          "published": "2026-12-20T22:46:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841872/why-rome-odunze-clear-fantasy-wr1-bears"
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "description": "Check here for top moments and TDs from Week 15.",
+          "published": "2026-12-21T02:02:56Z",
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762640_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
         }
       ]
     },
@@ -3739,7 +3614,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -3748,17 +3623,17 @@
         }
       },
       "fair": {
-        "h": 2.17,
-        "d": 3.98,
-        "a": 3.47
+        "h": 2.15,
+        "d": 4,
+        "a": 3.5
       },
       "open": {
-        "h": 2.13,
-        "d": 3.9,
-        "a": 3.4
+        "h": 2.11,
+        "d": 3.92,
+        "a": 3.43
       },
       "movement": [
-        2.13
+        2.11
       ],
       "totals": {
         "line": 2.5,
@@ -3770,7 +3645,7 @@
           "o": 2.6,
           "b": "SportyBet"
         },
-        "fairOver": 1.59
+        "fairOver": 1.58
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "newsItems": [
@@ -3811,7 +3686,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.32,
@@ -3883,26 +3758,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 1.88,
-          "d": 3.54,
-          "a": 4.42
+          "h": 1.87,
+          "d": 3.55,
+          "a": 4.46
         }
       },
       "fair": {
-        "h": 1.96,
-        "d": 3.68,
-        "a": 4.6
+        "h": 1.95,
+        "d": 3.69,
+        "a": 4.64
       },
       "open": {
-        "h": 1.88,
-        "d": 3.54,
-        "a": 4.42
+        "h": 1.87,
+        "d": 3.55,
+        "a": 4.46
       },
       "movement": [
-        1.88
+        1.87
       ],
       "totals": {
         "line": 2.5,
@@ -3955,26 +3830,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 3.73,
-          "d": 3.65,
-          "a": 2.01
+          "h": 3.88,
+          "d": 3.7,
+          "a": 1.95
         }
       },
       "fair": {
-        "h": 3.88,
-        "d": 3.79,
-        "a": 2.09
+        "h": 4.04,
+        "d": 3.85,
+        "a": 2.03
       },
       "open": {
-        "h": 3.73,
-        "d": 3.65,
-        "a": 2.01
+        "h": 3.88,
+        "d": 3.7,
+        "a": 1.95
       },
       "movement": [
-        3.73
+        3.88
       ],
       "totals": {
         "line": 2.5,
@@ -4027,26 +3902,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 4.42,
-          "d": 4.12,
-          "a": 1.75
+          "h": 4.4,
+          "d": 4.09,
+          "a": 1.76
         }
       },
       "fair": {
-        "h": 4.6,
-        "d": 4.29,
-        "a": 1.82
+        "h": 4.58,
+        "d": 4.25,
+        "a": 1.83
       },
       "open": {
-        "h": 4.42,
-        "d": 4.12,
-        "a": 1.75
+        "h": 4.4,
+        "d": 4.09,
+        "a": 1.76
       },
       "movement": [
-        4.42
+        4.4
       ],
       "totals": {
         "line": 2.5,
@@ -4099,38 +3974,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 2.25,
-          "d": 3.58,
-          "a": 3.17
+          "h": 2.23,
+          "d": 3.59,
+          "a": 3.2
         }
       },
       "fair": {
-        "h": 2.34,
-        "d": 3.72,
-        "a": 3.29
+        "h": 2.32,
+        "d": 3.73,
+        "a": 3.33
       },
       "open": {
-        "h": 2.25,
-        "d": 3.58,
-        "a": 3.17
+        "h": 2.23,
+        "d": 3.59,
+        "a": 3.2
       },
       "movement": [
-        2.25
+        2.23
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.7,
+          "o": 1.72,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.81
+        "fairOver": 1.82
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "newsItems": [
@@ -4171,26 +4046,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 5.65,
-          "d": 4.54,
+          "h": 5.59,
+          "d": 4.53,
           "a": 1.56
         }
       },
       "fair": {
-        "h": 5.87,
+        "h": 5.82,
         "d": 4.71,
         "a": 1.62
       },
       "open": {
-        "h": 5.65,
-        "d": 4.54,
+        "h": 5.59,
+        "d": 4.53,
         "a": 1.56
       },
       "movement": [
-        5.65
+        5.59
       ],
       "totals": {
         "line": 2.5,
@@ -4243,26 +4118,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 3.91,
-          "d": 4.08,
-          "a": 1.85
+          "h": 3.89,
+          "d": 4.06,
+          "a": 1.86
         }
       },
       "fair": {
-        "h": 4.07,
-        "d": 4.25,
-        "a": 1.93
+        "h": 4.05,
+        "d": 4.23,
+        "a": 1.94
       },
       "open": {
-        "h": 3.91,
-        "d": 4.08,
-        "a": 1.85
+        "h": 3.89,
+        "d": 4.06,
+        "a": 1.86
       },
       "movement": [
-        3.91
+        3.89
       ],
       "totals": {
         "line": 2.5,
@@ -4315,26 +4190,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 4.54,
-          "d": 4.22,
-          "a": 1.71
+          "h": 4.62,
+          "d": 4.24,
+          "a": 1.7
         }
       },
       "fair": {
-        "h": 4.73,
-        "d": 4.4,
-        "a": 1.78
+        "h": 4.81,
+        "d": 4.41,
+        "a": 1.77
       },
       "open": {
-        "h": 4.54,
-        "d": 4.22,
-        "a": 1.71
+        "h": 4.62,
+        "d": 4.24,
+        "a": 1.7
       },
       "movement": [
-        4.54
+        4.62
       ],
       "totals": {
         "line": 2.5,
@@ -4387,23 +4262,23 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.17,
-          "d": 3.65,
-          "a": 3.27
+          "d": 3.66,
+          "a": 3.26
         }
       },
       "fair": {
         "h": 2.26,
-        "d": 3.8,
-        "a": 3.4
+        "d": 3.81,
+        "a": 3.39
       },
       "open": {
         "h": 2.17,
-        "d": 3.65,
-        "a": 3.27
+        "d": 3.66,
+        "a": 3.26
       },
       "movement": [
         2.17
@@ -4459,7 +4334,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.47,
@@ -4531,7 +4406,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -4603,7 +4478,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.1,
@@ -4675,7 +4550,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -4747,7 +4622,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -4819,7 +4694,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.15,
@@ -4891,7 +4766,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.57,
@@ -4963,7 +4838,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.12,
@@ -5035,7 +4910,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.96,
@@ -5107,7 +4982,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.36,
@@ -5179,7 +5054,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.06,
@@ -5215,6 +5090,13 @@
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -5227,13 +5109,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5251,7 +5126,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.57,
@@ -5287,6 +5162,13 @@
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -5299,13 +5181,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5323,7 +5198,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.62,
@@ -5366,18 +5241,18 @@
           "url": "https://www.espn.com/video/clip/_/id/50839434/getafe-vs-levante-game-highlights"
         },
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
           "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
           "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
-        },
-        {
-          "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-          "published": "2026-12-20T22:27:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         }
       ]
     },
@@ -5395,7 +5270,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.7,
@@ -5431,6 +5306,13 @@
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -5443,13 +5325,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5467,26 +5342,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 10.15,
-          "d": 6.92,
-          "a": 1.25
+          "h": 9.93,
+          "d": 6.91,
+          "a": 1.26
         }
       },
       "fair": {
-        "h": 10.59,
-        "d": 7.22,
-        "a": 1.3
+        "h": 10.32,
+        "d": 7.18,
+        "a": 1.31
       },
       "open": {
-        "h": 10.15,
-        "d": 6.92,
-        "a": 1.25
+        "h": 9.93,
+        "d": 6.91,
+        "a": 1.26
       },
       "movement": [
-        10.15
+        9.93
       ],
       "totals": {
         "line": 2.5,
@@ -5510,18 +5385,18 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
         },
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
           "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5539,7 +5414,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.97,
@@ -5575,6 +5450,13 @@
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -5587,13 +5469,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5611,41 +5486,48 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 1.11,
-          "d": 10.25,
-          "a": 22.71
+          "h": 1.12,
+          "d": 10.17,
+          "a": 22.24
         }
       },
       "fair": {
         "h": 1.16,
-        "d": 10.69,
-        "a": 23.68
+        "d": 10.54,
+        "a": 23.04
       },
       "open": {
-        "h": 1.11,
-        "d": 10.25,
-        "a": 22.71
+        "h": 1.12,
+        "d": 10.17,
+        "a": 22.24
       },
       "movement": [
-        1.11
+        1.12
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.31,
+          "o": 1.32,
           "b": "SportyBet"
         },
         "under": {
-          "o": 3.4,
+          "o": 3.3,
           "b": "SportyBet"
         },
-        "fairOver": 1.39
+        "fairOver": 1.4
       },
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
+        {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
         {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
@@ -5659,13 +5541,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5683,7 +5558,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.63,
@@ -5726,18 +5601,18 @@
           "url": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights"
         },
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
           "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
           "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
-        },
-        {
-          "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-          "published": "2026-12-20T22:27:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         }
       ]
     },
@@ -5755,7 +5630,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.3,
@@ -5791,6 +5666,13 @@
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
         {
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+        },
+        {
           "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
           "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
           "published": "2026-12-20T22:42:43Z",
@@ -5803,13 +5685,6 @@
           "published": "2026-12-20T22:27:24Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
         }
       ]
     },
@@ -5827,7 +5702,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.88,
@@ -5877,11 +5752,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         },
         {
-          "headline": "Celta Vigo vs. Atletico Madrid - Game Highlights",
-          "description": "Watch the Game Highlights from Celta Vigo vs. Atletico Madrid, 12/20/2026",
-          "published": "2026-12-20T17:15:28Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7c439e59-f628-48b1-9086-04988763251d/7c439e59-f628-48b1-9086-04988763251d.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights"
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
         }
       ]
     },
@@ -5899,7 +5774,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.68,
@@ -5971,7 +5846,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.04,
@@ -6043,7 +5918,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.62,
@@ -6115,7 +5990,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.71,
@@ -6187,7 +6062,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.88,
@@ -6259,7 +6134,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.86,
@@ -6331,7 +6206,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 7.53,
@@ -6403,7 +6278,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.61,
@@ -6475,7 +6350,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 5.67,
@@ -6547,7 +6422,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.82,
@@ -6619,26 +6494,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 3.08,
-          "d": 3.77,
-          "a": 2.22
+          "h": 3.13,
+          "d": 3.78,
+          "a": 2.19
         }
       },
       "fair": {
-        "h": 3.2,
-        "d": 3.92,
-        "a": 2.31
+        "h": 3.26,
+        "d": 3.93,
+        "a": 2.28
       },
       "open": {
-        "h": 3.08,
-        "d": 3.77,
-        "a": 2.22
+        "h": 3.13,
+        "d": 3.78,
+        "a": 2.19
       },
       "movement": [
-        3.08
+        3.13
       ],
       "totals": {
         "line": 2.5,
@@ -6691,26 +6566,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 2.32,
-          "d": 3.41,
-          "a": 3.17
+          "h": 2.29,
+          "d": 3.42,
+          "a": 3.23
         }
       },
       "fair": {
-        "h": 2.41,
+        "h": 2.38,
         "d": 3.55,
-        "a": 3.3
+        "a": 3.35
       },
       "open": {
-        "h": 2.32,
-        "d": 3.41,
-        "a": 3.17
+        "h": 2.29,
+        "d": 3.42,
+        "a": 3.23
       },
       "movement": [
-        2.32
+        2.29
       ],
       "totals": {
         "line": 2.5,
@@ -6763,7 +6638,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.39,
@@ -6835,7 +6710,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.75,
@@ -6907,7 +6782,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.23,
@@ -6979,7 +6854,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.31,
@@ -7051,26 +6926,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 3.28,
-          "d": 3.68,
-          "a": 2.16
+          "h": 3.3,
+          "d": 3.7,
+          "a": 2.14
         }
       },
       "fair": {
-        "h": 3.41,
-        "d": 3.83,
-        "a": 2.25
+        "h": 3.43,
+        "d": 3.85,
+        "a": 2.23
       },
       "open": {
-        "h": 3.28,
-        "d": 3.68,
-        "a": 2.16
+        "h": 3.3,
+        "d": 3.7,
+        "a": 2.14
       },
       "movement": [
-        3.28
+        3.3
       ],
       "totals": {
         "line": 2.5,
@@ -7123,7 +6998,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 7.23,
@@ -7195,7 +7070,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.58,
@@ -7267,7 +7142,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.67,
@@ -7339,7 +7214,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.76,
@@ -7411,7 +7286,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.98,
@@ -7483,7 +7358,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.5,
@@ -7555,7 +7430,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.6,
@@ -7627,7 +7502,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.94,
@@ -7699,7 +7574,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2,
@@ -7771,7 +7646,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.36,
@@ -7843,7 +7718,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.72,
@@ -7915,7 +7790,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -7987,7 +7862,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.25,
@@ -8059,7 +7934,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.21,
@@ -8131,7 +8006,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.48,
@@ -8203,7 +8078,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.08,
@@ -8275,7 +8150,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.67,
@@ -8347,7 +8222,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.78,
@@ -8419,7 +8294,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.97,
@@ -8491,7 +8366,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.43,
@@ -8563,7 +8438,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.65,
@@ -8635,7 +8510,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.18,
@@ -8707,7 +8582,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.22,
@@ -8779,7 +8654,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.24,
@@ -8851,7 +8726,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.95,
@@ -8923,7 +8798,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 10.98,
@@ -8995,7 +8870,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.67,
@@ -9067,7 +8942,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.57,
@@ -9139,7 +9014,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.07,
@@ -9211,7 +9086,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.57,
@@ -9283,7 +9158,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.95,
@@ -9355,7 +9230,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.49,
@@ -9427,7 +9302,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 5.1,
@@ -9499,7 +9374,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.13,
@@ -9571,7 +9446,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.48,
@@ -9643,7 +9518,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 9.99,
@@ -9715,7 +9590,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 5.35,
@@ -9787,7 +9662,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.37,
@@ -9859,7 +9734,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.87,
@@ -9931,7 +9806,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.54,
@@ -10003,7 +9878,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.65,
@@ -10053,11 +9928,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
         },
         {
-          "headline": "Celta Vigo vs. Atletico Madrid - Game Highlights",
-          "description": "Watch the Game Highlights from Celta Vigo vs. Atletico Madrid, 12/20/2026",
-          "published": "2026-12-20T17:15:28Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7c439e59-f628-48b1-9086-04988763251d/7c439e59-f628-48b1-9086-04988763251d.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights"
+          "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+          "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+          "published": "2026-12-20T23:51:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
         }
       ]
     },
@@ -10075,38 +9950,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 4.9,
-          "d": 4,
-          "a": 1.66
+          "h": 4.5,
+          "d": 3.9,
+          "a": 1.72
         }
       },
       "fair": {
-        "h": 5.18,
-        "d": 4.23,
-        "a": 1.75
+        "h": 4.77,
+        "d": 4.13,
+        "a": 1.82
       },
       "open": {
-        "h": 4.9,
-        "d": 4,
-        "a": 1.66
+        "h": 4.5,
+        "d": 3.9,
+        "a": 1.72
       },
       "movement": [
-        4.9
+        4.5
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.75,
+          "o": 1.77,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2,
+          "o": 1.98,
           "b": "SportyBet"
         },
-        "fairOver": 1.88
+        "fairOver": 1.89
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "newsItems": [
@@ -10147,7 +10022,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.67,
@@ -10219,7 +10094,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.82,
@@ -10291,7 +10166,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.31,
@@ -10363,7 +10238,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.23,
@@ -10435,7 +10310,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.9,
@@ -10496,7 +10371,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.3,
@@ -10568,7 +10443,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.63,
@@ -10640,7 +10515,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.33,
@@ -10712,7 +10587,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.1,
@@ -10784,7 +10659,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -10856,7 +10731,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.98,
@@ -10928,7 +10803,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.9,
@@ -10987,78 +10862,6 @@
       ]
     },
     {
-      "id": "sb-laliga-csdmunicipal-v-csdxelajumc-1797811200000",
-      "leagueId": "laliga",
-      "home": "CSD Municipal",
-      "away": "CSD Xelaju MC",
-      "startsIn": "12/21/2026, 12:00:00 AM",
-      "commenceISO": "2026-12-21T00:00:00.000Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "real": true,
-      "sample": false,
-      "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
-      "prices": {
-        "SportyBet": {
-          "h": 1.46,
-          "d": 4.2,
-          "a": 6.4
-        }
-      },
-      "fair": {
-        "h": 1.58,
-        "d": 4.53,
-        "a": 6.91
-      },
-      "open": {
-        "h": 1.46,
-        "d": 4.2,
-        "a": 6.4
-      },
-      "movement": [
-        1.46
-      ],
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.92,
-          "b": "SportyBet"
-        },
-        "under": {
-          "o": 1.82,
-          "b": "SportyBet"
-        },
-        "fairOver": 2.05
-      },
-      "news": "Real odds via SportyBet feed (Liga Nacional).",
-      "newsItems": [
-        {
-          "headline": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
-          "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
-          "published": "2026-12-20T22:42:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
-        },
-        {
-          "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-          "published": "2026-12-20T22:27:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo"
-        },
-        {
-          "headline": "Real Madrid cruises 3-0 on the road",
-          "description": "Real Madrid cruises 3-0 on the road",
-          "published": "2026-12-20T22:05:24Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road"
-        }
-      ]
-    },
-    {
       "id": "sb-epl-ulinzistarsfc-v-apsbometfc-1797847200000",
       "leagueId": "epl",
       "home": "Ulinzi Stars FC",
@@ -11072,26 +10875,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 4.25,
-          "d": 2.95,
-          "a": 1.97
+          "h": 4.4,
+          "d": 3,
+          "a": 1.92
         }
       },
       "fair": {
-        "h": 4.6,
-        "d": 3.19,
-        "a": 2.13
+        "h": 4.76,
+        "d": 3.24,
+        "a": 2.08
       },
       "open": {
-        "h": 4.25,
-        "d": 2.95,
-        "a": 1.97
+        "h": 4.4,
+        "d": 3,
+        "a": 1.92
       },
       "movement": [
-        4.25
+        4.4
       ],
       "totals": {
         "line": 2.5,
@@ -11144,7 +10947,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -11216,26 +11019,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 3.8,
+          "h": 4.2,
           "d": 3.1,
-          "a": 2.05
+          "a": 1.94
         }
       },
       "fair": {
-        "h": 4.08,
-        "d": 3.33,
-        "a": 2.2
+        "h": 4.52,
+        "d": 3.34,
+        "a": 2.09
       },
       "open": {
-        "h": 3.8,
+        "h": 4.2,
         "d": 3.1,
-        "a": 2.05
+        "a": 1.94
       },
       "movement": [
-        3.8
+        4.2
       ],
       "totals": {
         "line": 2.5,
@@ -11288,7 +11091,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.25,
@@ -11360,7 +11163,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.3,
@@ -11432,7 +11235,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.97,
@@ -11504,7 +11307,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.2,
@@ -11576,7 +11379,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 4.5,
@@ -11648,7 +11451,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.6,
@@ -11720,7 +11523,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.5,
@@ -11792,7 +11595,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -11864,26 +11667,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 2.05,
+          "h": 2,
           "d": 2.75,
-          "a": 4
+          "a": 4.2
         }
       },
       "fair": {
-        "h": 2.26,
+        "h": 2.2,
         "d": 3.03,
-        "a": 4.41
+        "a": 4.63
       },
       "open": {
-        "h": 2.05,
+        "h": 2,
         "d": 2.75,
-        "a": 4
+        "a": 4.2
       },
       "movement": [
-        2.05
+        2
       ],
       "totals": {
         "line": 2.5,
@@ -11936,26 +11739,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
-          "h": 9.4,
-          "d": 5.5,
-          "a": 1.26
+          "h": 9.8,
+          "d": 5.6,
+          "a": 1.25
         }
       },
       "fair": {
-        "h": 10.17,
-        "d": 5.95,
-        "a": 1.36
+        "h": 10.59,
+        "d": 6.05,
+        "a": 1.35
       },
       "open": {
-        "h": 9.4,
-        "d": 5.5,
-        "a": 1.26
+        "h": 9.8,
+        "d": 5.6,
+        "a": 1.25
       },
       "movement": [
-        9.4
+        9.8
       ],
       "totals": {
         "line": 2.5,
@@ -12008,7 +11811,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 8.8,
@@ -12080,7 +11883,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 2.1,
@@ -12141,7 +11944,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 10.5,
@@ -12213,7 +12016,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 1.16,
@@ -12285,7 +12088,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-20T23:12:25.534Z",
+      "sbAt": "2026-12-21T02:29:36.977Z",
       "prices": {
         "SportyBet": {
           "h": 3.3,
@@ -12309,14 +12112,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.51,
+          "o": 1.53,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.45,
+          "o": 2.4,
           "b": "SportyBet"
         },
-        "fairOver": 1.62
+        "fairOver": 1.64
       },
       "news": "Real odds via SportyBet feed (U21 Premier League International Cup).",
       "newsItems": [
@@ -12434,32 +12237,32 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-20T23:12:25.534Z",
-  "generatedAt": "2026-12-20T23:12:25.534Z",
+  "updatedAt": "2026-12-21T02:29:36.977Z",
+  "generatedAt": "2026-12-21T02:29:36.977Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-20T23:12:25.534Z",
-    "scoresUpdatedAt": "2026-12-20T23:12:25.534Z",
+    "oddsUpdatedAt": "2026-12-21T02:29:36.977Z",
+    "scoresUpdatedAt": "2026-12-21T02:29:36.977Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 191
+      "real": 190
     },
-    "historyPoints": 6468,
+    "historyPoints": 6455,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-20T23:12:25.534Z",
+        "updatedAt": "2026-12-21T02:29:36.977Z",
         "source": "live feed"
       },
       "SportyBet": {
-        "updatedAt": "2026-12-20T23:12:25.534Z",
+        "updatedAt": "2026-12-21T02:29:36.977Z",
         "source": "live feed"
       },
       "Betway": {
@@ -12503,35 +12306,35 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-20T23:12:26.654Z",
+        "lastOk": "2026-12-21T02:29:37.860Z",
         "lastError": null,
         "count": 71
       },
       "sportybet": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-20T23:12:41.549Z",
+        "lastOk": "2026-12-21T02:29:52.061Z",
         "lastError": null,
         "count": 0
       },
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-20T23:12:41.774Z",
+        "lastOk": "2026-12-21T02:29:52.401Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-20T23:12:42.444Z",
+        "lastOk": "2026-12-21T02:29:52.982Z",
         "lastError": null,
-        "count": 191
+        "count": 190
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-20T23:12:42.445Z",
+        "lastOk": "2026-12-21T02:29:52.982Z",
         "lastError": null,
         "count": 0
       }
