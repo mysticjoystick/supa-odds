@@ -54,6 +54,13 @@
       },
       "newsItems": [
         {
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
+        },
+        {
           "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
           "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
           "published": "2026-12-23T22:21:03Z",
@@ -61,18 +68,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
-        },
-        {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         }
       ]
     },
@@ -130,25 +130,25 @@
       },
       "newsItems": [
         {
-          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "published": "2026-12-23T22:21:03Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+          "headline": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+          "published": "2026-12-24T07:56:11Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea"
         },
         {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
         }
       ]
     },
@@ -206,25 +206,25 @@
       },
       "newsItems": [
         {
-          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "published": "2026-12-23T22:21:03Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+          "headline": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+          "published": "2026-12-24T07:56:11Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea"
         },
         {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
         }
       ]
     },
@@ -282,25 +282,25 @@
       },
       "newsItems": [
         {
-          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "published": "2026-12-23T22:21:03Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+          "headline": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+          "published": "2026-12-24T07:56:11Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea"
         },
         {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
         }
       ]
     },
@@ -358,25 +358,25 @@
       },
       "newsItems": [
         {
-          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "published": "2026-12-23T22:21:03Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         },
         {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+          "headline": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+          "published": "2026-12-24T07:56:11Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea"
         },
         {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
         }
       ]
     },
@@ -398,14 +398,14 @@
       "prices": {
         "DraftKings": {
           "h": 5.75,
-          "a": 1.53,
-          "d": 4.6
+          "a": 1.54,
+          "d": 4.5
         }
       },
       "fair": {
         "h": 6.01,
-        "d": 4.81,
-        "a": 1.6
+        "d": 4.7,
+        "a": 1.61
       },
       "open": {
         "h": 5.75,
@@ -441,18 +441,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
         },
         {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         },
         {
-          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "published": "2026-12-23T22:21:03Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+          "headline": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+          "published": "2026-12-24T07:56:11Z",
+          "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea"
         }
       ]
     },
@@ -510,6 +510,13 @@
       },
       "newsItems": [
         {
+          "headline": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+          "published": "2026-12-24T07:36:16Z",
+          "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
+        },
+        {
           "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
           "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
           "published": "2026-12-23T22:21:03Z",
@@ -517,18 +524,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
         },
         {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
-        },
-        {
-          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "published": "2026-12-23T21:46:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+          "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "published": "2026-12-24T08:28:06Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett"
         }
       ]
     },
@@ -591,15 +591,15 @@
       "awayAbbr": "DET",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "startsIn": "12/24/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 106,
-        "away": 80
+        "home": 129,
+        "away": 102
       },
-      "minute": "1:08",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -610,25 +610,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -641,15 +641,15 @@
       "awayAbbr": "CHA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "startsIn": "12/24/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 79,
-        "away": 89
+        "home": 114,
+        "away": 129
       },
-      "minute": "2:11",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -660,25 +660,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -691,15 +691,15 @@
       "awayAbbr": "CLE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "startsIn": "12/24/2026, 12:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 87,
-        "away": 94
+        "home": 112,
+        "away": 125
       },
-      "minute": "1:43",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -710,25 +710,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -741,15 +741,15 @@
       "awayAbbr": "POR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "startsIn": "12/24/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 40,
-        "away": 51
+        "home": 107,
+        "away": 104
       },
-      "minute": "0.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -760,25 +760,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Boston hosts Miami in Christmas day action",
+          "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
+          "published": "2026-12-24T07:02:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909098.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909098"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -791,15 +791,15 @@
       "awayAbbr": "SA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "startsIn": "12/24/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 36,
-        "away": 44
+        "home": 90,
+        "away": 94
       },
-      "minute": "0.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -810,25 +810,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Knicks host the Spurs in Christmas day action",
+          "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
+          "published": "2026-12-24T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909097.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909097"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -841,15 +841,15 @@
       "awayAbbr": "CHI",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "startsIn": "12/24/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 55,
-        "away": 64
+        "home": 110,
+        "away": 143
       },
-      "minute": "0.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -860,25 +860,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Boston hosts Miami in Christmas day action",
+          "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
+          "published": "2026-12-24T07:02:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909098.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909098"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -891,15 +891,15 @@
       "awayAbbr": "UTAH",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "startsIn": "12/24/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 59,
-        "away": 65
+        "home": 114,
+        "away": 127
       },
-      "minute": "0.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -910,25 +910,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Knicks host the Spurs in Christmas day action",
+          "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
+          "published": "2026-12-24T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909097.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909097"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -941,15 +941,15 @@
       "awayAbbr": "HOU",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "startsIn": "12/24/2026, 12:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 47,
-        "away": 57
+        "home": 97,
+        "away": 124
       },
-      "minute": "1:02",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -960,25 +960,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         },
         {
-          "headline": "76ers' Wade says team not panicking ahead of game vs. Rockets",
-          "description": "As the 76ers look to avoid losing six of their last seven games, forward Dean Wade said the team isn't panicking ahead of Wednesday night's game against the Rockets.",
-          "published": "2026-12-23T18:50:30Z",
-          "image": "https://a.espncdn.com/photo/2014/0327/nba_g_76ers01jr_600x400.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -991,15 +991,15 @@
       "awayAbbr": "TOR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "startsIn": "12/24/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 44,
-        "away": 31
+        "home": 141,
+        "away": 104
       },
-      "minute": "11:05",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -1010,25 +1010,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -1041,15 +1041,15 @@
       "awayAbbr": "MIN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "startsIn": "12/24/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 38,
-        "away": 37
+        "home": 96,
+        "away": 104
       },
-      "minute": "6:59",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -1060,25 +1060,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -1091,15 +1091,15 @@
       "awayAbbr": "OKC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "startsIn": "12/24/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 39,
-        "away": 42
+        "home": 98,
+        "away": 108
       },
-      "minute": "6:07",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -1110,25 +1110,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -1141,69 +1141,44 @@
       "awayAbbr": "IND",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "startsIn": "12/24/2026, 2:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T02:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 82,
+        "away": 111
+      },
       "minute": null,
-      "prices": {
-        "Draft Kings": {
-          "h": 1.77,
-          "a": 2.1
-        }
-      },
-      "fair": {
-        "h": 1.84,
-        "d": null,
-        "a": 2.19
-      },
-      "open": {
-        "h": 1.71,
-        "d": null,
-        "a": 2.19
-      },
-      "movement": [
-        1.71,
-        1.77
-      ],
-      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 223.5,
-        "over": {
-          "o": 1.9,
-          "b": "Draft Kings"
-        },
-        "under": {
-          "o": 1.92,
-          "b": "Draft Kings"
-        },
-        "fairOver": 1.99
-      },
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -1216,69 +1191,44 @@
       "awayAbbr": "DEN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "startsIn": "12/24/2026, 3:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T03:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 110,
+        "away": 132
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.63,
-          "a": 2.35
-        }
-      },
-      "fair": {
-        "h": 1.69,
-        "d": null,
-        "a": 2.44
-      },
-      "open": {
-        "h": 1.61,
-        "d": null,
-        "a": 2.38
-      },
-      "movement": [
-        1.61,
-        1.63
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 232.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         },
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Warriors host the Nuggets in Christmas day action",
+          "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
+          "published": "2026-12-24T07:02:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909101"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         }
       ]
     },
@@ -1291,69 +1241,44 @@
       "awayAbbr": "DAL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "startsIn": "12/24/2026, 3:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T03:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 111,
+        "away": 117
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.21,
-          "a": 1.37
-        }
-      },
-      "fair": {
-        "h": 3.34,
-        "d": null,
-        "a": 1.43
-      },
-      "open": {
-        "h": 2.77,
-        "d": null,
-        "a": 1.47
-      },
-      "movement": [
-        2.77,
-        3.21
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 226.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Lakers host the 76ers for Christmas day matchup",
+          "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+          "published": "2026-12-24T07:03:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909099"
         }
       ]
     },
@@ -1366,69 +1291,44 @@
       "awayAbbr": "GS",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "startsIn": "12/24/2026, 3:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-24T03:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 114,
+        "away": 109
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.51,
-          "a": 1.56
-        }
-      },
-      "fair": {
-        "h": 2.61,
-        "d": null,
-        "a": 1.62
-      },
-      "open": {
-        "h": 2.43,
-        "d": null,
-        "a": 1.59
-      },
-      "movement": [
-        2.43,
-        2.51
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 228.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
-          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
-          "published": "2026-12-24T00:22:58Z",
-          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+          "headline": "Warriors host the Nuggets in Christmas day action",
+          "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
+          "published": "2026-12-24T07:02:44Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909101"
         },
         {
-          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
-          "published": "2026-12-23T22:04:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+          "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+          "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+          "published": "2026-12-24T08:08:43Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
         },
         {
-          "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-          "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-          "published": "2026-12-23T20:13:17Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+          "headline": "Timberwolves host the Thunder for Christmas day matchup",
+          "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+          "published": "2026-12-24T07:03:34Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909100.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401909100"
         }
       ]
     },
@@ -1449,14 +1349,14 @@
       "minute": null,
       "prices": {
         "Draft Kings": {
-          "h": 3.84,
-          "a": 1.28
+          "h": 3.72,
+          "a": 1.3
         }
       },
       "fair": {
-        "h": 4,
+        "h": 3.86,
         "d": null,
-        "a": 1.33
+        "a": 1.35
       },
       "open": {
         "h": 1.74,
@@ -1465,7 +1365,7 @@
       },
       "movement": [
         1.74,
-        3.84
+        3.72
       ],
       "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1492,18 +1392,18 @@
           "url": "http://www.espn.com/nfl/preview?gameId=401873140"
         },
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
           "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
-        },
-        {
-          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-          "published": "2026-12-24T00:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -1562,9 +1462,16 @@
         {
           "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
           "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "published": "2026-12-24T03:26:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1123/r1750399_608x342_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
+        },
+        {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
         },
         {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
@@ -1572,13 +1479,6 @@
           "published": "2026-12-24T01:30:08Z",
           "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
-        },
-        {
-          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-          "published": "2026-12-24T00:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -1599,14 +1499,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.46,
-          "a": 1.58
+          "h": 2.49,
+          "a": 1.56
         }
       },
       "fair": {
-        "h": 2.56,
+        "h": 2.6,
         "d": null,
-        "a": 1.64
+        "a": 1.63
       },
       "open": {
         "h": 2.05,
@@ -1615,7 +1515,7 @@
       },
       "movement": [
         2.05,
-        2.46
+        2.49
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1642,18 +1542,18 @@
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
           "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -1674,14 +1574,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.47,
-          "a": 2.77
+          "h": 1.48,
+          "a": 2.74
         }
       },
       "fair": {
-        "h": 1.53,
+        "h": 1.54,
         "d": null,
-        "a": 2.88
+        "a": 2.85
       },
       "open": {
         "h": 1.83,
@@ -1690,7 +1590,7 @@
       },
       "movement": [
         1.83,
-        1.47
+        1.48
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1699,22 +1599,22 @@
       "totals": {
         "line": 40.5,
         "over": {
-          "o": 1.93,
+          "o": 1.97,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.89,
+          "o": 1.86,
           "b": "DraftKings"
         },
-        "fairOver": 2.02
+        "fairOver": 2.06
       },
       "newsItems": [
         {
-          "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-          "description": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
-          "published": "2026-12-24T00:49:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1019/r1733109_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
         },
         {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
@@ -1749,14 +1649,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.71,
-          "a": 1.3
+          "h": 3.96,
+          "a": 1.27
         }
       },
       "fair": {
-        "h": 3.85,
+        "h": 4.12,
         "d": null,
-        "a": 1.35
+        "a": 1.32
       },
       "open": {
         "h": 2.05,
@@ -1765,7 +1665,7 @@
       },
       "movement": [
         2.05,
-        3.71
+        3.96
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1792,18 +1692,18 @@
           "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
         },
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
           "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
-        },
-        {
-          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-          "published": "2026-12-24T00:26:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -1824,14 +1724,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.31,
-          "a": 3.64
+          "h": 1.3,
+          "a": 3.66
         }
       },
       "fair": {
         "h": 1.36,
         "d": null,
-        "a": 3.78
+        "a": 3.82
       },
       "open": {
         "h": 1.7,
@@ -1840,7 +1740,7 @@
       },
       "movement": [
         1.7,
-        1.31
+        1.3
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1849,16 +1749,23 @@
       "totals": {
         "line": 42.5,
         "over": {
-          "o": 1.92,
+          "o": 1.88,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.9,
+          "o": 1.93,
           "b": "DraftKings"
         },
-        "fairOver": 2.01
+        "fairOver": 1.97
       },
       "newsItems": [
+        {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
         {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
@@ -1872,13 +1779,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -1899,12 +1799,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.27,
+          "h": 2.26,
           "a": 1.67
         }
       },
       "fair": {
-        "h": 2.36,
+        "h": 2.35,
         "d": null,
         "a": 1.74
       },
@@ -1915,7 +1815,7 @@
       },
       "movement": [
         2.05,
-        2.27
+        2.26
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1935,6 +1835,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -1947,13 +1854,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -1974,14 +1874,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.75,
-          "a": 1.48
+          "h": 2.76,
+          "a": 1.47
         }
       },
       "fair": {
-        "h": 2.86,
+        "h": 2.88,
         "d": null,
-        "a": 1.54
+        "a": 1.53
       },
       "open": {
         "h": 3.7,
@@ -1990,7 +1890,7 @@
       },
       "movement": [
         3.7,
-        2.75
+        2.76
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2010,6 +1910,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2022,13 +1929,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2085,6 +1985,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2097,13 +2004,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2124,14 +2024,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.71,
-          "a": 2.19
+          "h": 1.68,
+          "a": 2.24
         }
       },
       "fair": {
-        "h": 1.78,
+        "h": 1.75,
         "d": null,
-        "a": 2.28
+        "a": 2.33
       },
       "open": {
         "h": 3.3,
@@ -2140,7 +2040,7 @@
       },
       "movement": [
         3.3,
-        1.71
+        1.68
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2160,6 +2060,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2172,13 +2079,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2242,18 +2142,18 @@
           "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
           "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2310,6 +2210,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2322,13 +2229,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2349,14 +2249,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.65,
-          "a": 2.29
+          "h": 1.64,
+          "a": 2.32
         }
       },
       "fair": {
-        "h": 1.72,
+        "h": 1.71,
         "d": null,
-        "a": 2.39
+        "a": 2.41
       },
       "open": {
         "h": 1.8,
@@ -2365,7 +2265,7 @@
       },
       "movement": [
         1.8,
-        1.65
+        1.64
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2385,6 +2285,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2397,13 +2304,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2424,14 +2324,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.52,
-          "a": 1.55
+          "h": 2.49,
+          "a": 1.56
         }
       },
       "fair": {
-        "h": 2.63,
+        "h": 2.6,
         "d": null,
-        "a": 1.62
+        "a": 1.63
       },
       "open": {
         "h": 1.65,
@@ -2440,7 +2340,7 @@
       },
       "movement": [
         1.65,
-        2.52
+        2.49
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2460,6 +2360,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2472,13 +2379,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2499,14 +2399,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.68,
-          "a": 1.5
+          "h": 2.65,
+          "a": 1.51
         }
       },
       "fair": {
-        "h": 2.79,
+        "h": 2.75,
         "d": null,
-        "a": 1.56
+        "a": 1.57
       },
       "open": {
         "h": 1.7,
@@ -2515,7 +2415,7 @@
       },
       "movement": [
         1.7,
-        2.68
+        2.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2535,6 +2435,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2547,13 +2454,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2575,13 +2475,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.38,
-          "a": 3.16
+          "a": 3.15
         }
       },
       "fair": {
         "h": 1.44,
         "d": null,
-        "a": 3.29
+        "a": 3.28
       },
       "open": {
         "h": 1.41,
@@ -2610,6 +2510,13 @@
       },
       "newsItems": [
         {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763830_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+        },
+        {
           "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
           "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
           "published": "2026-12-24T01:30:08Z",
@@ -2622,13 +2529,6 @@
           "published": "2026-12-24T00:26:37Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
           "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-        },
-        {
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-          "published": "2026-12-23T23:55:07Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -5115,12 +5015,12 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-24T01:48:13.553Z",
-  "generatedAt": "2026-12-24T01:48:13.553Z",
+  "updatedAt": "2026-12-24T08:31:26.603Z",
+  "generatedAt": "2026-12-24T08:31:26.603Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-24T01:48:13.553Z",
-    "scoresUpdatedAt": "2026-12-24T01:48:13.553Z",
+    "oddsUpdatedAt": "2026-12-24T08:31:26.603Z",
+    "scoresUpdatedAt": "2026-12-24T08:31:26.603Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
@@ -5129,14 +5029,14 @@
     "counts": {
       "real": 78
     },
-    "historyPoints": 6206,
+    "historyPoints": 6198,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-24T01:48:13.553Z",
+        "updatedAt": "2026-12-24T08:31:26.603Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -5180,7 +5080,7 @@
         "source": "not in feed"
       },
       "Draft Kings": {
-        "updatedAt": "2026-12-24T01:48:13.553Z",
+        "updatedAt": "2026-12-24T08:31:26.603Z",
         "source": "live feed"
       }
     },
@@ -5188,7 +5088,7 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-24T01:48:14.467Z",
+        "lastOk": "2026-12-24T08:31:27.060Z",
         "lastError": null,
         "count": 78
       },
@@ -5202,21 +5102,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-24T01:48:22.343Z",
+        "lastOk": "2026-12-24T08:31:38.940Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-24T01:48:23.147Z",
+        "lastOk": "2026-12-24T08:31:39.424Z",
         "lastError": null,
         "count": 78
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-24T01:48:23.147Z",
+        "lastOk": "2026-12-24T08:31:39.425Z",
         "lastError": null,
         "count": 0
       }
