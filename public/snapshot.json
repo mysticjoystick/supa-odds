@@ -54,10 +54,17 @@
       },
       "newsItems": [
         {
-          "headline": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-          "description": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
-          "published": "2026-12-23T14:20:23Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
         },
         {
@@ -66,13 +73,6 @@
           "published": "2026-12-23T16:59:06Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
-        },
-        {
-          "headline": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "published": "2026-12-23T16:36:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action"
         }
       ]
     },
@@ -94,14 +94,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.87,
-          "a": 4.4,
-          "d": 3.5
+          "a": 4.5,
+          "d": 3.45
         }
       },
       "fair": {
         "h": 1.96,
-        "d": 3.67,
-        "a": 4.61
+        "d": 3.61,
+        "a": 4.71
       },
       "open": {
         "h": 1.95,
@@ -130,25 +130,25 @@
       },
       "newsItems": [
         {
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+        },
+        {
           "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
           "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
           "published": "2026-12-23T16:59:06Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
-        },
-        {
-          "headline": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "published": "2026-12-23T16:36:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action"
-        },
-        {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         }
       ]
     },
@@ -206,25 +206,25 @@
       },
       "newsItems": [
         {
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+        },
+        {
           "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
           "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
           "published": "2026-12-23T16:59:06Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
-        },
-        {
-          "headline": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "published": "2026-12-23T16:36:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action"
-        },
-        {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         }
       ]
     },
@@ -282,25 +282,25 @@
       },
       "newsItems": [
         {
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+        },
+        {
           "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
           "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
           "published": "2026-12-23T16:59:06Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
-        },
-        {
-          "headline": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "published": "2026-12-23T16:36:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action"
-        },
-        {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         }
       ]
     },
@@ -358,25 +358,25 @@
       },
       "newsItems": [
         {
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+        },
+        {
           "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
           "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
           "published": "2026-12-23T16:59:06Z",
           "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
-        },
-        {
-          "headline": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "published": "2026-12-23T16:36:54Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action"
-        },
-        {
-          "headline": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "published": "2026-12-23T16:33:12Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         }
       ]
     },
@@ -423,16 +423,23 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.59,
+          "o": 1.57,
           "b": "DraftKings"
         },
         "under": {
           "o": 2.4,
           "b": "DraftKings"
         },
-        "fairOver": 1.66
+        "fairOver": 1.65
       },
       "newsItems": [
+        {
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+        },
         {
           "headline": "Iraola wary of Hull's unbeaten home record",
           "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
@@ -441,18 +448,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         },
         {
-          "headline": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
-          "description": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
-          "published": "2026-12-23T16:35:09Z",
-          "image": "https://a.espncdn.com/photo/2026/1216/r1760839_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool"
-        },
-        {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
         }
       ]
     },
@@ -473,15 +473,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.85,
-          "a": 1.83,
+          "h": 3.75,
+          "a": 1.87,
           "d": 4.1
         }
       },
       "fair": {
-        "h": 4.04,
-        "d": 4.31,
-        "a": 1.92
+        "h": 3.92,
+        "d": 4.29,
+        "a": 1.95
       },
       "open": {
         "h": 3.8,
@@ -490,7 +490,7 @@
       },
       "movement": [
         3.8,
-        3.85
+        3.75
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -510,6 +510,13 @@
       },
       "newsItems": [
         {
+          "headline": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+          "published": "2026-12-23T22:21:03Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd"
+        },
+        {
           "headline": "Iraola wary of Hull's unbeaten home record",
           "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
           "published": "2026-12-23T16:33:12Z",
@@ -517,18 +524,11 @@
           "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record"
         },
         {
-          "headline": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-          "description": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
-          "published": "2026-12-23T14:20:23Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
+          "headline": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+          "published": "2026-12-23T21:46:14Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
-        },
-        {
-          "headline": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "published": "2026-12-23T16:59:06Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line"
         }
       ]
     },
@@ -593,67 +593,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "startsIn": "12/24/2026, 12:00:00 AM",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.75,
-          "a": 2.12
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 106,
+        "away": 80
       },
-      "fair": {
-        "h": 1.83,
-        "d": null,
-        "a": 2.21
-      },
-      "open": {
-        "h": 1.83,
-        "d": null,
-        "a": 2.02
-      },
-      "movement": [
-        1.83,
-        1.75
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "1:08",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 219.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.03
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -668,67 +643,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "startsIn": "12/24/2026, 12:00:00 AM",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.6,
-          "a": 2.4
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 79,
+        "away": 89
       },
-      "fair": {
-        "h": 1.67,
-        "d": null,
-        "a": 2.5
-      },
-      "open": {
-        "h": 1.77,
-        "d": null,
-        "a": 2.1
-      },
-      "movement": [
-        1.77,
-        1.6
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "2:11",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 208.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -743,67 +693,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
       "startsIn": "12/24/2026, 12:00:00 AM",
       "commenceISO": "2026-12-24T00:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3.7,
-          "a": 1.3
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 87,
+        "away": 94
       },
-      "fair": {
-        "h": 3.85,
-        "d": null,
-        "a": 1.35
-      },
-      "open": {
-        "h": 3.58,
-        "d": null,
-        "a": 1.31
-      },
-      "movement": [
-        3.58,
-        3.7
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "1:43",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 225.5,
-        "over": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.98
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -818,67 +743,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
       "startsIn": "12/24/2026, 12:30:00 AM",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.22,
-          "a": 4.58
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 40,
+        "away": 51
       },
-      "fair": {
-        "h": 1.27,
-        "d": null,
-        "a": 4.75
-      },
-      "open": {
-        "h": 1.24,
-        "d": null,
-        "a": 4.24
-      },
-      "movement": [
-        1.24,
-        1.22
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0.0",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 215.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -893,67 +793,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "startsIn": "12/24/2026, 12:30:00 AM",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 4.92,
-          "a": 1.19
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 36,
+        "away": 44
       },
-      "fair": {
-        "h": 5.13,
-        "d": null,
-        "a": 1.24
-      },
-      "open": {
-        "h": 5.26,
-        "d": null,
-        "a": 1.18
-      },
-      "movement": [
-        5.26,
-        4.92
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0.0",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 215.5,
-        "over": {
-          "o": 1.92,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.9,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.01
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -968,67 +843,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
       "startsIn": "12/24/2026, 12:30:00 AM",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.29,
-          "a": 3.76
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 55,
+        "away": 64
       },
-      "fair": {
-        "h": 1.34,
-        "d": null,
-        "a": 3.91
-      },
-      "open": {
-        "h": 1.3,
-        "d": null,
-        "a": 3.68
-      },
-      "movement": [
-        1.3,
-        1.29
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0.0",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 235.5,
-        "over": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -1043,67 +893,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "startsIn": "12/24/2026, 12:30:00 AM",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.41,
-          "a": 3
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 59,
+        "away": 65
       },
-      "fair": {
-        "h": 1.47,
-        "d": null,
-        "a": 3.13
-      },
-      "open": {
-        "h": 1.35,
-        "d": null,
-        "a": 3.35
-      },
-      "movement": [
-        1.35,
-        1.41
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "0.0",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 224.5,
-        "over": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 2
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -1118,46 +943,21 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
       "startsIn": "12/24/2026, 12:30:00 AM",
       "commenceISO": "2026-12-24T00:30Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.81,
-          "a": 1.46
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 47,
+        "away": 57
       },
-      "fair": {
-        "h": 2.92,
-        "d": null,
-        "a": 1.52
-      },
-      "open": {
-        "h": 2.51,
-        "d": null,
-        "a": 1.56
-      },
-      "movement": [
-        2.51,
-        2.81
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "1:02",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 224.5,
-        "over": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.97
-      },
       "newsItems": [
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
@@ -1174,11 +974,11 @@
           "url": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets"
         },
         {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
         }
       ]
     },
@@ -1193,67 +993,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "startsIn": "12/24/2026, 1:00:00 AM",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.4,
-          "a": 3.07
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 44,
+        "away": 31
       },
-      "fair": {
-        "h": 1.46,
-        "d": null,
-        "a": 3.19
-      },
-      "open": {
-        "h": 1.38,
-        "d": null,
-        "a": 3.17
-      },
-      "movement": [
-        1.38,
-        1.4
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "11:05",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 218.5,
-        "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.89,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.02
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -1268,46 +1043,21 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
       "startsIn": "12/24/2026, 1:00:00 AM",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 4.76,
-          "a": 1.2
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 38,
+        "away": 37
       },
-      "fair": {
-        "h": 4.97,
-        "d": null,
-        "a": 1.25
-      },
-      "open": {
-        "h": 4.84,
-        "d": null,
-        "a": 1.2
-      },
-      "movement": [
-        4.84,
-        4.76
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "6:59",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 227.5,
-        "over": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.87,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.04
-      },
       "newsItems": [
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
@@ -1317,18 +1067,18 @@
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
         },
         {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
         },
         {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
         }
       ]
     },
@@ -1343,67 +1093,42 @@
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
       "startsIn": "12/24/2026, 1:00:00 AM",
       "commenceISO": "2026-12-24T01:00Z",
-      "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 2.13,
-          "a": 1.75
-        }
+      "live": true,
+      "status": "inplay",
+      "score": {
+        "home": 39,
+        "away": 42
       },
-      "fair": {
-        "h": 2.22,
-        "d": null,
-        "a": 1.82
-      },
-      "open": {
-        "h": 1.88,
-        "d": null,
-        "a": 1.95
-      },
-      "movement": [
-        1.88,
-        2.13
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": "6:07",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 226.5,
-        "over": {
-          "o": 1.94,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.88,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.03
-      },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -1423,15 +1148,15 @@
       "score": null,
       "minute": null,
       "prices": {
-        "DraftKings": {
-          "h": 1.81,
-          "a": 2.05
+        "Draft Kings": {
+          "h": 1.77,
+          "a": 2.1
         }
       },
       "fair": {
-        "h": 1.88,
+        "h": 1.84,
         "d": null,
-        "a": 2.13
+        "a": 2.19
       },
       "open": {
         "h": 1.71,
@@ -1440,45 +1165,45 @@
       },
       "movement": [
         1.71,
-        1.81
+        1.77
       ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
         "line": 223.5,
         "over": {
-          "o": 1.93,
-          "b": "DraftKings"
+          "o": 1.9,
+          "b": "Draft Kings"
         },
         "under": {
-          "o": 1.89,
-          "b": "DraftKings"
+          "o": 1.92,
+          "b": "Draft Kings"
         },
-        "fairOver": 2.02
+        "fairOver": 1.99
       },
       "newsItems": [
+        {
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
+        },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
           "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
-        },
-        {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -1499,14 +1224,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.6,
-          "a": 2.39
+          "h": 1.63,
+          "a": 2.35
         }
       },
       "fair": {
-        "h": 1.67,
+        "h": 1.69,
         "d": null,
-        "a": 2.49
+        "a": 2.44
       },
       "open": {
         "h": 1.61,
@@ -1515,23 +1240,23 @@
       },
       "movement": [
         1.61,
-        1.6
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 234.5,
+        "line": 232.5,
         "over": {
-          "o": 1.93,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.89,
+          "o": 1.95,
           "b": "DraftKings"
         },
-        "fairOver": 2.02
+        "fairOver": 1.96
       },
       "newsItems": [
         {
@@ -1542,18 +1267,18 @@
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
         },
         {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
         },
         {
-          "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-          "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-          "published": "2026-12-23T18:51:25Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763659_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
         }
       ]
     },
@@ -1574,14 +1299,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.42,
-          "a": 1.34
+          "h": 3.21,
+          "a": 1.37
         }
       },
       "fair": {
-        "h": 3.55,
+        "h": 3.34,
         "d": null,
-        "a": 1.39
+        "a": 1.43
       },
       "open": {
         "h": 2.77,
@@ -1590,31 +1315,38 @@
       },
       "movement": [
         2.77,
-        3.42
+        3.21
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 228.5,
+        "line": 226.5,
         "over": {
-          "o": 1.91,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.91,
+          "o": 1.95,
           "b": "DraftKings"
         },
-        "fairOver": 2
+        "fairOver": 1.96
       },
       "newsItems": [
         {
-          "headline": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
-          "description": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
-          "published": "2026-12-23T14:05:16Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763464_2_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings"
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
         },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
@@ -1622,13 +1354,6 @@
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
         }
       ]
     },
@@ -1649,14 +1374,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.46,
-          "a": 1.57
+          "h": 2.51,
+          "a": 1.56
         }
       },
       "fair": {
-        "h": 2.57,
+        "h": 2.61,
         "d": null,
-        "a": 1.64
+        "a": 1.62
       },
       "open": {
         "h": 2.43,
@@ -1665,31 +1390,38 @@
       },
       "movement": [
         2.43,
-        2.46
+        2.51
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 229.5,
+        "line": 228.5,
         "over": {
-          "o": 1.93,
-          "b": "DraftKings"
-        },
-        "under": {
           "o": 1.88,
           "b": "DraftKings"
         },
-        "fairOver": 2.03
+        "under": {
+          "o": 1.94,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
-          "description": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
-          "published": "2026-12-23T14:05:16Z",
-          "image": "https://a.espncdn.com/photo/2026/1223/r1763464_2_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings"
+          "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+          "description": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+          "published": "2026-12-24T00:22:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+        },
+        {
+          "headline": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "description": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+          "published": "2026-12-23T22:04:54Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
         },
         {
           "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
@@ -1697,13 +1429,6 @@
           "published": "2026-12-23T20:13:17Z",
           "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-        },
-        {
-          "headline": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "description": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
-          "published": "2026-12-23T19:53:01Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus"
         }
       ]
     },
@@ -1723,15 +1448,15 @@
       "score": null,
       "minute": null,
       "prices": {
-        "DraftKings": {
-          "h": 3.82,
+        "Draft Kings": {
+          "h": 3.84,
           "a": 1.28
         }
       },
       "fair": {
-        "h": 3.98,
+        "h": 4,
         "d": null,
-        "a": 1.34
+        "a": 1.33
       },
       "open": {
         "h": 1.74,
@@ -1740,9 +1465,9 @@
       },
       "movement": [
         1.74,
-        3.82
+        3.84
       ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
@@ -1750,35 +1475,35 @@
         "line": 35.5,
         "over": {
           "o": 1.89,
-          "b": "DraftKings"
+          "b": "Draft Kings"
         },
         "under": {
           "o": 1.93,
-          "b": "DraftKings"
+          "b": "Draft Kings"
         },
         "fairOver": 1.98
       },
       "newsItems": [
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+          "description": "— The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+          "published": "2026-12-23T23:35:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873140.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873140"
         },
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -1799,14 +1524,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.57,
-          "a": 2.47
+          "h": 1.58,
+          "a": 2.45
         }
       },
       "fair": {
         "h": 1.64,
         "d": null,
-        "a": 2.57
+        "a": 2.55
       },
       "open": {
         "h": 1.83,
@@ -1815,7 +1540,7 @@
       },
       "movement": [
         1.83,
-        1.57
+        1.58
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1835,25 +1560,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -1874,12 +1599,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.45,
+          "h": 2.46,
           "a": 1.58
         }
       },
       "fair": {
-        "h": 2.55,
+        "h": 2.56,
         "d": null,
         "a": 1.64
       },
@@ -1890,7 +1615,7 @@
       },
       "movement": [
         2.05,
-        2.45
+        2.46
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1910,25 +1635,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -1949,14 +1674,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.52,
-          "a": 2.62
+          "h": 1.47,
+          "a": 2.77
         }
       },
       "fair": {
-        "h": 1.58,
+        "h": 1.53,
         "d": null,
-        "a": 2.72
+        "a": 2.88
       },
       "open": {
         "h": 1.83,
@@ -1965,7 +1690,7 @@
       },
       "movement": [
         1.83,
-        1.52
+        1.47
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1985,25 +1710,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+          "description": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+          "published": "2026-12-24T00:49:27Z",
+          "image": "https://a.espncdn.com/photo/2026/1019/r1733109_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -2024,14 +1749,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.63,
-          "a": 1.31
+          "h": 3.71,
+          "a": 1.3
         }
       },
       "fair": {
-        "h": 3.77,
+        "h": 3.85,
         "d": null,
-        "a": 1.36
+        "a": 1.35
       },
       "open": {
         "h": 2.05,
@@ -2040,7 +1765,7 @@
       },
       "movement": [
         2.05,
-        3.63
+        3.71
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2060,25 +1785,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+          "description": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+          "published": "2026-12-24T00:01:00Z",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757150_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         }
       ]
     },
@@ -2099,14 +1824,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.32,
-          "a": 3.56
+          "h": 1.31,
+          "a": 3.64
         }
       },
       "fair": {
-        "h": 1.37,
+        "h": 1.36,
         "d": null,
-        "a": 3.7
+        "a": 3.78
       },
       "open": {
         "h": 1.7,
@@ -2115,7 +1840,7 @@
       },
       "movement": [
         1.7,
-        1.32
+        1.31
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2135,25 +1860,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2174,12 +1899,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.26,
+          "h": 2.27,
           "a": 1.67
         }
       },
       "fair": {
-        "h": 2.35,
+        "h": 2.36,
         "d": null,
         "a": 1.74
       },
@@ -2190,7 +1915,7 @@
       },
       "movement": [
         2.05,
-        2.26
+        2.27
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2210,25 +1935,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2285,25 +2010,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2325,13 +2050,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.36,
-          "a": 3.25
+          "a": 3.27
         }
       },
       "fair": {
         "h": 1.42,
         "d": null,
-        "a": 3.39
+        "a": 3.4
       },
       "open": {
         "h": 1.4,
@@ -2360,25 +2085,25 @@
       },
       "newsItems": [
         {
-          "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
-          "description": "Cardinals coach Mike LaFleur said Wednesday he's confident that rookie running back Jeremiyah Love will be activated off injured reserve on Thursday.",
-          "published": "2026-12-23T20:09:21Z",
-          "image": "https://a.espncdn.com/photo/2026/1014/r1730626_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2399,14 +2124,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.74,
-          "a": 2.15
+          "h": 1.71,
+          "a": 2.19
         }
       },
       "fair": {
-        "h": 1.81,
+        "h": 1.78,
         "d": null,
-        "a": 2.24
+        "a": 2.28
       },
       "open": {
         "h": 3.3,
@@ -2415,45 +2140,45 @@
       },
       "movement": [
         3.3,
-        1.74
+        1.71
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 40.5,
+        "line": 41.5,
         "over": {
-          "o": 1.87,
+          "o": 1.97,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.96,
+          "o": 1.85,
           "b": "DraftKings"
         },
-        "fairOver": 1.95
+        "fairOver": 2.06
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2510,25 +2235,25 @@
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2549,14 +2274,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.64,
-          "a": 2.32
+          "h": 1.65,
+          "a": 2.31
         }
       },
       "fair": {
         "h": 1.71,
         "d": null,
-        "a": 2.41
+        "a": 2.4
       },
       "open": {
         "h": 1.23,
@@ -2565,45 +2290,45 @@
       },
       "movement": [
         1.23,
-        1.64
+        1.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 40.5,
+        "line": 41.5,
         "over": {
-          "o": 1.87,
+          "o": 1.97,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.86,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 2.06
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2660,25 +2385,25 @@
       },
       "newsItems": [
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2722,38 +2447,38 @@
       "real": true,
       "sample": false,
       "totals": {
-        "line": 46.5,
+        "line": 47.5,
         "over": {
-          "o": 1.84,
-          "b": "DraftKings"
-        },
-        "under": {
           "o": 1.99,
           "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "under": {
+          "o": 1.84,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.08
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2774,14 +2499,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.71,
-          "a": 1.49
+          "h": 2.68,
+          "a": 1.5
         }
       },
       "fair": {
-        "h": 2.82,
+        "h": 2.79,
         "d": null,
-        "a": 1.55
+        "a": 1.56
       },
       "open": {
         "h": 1.7,
@@ -2790,7 +2515,7 @@
       },
       "movement": [
         1.7,
-        2.71
+        2.68
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2799,36 +2524,36 @@
       "totals": {
         "line": 54.5,
         "over": {
-          "o": 1.88,
+          "o": 1.86,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.96,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 1.95
       },
       "newsItems": [
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-          "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
-          "published": "2026-12-23T20:41:10Z",
-          "image": "https://a.espncdn.com/photo/2025/0824/r1535951_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -2850,13 +2575,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.38,
-          "a": 3.14
+          "a": 3.16
         }
       },
       "fair": {
         "h": 1.44,
         "d": null,
-        "a": 3.28
+        "a": 3.29
       },
       "open": {
         "h": 1.41,
@@ -2885,25 +2610,25 @@
       },
       "newsItems": [
         {
-          "headline": "Lions' Campbell: It's unlikely center Mays returns, Sewell's timeline unclear",
-          "description": "Lions coach Dan Campbell indicated Wednesday that it's unlikely that starting center Cade Mays will return to play this season.",
-          "published": "2026-12-23T20:31:59Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699913_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868628/mays-unlikely-return-season-lions-campbell-says"
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763787_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs"
         },
         {
-          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
-          "published": "2026-12-23T21:24:45Z",
-          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T00:26:37Z",
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
         },
         {
-          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-          "published": "2026-12-23T21:26:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-23T23:55:07Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_094005106_3804503/ss_20261223_094005106_3804503.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation"
         }
       ]
     },
@@ -5390,12 +5115,12 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-23T21:29:34.342Z",
-  "generatedAt": "2026-12-23T21:29:34.342Z",
+  "updatedAt": "2026-12-24T01:48:13.553Z",
+  "generatedAt": "2026-12-24T01:48:13.553Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-23T21:29:34.342Z",
-    "scoresUpdatedAt": "2026-12-23T21:29:34.342Z",
+    "oddsUpdatedAt": "2026-12-24T01:48:13.553Z",
+    "scoresUpdatedAt": "2026-12-24T01:48:13.553Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
@@ -5404,14 +5129,14 @@
     "counts": {
       "real": 78
     },
-    "historyPoints": 6228,
+    "historyPoints": 6206,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-23T21:29:34.342Z",
+        "updatedAt": "2026-12-24T01:48:13.553Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -5453,13 +5178,17 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
+      },
+      "Draft Kings": {
+        "updatedAt": "2026-12-24T01:48:13.553Z",
+        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-23T21:29:35.168Z",
+        "lastOk": "2026-12-24T01:48:14.467Z",
         "lastError": null,
         "count": 78
       },
@@ -5473,21 +5202,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-23T21:29:43.078Z",
+        "lastOk": "2026-12-24T01:48:22.343Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-23T21:29:43.661Z",
+        "lastOk": "2026-12-24T01:48:23.147Z",
         "lastError": null,
         "count": 78
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-23T21:29:43.661Z",
+        "lastOk": "2026-12-24T01:48:23.147Z",
         "lastError": null,
         "count": 0
       }
