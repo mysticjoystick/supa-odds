@@ -17,9 +17,9 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.15,
-          "a": 3.35,
-          "d": 3.5
+          "h": 2.05,
+          "a": 3.6,
+          "d": 3.55
         },
         "SportyBet": {
           "h": 2.31,
@@ -28,9 +28,9 @@
         }
       },
       "fair": {
-        "h": 2.26,
-        "d": 3.67,
-        "a": 3.52
+        "h": 2.15,
+        "d": 3.72,
+        "a": 3.77
       },
       "open": {
         "h": 2.25,
@@ -39,7 +39,7 @@
       },
       "movement": [
         2.25,
-        2.15
+        2.05
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -52,12 +52,12 @@
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.05,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.94
+        "fairOver": 1.9
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
@@ -99,8 +99,8 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.91,
-          "a": 4.3,
+          "h": 1.95,
+          "a": 4.2,
           "d": 3.4
         },
         "SportyBet": {
@@ -110,9 +110,9 @@
         }
       },
       "fair": {
-        "h": 2.01,
-        "d": 3.57,
-        "a": 4.52
+        "h": 2.04,
+        "d": 3.55,
+        "a": 4.39
       },
       "open": {
         "h": 1.95,
@@ -121,7 +121,7 @@
       },
       "movement": [
         1.95,
-        1.91
+        1.95
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -130,16 +130,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2.15,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.74,
+          "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 2.26
+        "under": {
+          "o": 1.84,
+          "b": "SportyBet"
+        },
+        "fairOver": 2.14
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
@@ -181,20 +181,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.2,
-          "a": 1.87,
+          "h": 4.3,
+          "a": 1.83,
           "d": 3.75
         },
         "SportyBet": {
-          "h": 4.35,
-          "d": 3.8,
-          "a": 1.9
+          "h": 4.48,
+          "d": 3.83,
+          "a": 1.87
         }
       },
       "fair": {
-        "h": 4.37,
-        "d": 3.9,
-        "a": 1.94
+        "h": 4.5,
+        "d": 3.92,
+        "a": 1.91
       },
       "open": {
         "h": 3.65,
@@ -203,7 +203,7 @@
       },
       "movement": [
         3.65,
-        4.2
+        4.3
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -212,16 +212,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.83,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.05,
           "b": "SportyBet"
         },
-        "fairOver": 1.92
+        "fairOver": 1.9
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
@@ -263,9 +263,9 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.7,
-          "a": 1.67,
-          "d": 4.3
+          "h": 4.6,
+          "a": 1.69,
+          "d": 4.1
         },
         "SportyBet": {
           "h": 4.06,
@@ -274,9 +274,9 @@
         }
       },
       "fair": {
-        "h": 4.91,
-        "d": 4.49,
-        "a": 1.74
+        "h": 4.84,
+        "d": 4.32,
+        "a": 1.78
       },
       "open": {
         "h": 3.85,
@@ -285,25 +285,25 @@
       },
       "movement": [
         3.85,
-        4.7
+        4.6
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 2.5,
+        "line": 3.5,
         "over": {
-          "o": 1.63,
-          "b": "SportyBet"
+          "o": 2.4,
+          "b": "DraftKings"
         },
         "under": {
-          "o": 2.5,
-          "b": "SportyBet"
+          "o": 1.59,
+          "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "fairOver": 2.51
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
@@ -350,9 +350,9 @@
           "d": 3.5
         },
         "SportyBet": {
-          "h": 2.32,
-          "d": 3.6,
-          "a": 3.21
+          "h": 2.33,
+          "d": 3.63,
+          "a": 3.17
         }
       },
       "fair": {
@@ -376,16 +376,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.74,
-          "b": "DraftKings"
+          "o": 1.72,
+          "b": "SportyBet"
         },
         "under": {
           "o": 2.15,
-          "b": "SportyBet"
+          "b": "DraftKings"
         },
-        "fairOver": 1.83
+        "fairOver": 1.8
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
@@ -427,9 +427,9 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 6,
-          "a": 1.48,
-          "d": 4.8
+          "h": 6.5,
+          "a": 1.45,
+          "d": 5
         },
         "SportyBet": {
           "h": 5.05,
@@ -438,9 +438,9 @@
         }
       },
       "fair": {
-        "h": 6.3,
-        "d": 5.04,
-        "a": 1.55
+        "h": 6.78,
+        "d": 5.22,
+        "a": 1.51
       },
       "open": {
         "h": 5.75,
@@ -449,7 +449,7 @@
       },
       "movement": [
         5.75,
-        6
+        6.5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -458,16 +458,16 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.2,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.67,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.32
+        "fairOver": 2.11
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
@@ -509,20 +509,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.65,
-          "a": 1.91,
-          "d": 4
+          "h": 3.5,
+          "a": 2,
+          "d": 3.9
         },
         "SportyBet": {
-          "h": 3.76,
-          "d": 4.02,
-          "a": 1.98
+          "h": 3.51,
+          "d": 3.92,
+          "a": 2.08
         }
       },
       "fair": {
-        "h": 3.82,
-        "d": 4.19,
-        "a": 2
+        "h": 3.65,
+        "d": 4.06,
+        "a": 2.08
       },
       "open": {
         "h": 3.8,
@@ -531,7 +531,7 @@
       },
       "movement": [
         3.8,
-        3.65
+        3.5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -549,7 +549,7 @@
         },
         "fairOver": 2.43
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
@@ -652,25 +652,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-          "description": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points.",
-          "published": "2026-12-25T23:54:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764182_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
+          "headline": "Minnesota faces Golden State, looks for 4th straight road win",
+          "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+          "published": "2026-12-26T07:43:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910204.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910204"
         },
         {
-          "headline": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "description": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "published": "2026-12-26T01:25:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights"
+          "headline": "Oklahoma City takes road win streak into matchup with Houston",
+          "description": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
+          "published": "2026-12-26T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910195.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910195"
         },
         {
-          "headline": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "description": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "published": "2026-12-26T01:04:21Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown"
+          "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+          "description": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christma",
+          "published": "2026-12-26T06:15:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401909101"
         }
       ]
     },
@@ -702,25 +702,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "description": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "published": "2026-12-26T01:25:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights"
+          "headline": "Minnesota faces Golden State, looks for 4th straight road win",
+          "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+          "published": "2026-12-26T07:43:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910204.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910204"
         },
         {
-          "headline": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "description": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "published": "2026-12-26T01:04:21Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown"
+          "headline": "Oklahoma City takes road win streak into matchup with Houston",
+          "description": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
+          "published": "2026-12-26T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910195.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910195"
         },
         {
-          "headline": "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return",
-          "description": "— LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
-          "published": "2026-12-26T00:52:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909099"
+          "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+          "description": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christma",
+          "published": "2026-12-26T06:15:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401909101"
         }
       ]
     },
@@ -752,25 +752,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "description": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "published": "2026-12-26T01:25:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights"
+          "headline": "Minnesota faces Golden State, looks for 4th straight road win",
+          "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+          "published": "2026-12-26T07:43:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910204.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910204"
         },
         {
-          "headline": "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return",
-          "description": "— LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
-          "published": "2026-12-26T00:52:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909099"
+          "headline": "Oklahoma City takes road win streak into matchup with Houston",
+          "description": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
+          "published": "2026-12-26T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910195.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910195"
         },
         {
-          "headline": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "description": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "published": "2026-12-26T01:04:21Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown"
+          "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+          "description": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christma",
+          "published": "2026-12-26T06:15:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401909101"
         }
       ]
     },
@@ -783,15 +783,15 @@
       "awayAbbr": "OKC",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "startsIn": "12/26/2026, 1:00:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-26T01:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 35,
-        "away": 26
+        "home": 107,
+        "away": 114
       },
-      "minute": "22.0",
+      "minute": null,
       "prices": {},
       "fair": null,
       "open": null,
@@ -802,25 +802,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "description": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "published": "2026-12-26T01:25:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights"
+          "headline": "Minnesota faces Golden State, looks for 4th straight road win",
+          "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+          "published": "2026-12-26T07:43:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910204.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910204"
         },
         {
-          "headline": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "description": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "published": "2026-12-26T01:04:21Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown"
+          "headline": "Oklahoma City takes road win streak into matchup with Houston",
+          "description": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
+          "published": "2026-12-26T07:03:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910195.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910195"
         },
         {
-          "headline": "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return",
-          "description": "— LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
-          "published": "2026-12-26T00:52:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909099"
+          "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+          "description": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christma",
+          "published": "2026-12-26T06:15:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401909101"
         }
       ]
     },
@@ -833,138 +833,13 @@
       "awayAbbr": "DEN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "startsIn": "12/26/2026, 3:30:00 AM",
+      "startsIn": "Final",
       "commenceISO": "2026-12-26T03:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
-      "minute": null,
-      "prices": {
-        "Draft Kings": {
-          "h": 2.55,
-          "a": 1.54
-        }
-      },
-      "fair": {
-        "h": 2.66,
-        "d": null,
-        "a": 1.6
-      },
-      "open": {
-        "h": 2.14,
-        "d": null,
-        "a": 1.74
-      },
-      "movement": [
-        2.14,
-        2.55
-      ],
-      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
-      "real": true,
-      "sample": false,
-      "totals": {
-        "line": 235.5,
-        "over": {
-          "o": 1.88,
-          "b": "Draft Kings"
-        },
-        "under": {
-          "o": 1.94,
-          "b": "Draft Kings"
-        },
-        "fairOver": 1.97
-      },
-      "newsItems": [
-        {
-          "headline": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "description": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-          "published": "2026-12-26T01:25:22Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights"
-        },
-        {
-          "headline": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "description": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-          "published": "2026-12-26T01:04:21Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown"
-        },
-        {
-          "headline": "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return",
-          "description": "— LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
-          "published": "2026-12-26T00:52:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909099.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/recap?gameId=401909099"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873143",
-      "leagueId": "nfl",
-      "home": "Seattle Seahawks",
-      "away": "Los Angeles Rams",
-      "homeAbbr": "SEA",
-      "awayAbbr": "LAR",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "startsIn": "12/26/2026, 1:15:00 AM",
-      "commenceISO": "2026-12-26T01:15Z",
-      "live": true,
-      "status": "inplay",
-      "score": {
-        "home": 0,
-        "away": 7
-      },
-      "minute": "5:22",
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-        },
-        {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
-        },
-        {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873141",
-      "leagueId": "nfl",
-      "home": "Chicago Bears",
-      "away": "Green Bay Packers",
-      "homeAbbr": "CHI",
-      "awayAbbr": "GB",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-25T18:00Z",
-      "live": false,
       "status": "final",
       "score": {
-        "home": 21,
-        "away": 19
+        "home": 108,
+        "away": 116
       },
       "minute": null,
       "prices": {},
@@ -977,125 +852,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Minnesota faces Golden State, looks for 4th straight road win",
+          "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+          "published": "2026-12-26T07:43:32Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910204.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/preview?gameId=401910204"
         },
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+          "description": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christma",
+          "published": "2026-12-26T06:15:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nba/recap?gameId=401909101"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873142",
-      "leagueId": "nfl",
-      "home": "Denver Broncos",
-      "away": "Buffalo Bills",
-      "homeAbbr": "DEN",
-      "awayAbbr": "BUF",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-25T21:30Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 20,
-        "away": 24
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Buffalo Bills vs. Denver Broncos Game Highlights",
-          "description": "Buffalo Bills vs. Denver Broncos Game Highlights",
-          "published": "2026-12-26T01:11:39Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/b6f26ed4-1d3a-4ef3-932b-813069e53af3/b6f26ed4-1d3a-4ef3-932b-813069e53af3.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights"
-        },
-        {
-          "headline": "Bills clear path to No. 1 seed with thrilling win over Broncos",
-          "description": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the No. 1 seed.",
-          "published": "2026-12-26T01:32:42Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764200_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
-        },
-        {
-          "headline": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
-          "description": "— Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and ending Denver's NFL record run of 18 consecutive wins in one-sc",
-          "published": "2026-12-26T01:06:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873142.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nfl/recap?gameId=401873142"
-        }
-      ]
-    },
-    {
-      "id": "esp-401873140",
-      "leagueId": "nfl",
-      "home": "Philadelphia Eagles",
-      "away": "Houston Texans",
-      "homeAbbr": "PHI",
-      "awayAbbr": "HOU",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-25T01:15Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 13,
-        "away": 17
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-        },
-        {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
-        },
-        {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+          "description": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+          "published": "2026-12-26T06:15:25Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/600744d50c554dc7af8ca9aeac1e1ce075/600744d50c554dc7af8ca9aeac1e1ce075.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
         }
       ]
     },
@@ -1115,13 +890,13 @@
       "score": null,
       "minute": null,
       "prices": {
-        "Draft Kings": {
-          "h": 4.38,
+        "DraftKings": {
+          "h": 4.39,
           "a": 1.23
         }
       },
       "fair": {
-        "h": 4.56,
+        "h": 4.57,
         "d": null,
         "a": 1.28
       },
@@ -1132,45 +907,45 @@
       },
       "movement": [
         2.05,
-        4.38
+        4.39
       ],
-      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
         "line": 53.5,
         "over": {
-          "o": 1.83,
-          "b": "Draft Kings"
+          "o": 1.87,
+          "b": "DraftKings"
         },
         "under": {
-          "o": 2,
-          "b": "Draft Kings"
+          "o": 1.96,
+          "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "fairOver": 1.95
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1227,25 +1002,225 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873140",
+      "leagueId": "nfl",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "homeAbbr": "PHI",
+      "awayAbbr": "HOU",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-25T01:15Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 13,
+        "away": 17
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+        },
+        {
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+        },
+        {
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873141",
+      "leagueId": "nfl",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "homeAbbr": "CHI",
+      "awayAbbr": "GB",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-25T18:00Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 21,
+        "away": 19
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+        },
+        {
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+        },
+        {
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873142",
+      "leagueId": "nfl",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "homeAbbr": "DEN",
+      "awayAbbr": "BUF",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-25T21:30Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 20,
+        "away": 24
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+        },
+        {
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+        },
+        {
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+        }
+      ]
+    },
+    {
+      "id": "esp-401873143",
+      "leagueId": "nfl",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "homeAbbr": "SEA",
+      "awayAbbr": "LAR",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "startsIn": "Final",
+      "commenceISO": "2026-12-26T01:15Z",
+      "live": false,
+      "status": "final",
+      "score": {
+        "home": 20,
+        "away": 13
+      },
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
+      "real": true,
+      "sample": false,
+      "newsItems": [
+        {
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+        },
+        {
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+        },
+        {
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1302,25 +1277,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1377,25 +1352,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         }
       ]
     },
@@ -1417,7 +1392,7 @@
       "prices": {
         "DraftKings": {
           "h": 1.37,
-          "a": 3.23
+          "a": 3.24
         }
       },
       "fair": {
@@ -1452,25 +1427,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1491,14 +1466,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.67,
-          "a": 2.27
+          "h": 1.66,
+          "a": 2.28
         }
       },
       "fair": {
-        "h": 1.74,
+        "h": 1.73,
         "d": null,
-        "a": 2.36
+        "a": 2.37
       },
       "open": {
         "h": 3.3,
@@ -1507,7 +1482,7 @@
       },
       "movement": [
         3.3,
-        1.67
+        1.66
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1527,25 +1502,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1602,25 +1577,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1641,14 +1616,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.62,
-          "a": 2.36
+          "h": 1.64,
+          "a": 2.33
         }
       },
       "fair": {
-        "h": 1.69,
+        "h": 1.7,
         "d": null,
-        "a": 2.46
+        "a": 2.42
       },
       "open": {
         "h": 1.23,
@@ -1657,7 +1632,7 @@
       },
       "movement": [
         1.23,
-        1.62
+        1.64
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1677,25 +1652,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1717,13 +1692,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.64,
-          "a": 2.33
+          "a": 2.32
         }
       },
       "fair": {
-        "h": 1.7,
+        "h": 1.71,
         "d": null,
-        "a": 2.42
+        "a": 2.41
       },
       "open": {
         "h": 1.8,
@@ -1752,25 +1727,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1791,14 +1766,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.33,
+          "h": 2.32,
           "a": 1.64
         }
       },
       "fair": {
-        "h": 2.42,
+        "h": 2.41,
         "d": null,
-        "a": 1.7
+        "a": 1.71
       },
       "open": {
         "h": 1.65,
@@ -1807,7 +1782,7 @@
       },
       "movement": [
         1.65,
-        2.33
+        2.32
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1827,25 +1802,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1866,14 +1841,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.72,
-          "a": 1.49
+          "h": 2.73,
+          "a": 1.48
         }
       },
       "fair": {
-        "h": 2.83,
+        "h": 2.84,
         "d": null,
-        "a": 1.55
+        "a": 1.54
       },
       "open": {
         "h": 1.7,
@@ -1882,7 +1857,7 @@
       },
       "movement": [
         1.7,
-        2.72
+        2.73
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1902,25 +1877,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -1941,14 +1916,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.36,
-          "a": 3.25
+          "h": 1.37,
+          "a": 3.24
         }
       },
       "fair": {
         "h": 1.42,
         "d": null,
-        "a": 3.39
+        "a": 3.36
       },
       "open": {
         "h": 1.41,
@@ -1957,7 +1932,7 @@
       },
       "movement": [
         1.41,
-        1.36
+        1.37
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1977,25 +1952,25 @@
       },
       "newsItems": [
         {
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "description": "Check here for top moments and TDs from Week 16.",
-          "published": "2026-12-26T01:29:57Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764215_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+          "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "description": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+          "published": "2026-12-26T08:22:54Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
-          "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "published": "2026-12-26T01:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1225/r1764078_576x324_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+          "headline": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+          "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+          "published": "2026-12-26T07:26:21Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
         },
         {
-          "headline": "Packers not happy with calls, mistakes after loss to Bears",
-          "description": "The loss put the Packers at the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-          "published": "2026-12-26T01:12:41Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764198_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+          "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+          "description": "The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.",
+          "published": "2026-12-26T06:02:36Z",
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764246_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
         }
       ]
     },
@@ -2906,7 +2881,7 @@
         },
         "fairOver": 1.8
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Marseille docked one point in financial watchdog ruling",
@@ -2988,7 +2963,7 @@
         },
         "fairOver": 1.81
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
@@ -3070,7 +3045,7 @@
         },
         "fairOver": 2.08
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
@@ -3152,7 +3127,7 @@
         },
         "fairOver": 1.7
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
@@ -3305,12 +3280,12 @@
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.4,
           "b": "SportyBet"
         },
-        "fairOver": 1.71
+        "fairOver": 1.68
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Burnley back under transfer embargo for late accounts",
@@ -3352,20 +3327,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.25,
-          "a": 2.2,
+          "h": 3.3,
+          "a": 2.15,
           "d": 3.55
         },
         "SportyBet": {
-          "h": 3.28,
+          "h": 3.37,
           "d": 3.56,
-          "a": 2.25
+          "a": 2.21
         }
       },
       "fair": {
-        "h": 3.39,
-        "d": 3.71,
-        "a": 2.3
+        "h": 3.46,
+        "d": 3.73,
+        "a": 2.26
       },
       "open": {
         "h": 3.1,
@@ -3374,7 +3349,7 @@
       },
       "movement": [
         3.1,
-        3.25
+        3.3
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3383,16 +3358,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.9,
+          "o": 1.93,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.91,
           "b": "SportyBet"
         },
-        "fairOver": 1.98
+        "fairOver": 2.02
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "USMNT's Sebastian Berhalter suffers gruesome finger injury",
@@ -3472,9 +3447,9 @@
           "o": 1.96,
           "b": "SportyBet"
         },
-        "fairOver": 1.94
+        "fairOver": 2
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City",
@@ -3516,20 +3491,20 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.1,
-          "a": 3.1,
+          "h": 2.05,
+          "a": 3.25,
           "d": 4
         },
         "SportyBet": {
-          "h": 2.14,
-          "d": 3.95,
-          "a": 3.23
+          "h": 2.1,
+          "d": 4.04,
+          "a": 3.28
         }
       },
       "fair": {
-        "h": 2.2,
-        "d": 4.2,
-        "a": 3.25
+        "h": 2.14,
+        "d": 4.18,
+        "a": 3.4
       },
       "open": {
         "h": 2,
@@ -3538,7 +3513,7 @@
       },
       "movement": [
         2,
-        2.1
+        2.05
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3556,7 +3531,7 @@
         },
         "fairOver": 2.13
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City",
@@ -3634,11 +3609,11 @@
         },
         "under": {
           "o": 2.3,
-          "b": "SportyBet"
+          "b": "DraftKings"
         },
-        "fairOver": 1.72
+        "fairOver": 1.7
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Burnley back under transfer embargo for late accounts",
@@ -3681,19 +3656,19 @@
       "prices": {
         "DraftKings": {
           "h": 4,
-          "a": 1.95,
-          "d": 3.45
+          "a": 2,
+          "d": 3.35
         },
         "SportyBet": {
-          "h": 4.16,
-          "d": 3.45,
-          "a": 2
+          "h": 4.02,
+          "d": 3.43,
+          "a": 2.04
         }
       },
       "fair": {
-        "h": 4.21,
-        "d": 3.63,
-        "a": 2.05
+        "h": 4.19,
+        "d": 3.51,
+        "a": 2.1
       },
       "open": {
         "h": 3.75,
@@ -3711,16 +3686,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2.2,
+          "o": 2.25,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.7,
           "b": "SportyBet"
         },
-        "fairOver": 2.32
+        "fairOver": 2.38
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City",
@@ -3793,16 +3768,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2.1,
-          "b": "SportyBet"
+          "o": 2.05,
+          "b": "DraftKings"
         },
         "under": {
-          "o": 1.77,
-          "b": "DraftKings"
+          "o": 1.8,
+          "b": "SportyBet"
         },
         "fairOver": 2.16
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "USMNT's Sebastian Berhalter suffers gruesome finger injury",
@@ -3846,18 +3821,18 @@
         "DraftKings": {
           "h": 2.65,
           "a": 2.7,
-          "d": 3.4
+          "d": 3.3
         },
         "SportyBet": {
-          "h": 2.63,
-          "d": 3.43,
-          "a": 2.8
+          "h": 2.69,
+          "d": 3.36,
+          "a": 2.77
         }
       },
       "fair": {
-        "h": 2.76,
-        "d": 3.54,
-        "a": 2.81
+        "h": 2.78,
+        "d": 3.47,
+        "a": 2.84
       },
       "open": {
         "h": 2.45,
@@ -3875,16 +3850,16 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2,
+          "o": 2.05,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.84,
+          "o": 1.81,
           "b": "SportyBet"
         },
-        "fairOver": 2.04
+        "fairOver": 2.13
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Burnley back under transfer embargo for late accounts",
@@ -3926,8 +3901,8 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.67,
-          "a": 4.9,
+          "h": 1.65,
+          "a": 5,
           "d": 4.1
         },
         "SportyBet": {
@@ -3937,9 +3912,9 @@
         }
       },
       "fair": {
-        "h": 1.75,
-        "d": 4.29,
-        "a": 5.13
+        "h": 1.73,
+        "d": 4.3,
+        "a": 5.25
       },
       "open": {
         "h": 1.65,
@@ -3948,7 +3923,7 @@
       },
       "movement": [
         1.65,
-        1.67
+        1.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3966,7 +3941,7 @@
         },
         "fairOver": 1.81
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Wrexham send visiting co-owner Ryan Reynolds home with 'important win'",
@@ -4009,8 +3984,8 @@
       "prices": {
         "DraftKings": {
           "h": 2.25,
-          "a": 3.55,
-          "d": 3.1
+          "a": 3.7,
+          "d": 3.05
         },
         "SportyBet": {
           "h": 2.29,
@@ -4019,9 +3994,9 @@
         }
       },
       "fair": {
-        "h": 2.36,
-        "d": 3.25,
-        "a": 3.72
+        "h": 2.35,
+        "d": 3.18,
+        "a": 3.86
       },
       "open": {
         "h": 2.2,
@@ -4048,7 +4023,7 @@
         },
         "fairOver": 2.59
       },
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "newsItems": [
         {
           "headline": "Wrexham send visiting co-owner Ryan Reynolds home with 'important win'",
@@ -4116,14 +4091,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.59,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "fairOver": 1.72
       },
       "newsItems": [
         {
@@ -4166,14 +4141,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.56,
+          "h": 1.57,
           "a": 5.5,
-          "d": 4.5
+          "d": 4.4
         }
       },
       "fair": {
-        "h": 1.63,
-        "d": 4.7,
+        "h": 1.64,
+        "d": 4.6,
         "a": 5.75
       },
       "open": {
@@ -4183,7 +4158,7 @@
       },
       "movement": [
         1.5,
-        1.56
+        1.57
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -4192,14 +4167,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
           "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.71
       },
       "newsItems": [
         {
@@ -4489,7 +4464,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.86,
@@ -4513,14 +4488,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.55,
+          "o": 1.57,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.55,
+          "o": 2.5,
           "b": "SportyBet"
         },
-        "fairOver": 1.61
+        "fairOver": 1.63
       },
       "news": "Real odds via SportyBet feed (Premier League).",
       "newsItems": [
@@ -4561,26 +4536,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 2.11,
-          "d": 3.89,
-          "a": 3.46
+          "h": 2.12,
+          "d": 3.88,
+          "a": 3.44
         }
       },
       "fair": {
-        "h": 2.15,
-        "d": 3.97,
-        "a": 3.53
+        "h": 2.16,
+        "d": 3.96,
+        "a": 3.51
       },
       "open": {
-        "h": 2.11,
-        "d": 3.89,
-        "a": 3.46
+        "h": 2.12,
+        "d": 3.88,
+        "a": 3.44
       },
       "movement": [
-        2.11
+        2.12
       ],
       "totals": {
         "line": 2.5,
@@ -4633,26 +4608,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 7.47,
-          "d": 5.33,
-          "a": 1.43
+          "h": 7.36,
+          "d": 5.31,
+          "a": 1.44
         }
       },
       "fair": {
-        "h": 7.63,
-        "d": 5.44,
-        "a": 1.46
+        "h": 7.5,
+        "d": 5.41,
+        "a": 1.47
       },
       "open": {
-        "h": 7.47,
-        "d": 5.33,
-        "a": 1.43
+        "h": 7.36,
+        "d": 5.31,
+        "a": 1.44
       },
       "movement": [
-        7.47
+        7.36
       ],
       "totals": {
         "line": 2.5,
@@ -4705,7 +4680,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.47,
@@ -4777,7 +4752,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.62,
@@ -4849,7 +4824,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.1,
@@ -4921,7 +4896,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -4993,7 +4968,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -5065,7 +5040,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.15,
@@ -5137,7 +5112,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.57,
@@ -5209,7 +5184,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.12,
@@ -5281,7 +5256,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.98,
@@ -5353,7 +5328,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.36,
@@ -5425,7 +5400,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.58,
@@ -5497,7 +5472,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.57,
@@ -5569,7 +5544,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.68,
@@ -5641,7 +5616,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 11.49,
@@ -5713,7 +5688,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.97,
@@ -5785,7 +5760,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.12,
@@ -5857,7 +5832,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.63,
@@ -5929,7 +5904,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.16,
@@ -5953,14 +5928,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.46,
+          "o": 1.45,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.65,
+          "o": 2.7,
           "b": "SportyBet"
         },
-        "fairOver": 1.55
+        "fairOver": 1.54
       },
       "news": "Real odds via SportyBet feed (LaLiga).",
       "newsItems": [
@@ -6001,7 +5976,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.92,
@@ -6073,7 +6048,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.7,
@@ -6145,7 +6120,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.68,
@@ -6217,7 +6192,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.06,
@@ -6289,7 +6264,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.61,
@@ -6361,7 +6336,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.7,
@@ -6433,7 +6408,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 5.49,
@@ -6505,7 +6480,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.87,
@@ -6577,7 +6552,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 7.49,
@@ -6649,7 +6624,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.6,
@@ -6721,7 +6696,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 5.89,
@@ -6793,7 +6768,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.73,
@@ -6817,14 +6792,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.21,
+          "o": 1.2,
           "b": "SportyBet"
         },
         "under": {
-          "o": 4.3,
+          "o": 4.4,
           "b": "SportyBet"
         },
-        "fairOver": 1.28
+        "fairOver": 1.27
       },
       "news": "Real odds via SportyBet feed (Bundesliga).",
       "newsItems": [
@@ -6865,7 +6840,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.79,
@@ -6937,7 +6912,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.41,
@@ -7009,7 +6984,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.29,
@@ -7081,7 +7056,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.43,
@@ -7153,7 +7128,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.78,
@@ -7225,7 +7200,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.23,
@@ -7297,7 +7272,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.29,
@@ -7369,7 +7344,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.35,
@@ -7441,7 +7416,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 7.26,
@@ -7513,7 +7488,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.66,
@@ -7585,7 +7560,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.53,
@@ -7657,7 +7632,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.37,
@@ -7729,7 +7704,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -7801,7 +7776,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.15,
@@ -7873,7 +7848,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.89,
@@ -7945,7 +7920,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.29,
@@ -8017,7 +7992,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.42,
@@ -8089,7 +8064,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.62,
@@ -8161,7 +8136,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.96,
@@ -8233,7 +8208,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.99,
@@ -8305,7 +8280,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.37,
@@ -8377,7 +8352,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.73,
@@ -8449,7 +8424,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.36,
@@ -8521,7 +8496,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.25,
@@ -8545,14 +8520,14 @@
       "totals": {
         "line": 1.5,
         "over": {
-          "o": 1.55,
+          "o": 1.57,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.25,
+          "o": 2.2,
           "b": "SportyBet"
         },
-        "fairOver": 1.69
+        "fairOver": 1.71
       },
       "news": "Real odds via SportyBet feed (Premier League)."
     },
@@ -8570,7 +8545,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.27,
@@ -8631,7 +8606,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.26,
@@ -8692,7 +8667,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.11,
@@ -8753,7 +8728,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.48,
@@ -8814,7 +8789,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.28,
@@ -8875,7 +8850,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 5.96,
@@ -8936,7 +8911,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.46,
@@ -8997,7 +8972,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.78,
@@ -9058,7 +9033,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.59,
@@ -9119,7 +9094,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.8,
@@ -9180,7 +9155,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.2,
@@ -9252,7 +9227,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.21,
@@ -9324,7 +9299,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.9,
@@ -9396,7 +9371,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 8.34,
@@ -9468,7 +9443,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.85,
@@ -9492,14 +9467,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.45,
+          "o": 1.47,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.7,
+          "o": 2.65,
           "b": "SportyBet"
         },
-        "fairOver": 1.54
+        "fairOver": 1.55
       },
       "news": "Real odds via SportyBet feed (Eredivisie).",
       "newsItems": [
@@ -9540,7 +9515,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.62,
@@ -9612,7 +9587,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.03,
@@ -9684,7 +9659,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.66,
@@ -9756,7 +9731,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.81,
@@ -9828,7 +9803,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.49,
@@ -9900,7 +9875,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -9972,7 +9947,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.05,
@@ -10044,31 +10019,31 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 1.79,
+          "h": 1.82,
           "d": 4,
-          "a": 3.8
+          "a": 3.7
         }
       },
       "fair": {
-        "h": 1.92,
-        "d": 4.29,
-        "a": 4.07
+        "h": 1.95,
+        "d": 4.28,
+        "a": 3.96
       },
       "open": {
-        "h": 1.79,
+        "h": 1.82,
         "d": 4,
-        "a": 3.8
+        "a": 3.7
       },
       "movement": [
-        1.79
+        1.82
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.41,
+          "o": 1.4,
           "b": "SportyBet"
         },
         "under": {
@@ -10116,7 +10091,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.25,
@@ -10188,7 +10163,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -10260,7 +10235,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.47,
@@ -10332,7 +10307,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.5,
@@ -10404,7 +10379,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.95,
@@ -10476,7 +10451,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -10548,7 +10523,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -10620,7 +10595,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.81,
@@ -10692,7 +10667,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.87,
@@ -10764,7 +10739,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -10836,7 +10811,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.77,
@@ -10908,7 +10883,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.5,
@@ -10980,7 +10955,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.1,
@@ -11052,7 +11027,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.8,
@@ -11124,7 +11099,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.75,
@@ -11196,7 +11171,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.7,
@@ -11268,26 +11243,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 1.66,
+          "h": 1.63,
           "d": 3.8,
-          "a": 5.2
+          "a": 5.4
         }
       },
       "fair": {
-        "h": 1.76,
-        "d": 4.02,
-        "a": 5.5
+        "h": 1.73,
+        "d": 4.03,
+        "a": 5.73
       },
       "open": {
-        "h": 1.66,
+        "h": 1.63,
         "d": 3.8,
-        "a": 5.2
+        "a": 5.4
       },
       "movement": [
-        1.66
+        1.63
       ],
       "totals": {
         "line": 2.5,
@@ -11340,38 +11315,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 1.34,
+          "h": 1.35,
           "d": 5.1,
-          "a": 8.6
+          "a": 8.25
         }
       },
       "fair": {
-        "h": 1.42,
+        "h": 1.43,
         "d": 5.4,
-        "a": 9.1
+        "a": 8.73
       },
       "open": {
-        "h": 1.34,
+        "h": 1.35,
         "d": 5.1,
-        "a": 8.6
+        "a": 8.25
       },
       "movement": [
-        1.34
+        1.35
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.7,
+          "o": 1.73,
           "b": "SportyBet"
         },
         "under": {
           "o": 2.1,
           "b": "SportyBet"
         },
-        "fairOver": 1.81
+        "fairOver": 1.82
       },
       "news": "Real odds via SportyBet feed (Championship).",
       "newsItems": [
@@ -11412,26 +11387,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 1.27,
+          "h": 1.26,
           "d": 5.9,
-          "a": 9.9
+          "a": 10.5
         }
       },
       "fair": {
-        "h": 1.34,
+        "h": 1.33,
         "d": 6.24,
-        "a": 10.47
+        "a": 11.11
       },
       "open": {
-        "h": 1.27,
+        "h": 1.26,
         "d": 5.9,
-        "a": 9.9
+        "a": 10.5
       },
       "movement": [
-        1.27
+        1.26
       ],
       "totals": {
         "line": 2.5,
@@ -11484,7 +11459,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.95,
@@ -11545,7 +11520,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3,
@@ -11617,7 +11592,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.35,
@@ -11689,38 +11664,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 5,
-          "d": 3.1,
-          "a": 1.73
+          "h": 5.1,
+          "d": 3.2,
+          "a": 1.69
         }
       },
       "fair": {
-        "h": 5.5,
-        "d": 3.41,
-        "a": 1.9
+        "h": 5.61,
+        "d": 3.52,
+        "a": 1.86
       },
       "open": {
-        "h": 5,
-        "d": 3.1,
-        "a": 1.73
+        "h": 5.1,
+        "d": 3.2,
+        "a": 1.69
       },
       "movement": [
-        5
+        5.1
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2.6,
+          "o": 2.55,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.42,
+          "o": 1.43,
           "b": "SportyBet"
         },
-        "fairOver": 2.83
+        "fairOver": 2.78
       },
       "news": "Real odds via SportyBet feed (Ligue 1).",
       "newsItems": [
@@ -11761,7 +11736,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.4,
@@ -11820,6 +11795,150 @@
       ]
     },
     {
+      "id": "sb-ligue1-cssfaxien-v-esmetlaoui-1798376400000",
+      "leagueId": "ligue1",
+      "home": "CS Sfaxien",
+      "away": "ES Metlaoui",
+      "startsIn": "12/27/2026, 1:00:00 PM",
+      "commenceISO": "2026-12-27T13:00:00.000Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "real": true,
+      "sample": false,
+      "oddsStatus": "live",
+      "sbAt": "2026-12-26T08:24:18.439Z",
+      "prices": {
+        "SportyBet": {
+          "h": 1.37,
+          "d": 3.9,
+          "a": 8.5
+        }
+      },
+      "fair": {
+        "h": 1.51,
+        "d": 4.31,
+        "a": 9.38
+      },
+      "open": {
+        "h": 1.37,
+        "d": 3.9,
+        "a": 8.5
+      },
+      "movement": [
+        1.37
+      ],
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.25,
+          "b": "SportyBet"
+        },
+        "under": {
+          "o": 1.54,
+          "b": "SportyBet"
+        },
+        "fairOver": 2.46
+      },
+      "news": "Real odds via SportyBet feed (Ligue 1).",
+      "newsItems": [
+        {
+          "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "published": "2026-12-24T18:06:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
+        },
+        {
+          "headline": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "published": "2026-12-24T08:57:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026"
+        },
+        {
+          "headline": "Will Nusa end up at Arsenal or PSG?",
+          "description": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
+          "published": "2026-12-18T23:03:32Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg"
+        }
+      ]
+    },
+    {
+      "id": "sb-ligue1-usmonastir-v-olympiquedebeja-1798376400000",
+      "leagueId": "ligue1",
+      "home": "US Monastir",
+      "away": "Olympique de Beja",
+      "startsIn": "12/27/2026, 1:00:00 PM",
+      "commenceISO": "2026-12-27T13:00:00.000Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "real": true,
+      "sample": false,
+      "oddsStatus": "live",
+      "sbAt": "2026-12-26T08:24:18.439Z",
+      "prices": {
+        "SportyBet": {
+          "h": 1.39,
+          "d": 3.9,
+          "a": 7.8
+        }
+      },
+      "fair": {
+        "h": 1.53,
+        "d": 4.31,
+        "a": 8.61
+      },
+      "open": {
+        "h": 1.39,
+        "d": 3.9,
+        "a": 7.8
+      },
+      "movement": [
+        1.39
+      ],
+      "totals": {
+        "line": 2.5,
+        "over": {
+          "o": 2.2,
+          "b": "SportyBet"
+        },
+        "under": {
+          "o": 1.58,
+          "b": "SportyBet"
+        },
+        "fairOver": 2.39
+      },
+      "news": "Real odds via SportyBet feed (Ligue 1).",
+      "newsItems": [
+        {
+          "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "published": "2026-12-24T18:06:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
+        },
+        {
+          "headline": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "published": "2026-12-24T08:57:04Z",
+          "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026"
+        },
+        {
+          "headline": "Will Nusa end up at Arsenal or PSG?",
+          "description": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
+          "published": "2026-12-18T23:03:32Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg"
+        }
+      ]
+    },
+    {
       "id": "sb-epl-fulhamsrl-v-brightonsrl-1798279200000",
       "leagueId": "epl",
       "home": "Fulham SRL",
@@ -11833,7 +11952,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.47,
@@ -11905,7 +12024,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 3.94,
@@ -11977,7 +12096,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -12049,7 +12168,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.9,
@@ -12121,7 +12240,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.15,
@@ -12193,7 +12312,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 6,
@@ -12265,7 +12384,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 7.9,
@@ -12337,7 +12456,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.34,
@@ -12409,7 +12528,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 5,
@@ -12481,7 +12600,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.7,
@@ -12553,7 +12672,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.64,
@@ -12625,7 +12744,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.2,
@@ -12697,7 +12816,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.6,
@@ -12769,7 +12888,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.71,
@@ -12841,7 +12960,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 4.3,
@@ -12913,7 +13032,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.45,
@@ -12937,14 +13056,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.53,
+          "o": 1.5,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.35,
           "b": "SportyBet"
         },
-        "fairOver": 1.67
+        "fairOver": 1.64
       },
       "news": "Real odds via SportyBet feed (Northern Premier League Premier).",
       "newsItems": [
@@ -12985,26 +13104,26 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 3.2,
-          "d": 3.8,
-          "a": 1.9
+          "h": 3.33,
+          "d": 3.7,
+          "a": 1.89
         }
       },
       "fair": {
-        "h": 3.53,
-        "d": 4.19,
-        "a": 2.09
+        "h": 3.66,
+        "d": 4.07,
+        "a": 2.08
       },
       "open": {
-        "h": 3.2,
-        "d": 3.8,
-        "a": 1.9
+        "h": 3.33,
+        "d": 3.7,
+        "a": 1.89
       },
       "movement": [
-        3.2
+        3.33
       ],
       "totals": {
         "line": 2.5,
@@ -13057,7 +13176,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.85,
@@ -13081,14 +13200,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.74,
+          "o": 1.69,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.94,
+          "o": 2,
           "b": "SportyBet"
         },
-        "fairOver": 1.9
+        "fairOver": 1.84
       },
       "news": "Real odds via SportyBet feed (Northern Premier League Premier).",
       "newsItems": [
@@ -13129,38 +13248,38 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
-          "h": 1.92,
-          "d": 3.5,
-          "a": 3.4
+          "h": 2,
+          "d": 3.4,
+          "a": 3.25
         }
       },
       "fair": {
-        "h": 2.11,
-        "d": 3.85,
-        "a": 3.74
+        "h": 2.2,
+        "d": 3.75,
+        "a": 3.58
       },
       "open": {
-        "h": 1.92,
-        "d": 3.5,
-        "a": 3.4
+        "h": 2,
+        "d": 3.4,
+        "a": 3.25
       },
       "movement": [
-        1.92
+        2
       ],
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.73,
+          "o": 1.78,
           "b": "SportyBet"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.89,
           "b": "SportyBet"
         },
-        "fairOver": 1.89
+        "fairOver": 1.94
       },
       "news": "Real odds via SportyBet feed (Northern Premier League Premier).",
       "newsItems": [
@@ -13201,7 +13320,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2.8,
@@ -13273,7 +13392,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.62,
@@ -13345,7 +13464,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 2,
@@ -13369,14 +13488,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.41,
+          "o": 1.44,
           "b": "SportyBet"
         },
         "under": {
-          "o": 2.65,
+          "o": 2.55,
           "b": "SportyBet"
         },
-        "fairOver": 1.53
+        "fairOver": 1.56
       },
       "news": "Real odds via SportyBet feed (Northern Premier League Premier).",
       "newsItems": [
@@ -13417,7 +13536,7 @@
       "real": true,
       "sample": false,
       "oddsStatus": "live",
-      "sbAt": "2026-12-26T01:37:57.154Z",
+      "sbAt": "2026-12-26T08:24:18.439Z",
       "prices": {
         "SportyBet": {
           "h": 1.67,
@@ -13566,32 +13685,32 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-26T01:37:57.154Z",
-  "generatedAt": "2026-12-26T01:37:57.154Z",
+  "updatedAt": "2026-12-26T08:24:18.439Z",
+  "generatedAt": "2026-12-26T08:24:18.439Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-26T01:37:57.154Z",
-    "scoresUpdatedAt": "2026-12-26T01:37:57.154Z",
+    "oddsUpdatedAt": "2026-12-26T08:24:18.439Z",
+    "scoresUpdatedAt": "2026-12-26T08:24:18.439Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 195
+      "real": 197
     },
-    "historyPoints": 6636,
+    "historyPoints": 6640,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-26T01:37:57.154Z",
+        "updatedAt": "2026-12-26T08:24:18.439Z",
         "source": "live feed"
       },
       "SportyBet": {
-        "updatedAt": "2026-12-26T01:37:57.154Z",
+        "updatedAt": "2026-12-26T08:24:18.439Z",
         "source": "live feed"
       },
       "Betway": {
@@ -13629,45 +13748,41 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
-      },
-      "Draft Kings": {
-        "updatedAt": "2026-12-26T01:37:57.154Z",
-        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-26T01:37:58.027Z",
+        "lastOk": "2026-12-26T08:24:18.834Z",
         "lastError": null,
         "count": 68
       },
       "sportybet": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-26T01:38:15.144Z",
+        "lastOk": "2026-12-26T08:24:35.901Z",
         "lastError": null,
         "count": 0
       },
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-26T01:38:15.363Z",
+        "lastOk": "2026-12-26T08:24:36.308Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-26T01:38:15.937Z",
+        "lastOk": "2026-12-26T08:24:36.681Z",
         "lastError": null,
-        "count": 194
+        "count": 196
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-26T01:38:15.938Z",
+        "lastOk": "2026-12-26T08:24:36.683Z",
         "lastError": null,
         "count": 0
       }
