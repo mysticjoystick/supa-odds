@@ -54,25 +54,25 @@
       },
       "newsItems": [
         {
-          "headline": "Manchester United's January transfer window: Budget, needs and potential exits",
-          "description": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
-          "published": "2026-12-31T09:16:27Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-          "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits"
+          "headline": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+          "description": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
+          "published": "2026-12-31T17:32:44Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january"
         },
         {
-          "headline": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-          "description": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
-          "published": "2026-12-31T08:59:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas"
+          "headline": "Daniel Farke signs new contract at high-flying Leeds United",
+          "description": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+          "published": "2026-12-31T14:11:10Z",
+          "image": "https://a.espncdn.com/photo/2026/0207/r1611552_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united"
         },
         {
-          "headline": "Man United achieve Premier League first with rapid climb out of relegation zone",
-          "description": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-          "published": "2026-12-31T08:01:03Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone"
+          "headline": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+          "description": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+          "published": "2026-12-31T14:06:39Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino"
         }
       ]
     },
@@ -130,6 +130,13 @@
       },
       "newsItems": [
         {
+          "headline": "Madrid say Endrick set for surgery after breaking foot in training",
+          "description": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+          "published": "2026-12-31T18:10:59Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
+        },
+        {
           "headline": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
           "description": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
           "published": "2026-12-28T16:16:50Z",
@@ -142,13 +149,6 @@
           "published": "2026-12-30T10:42:12Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn"
-        },
-        {
-          "headline": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "published": "2026-12-30T10:57:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
         }
       ]
     },
@@ -169,15 +169,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.6,
-          "a": 2.75,
-          "d": 3.35
+          "h": 2.65,
+          "a": 2.7,
+          "d": 3.3
         }
       },
       "fair": {
-        "h": 2.72,
-        "d": 3.51,
-        "a": 2.88
+        "h": 2.78,
+        "d": 3.47,
+        "a": 2.84
       },
       "open": {
         "h": 2.55,
@@ -186,7 +186,7 @@
       },
       "movement": [
         2.55,
-        2.6
+        2.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -195,16 +195,23 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.95,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.87,
+          "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.04
+        "fairOver": 2.11
       },
       "newsItems": [
+        {
+          "headline": "Madrid say Endrick set for surgery after breaking foot in training",
+          "description": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+          "published": "2026-12-31T18:10:59Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
+        },
         {
           "headline": "Disney+ to show every LaLiga match in UK and Ireland",
           "description": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
@@ -218,13 +225,6 @@
           "published": "2026-12-30T10:57:55Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
-          "description": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
-          "published": "2026-12-29T11:32:28Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765214_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes"
         }
       ]
     },
@@ -282,6 +282,13 @@
       },
       "newsItems": [
         {
+          "headline": "Madrid say Endrick set for surgery after breaking foot in training",
+          "description": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+          "published": "2026-12-31T18:10:59Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
+        },
+        {
           "headline": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
           "description": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
           "published": "2026-12-28T16:16:50Z",
@@ -294,13 +301,6 @@
           "published": "2026-12-30T10:42:12Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn"
-        },
-        {
-          "headline": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "published": "2026-12-30T10:57:55Z",
-          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
         }
       ]
     },
@@ -372,32 +372,32 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank"
         },
         {
-          "headline": "Disney+ to show every LaLiga match in UK and Ireland",
-          "description": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
-          "published": "2026-12-30T10:42:12Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn"
+          "headline": "Madrid say Endrick set for surgery after breaking foot in training",
+          "description": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+          "published": "2026-12-31T18:10:59Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
         }
       ]
     },
     {
-      "id": "esp-401910220",
+      "id": "esp-401910226",
       "leagueId": "nba",
-      "home": "Detroit Pistons",
-      "away": "New Orleans Pelicans",
-      "homeAbbr": "DET",
-      "awayAbbr": "NO",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T00:00Z",
-      "live": false,
-      "status": "final",
+      "home": "Charlotte Hornets",
+      "away": "San Antonio Spurs",
+      "homeAbbr": "CHA",
+      "awayAbbr": "SA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "startsIn": "12/31/2026, 6:00:00 PM",
+      "commenceISO": "2026-12-31T18:00Z",
+      "live": true,
+      "status": "inplay",
       "score": {
-        "home": 115,
-        "away": 97
+        "home": 23,
+        "away": 23
       },
-      "minute": null,
+      "minute": "1:54",
       "prices": {},
       "fair": null,
       "open": null,
@@ -408,275 +408,625 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "New Orleans hosts Los Angeles after Doncic's 40-point outing",
-          "description": "Los Angeles Lakers (25-8, second in the Western Conference) vs. New Orleans Pelicans (8-27, 13th in the Western Conference)",
-          "published": "2026-12-31T07:03:43Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910232.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910232"
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
         },
         {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
         },
         {
-          "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
-          "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-          "published": "2026-12-31T08:16:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
         }
       ]
     },
     {
-      "id": "esp-401910221",
+      "id": "esp-401910227",
       "leagueId": "nba",
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "homeAbbr": "TOR",
-      "awayAbbr": "WSH",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T00:30Z",
+      "home": "Atlanta Hawks",
+      "away": "Milwaukee Bucks",
+      "homeAbbr": "ATL",
+      "awayAbbr": "MIL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "startsIn": "12/31/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-31T20:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 113,
-        "away": 100
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.22,
+          "a": 4.59
+        }
+      },
+      "fair": {
+        "h": 1.27,
+        "d": null,
+        "a": 4.76
+      },
+      "open": {
+        "h": 1.23,
+        "d": null,
+        "a": 4.33
+      },
+      "movement": [
+        1.23,
+        1.22
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 229.5,
+        "over": {
+          "o": 1.94,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.04
+      },
       "newsItems": [
         {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
         },
         {
-          "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
-          "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-          "published": "2026-12-31T08:16:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
         },
         {
-          "headline": "Boston plays Utah, seeks 6th straight road win",
-          "description": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
-          "published": "2026-12-31T07:04:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910240.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910240"
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
         }
       ]
     },
     {
-      "id": "esp-401910222",
+      "id": "esp-401910228",
       "leagueId": "nba",
-      "home": "Chicago Bulls",
-      "away": "Boston Celtics",
-      "homeAbbr": "CHI",
-      "awayAbbr": "BOS",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T01:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "LA Clippers",
+      "homeAbbr": "CLE",
+      "awayAbbr": "LAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "startsIn": "12/31/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-31T20:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 100,
-        "away": 115
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.19,
+          "a": 5.07
+        }
+      },
+      "fair": {
+        "h": 1.23,
+        "d": null,
+        "a": 5.26
+      },
+      "open": {
+        "h": 1.19,
+        "d": null,
+        "a": 5.07
+      },
+      "movement": [
+        1.19,
+        1.19
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 229.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
       "newsItems": [
         {
-          "headline": "Boston plays Utah, seeks 6th straight road win",
-          "description": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
-          "published": "2026-12-31T07:04:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910240.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910240"
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
         },
         {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
         },
         {
-          "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
-          "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-          "published": "2026-12-31T08:16:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
         }
       ]
     },
     {
-      "id": "esp-401910223",
+      "id": "esp-401910229",
+      "leagueId": "nba",
+      "home": "Indiana Pacers",
+      "away": "Orlando Magic",
+      "homeAbbr": "IND",
+      "awayAbbr": "ORL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "startsIn": "12/31/2026, 8:00:00 PM",
+      "commenceISO": "2026-12-31T20:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.78,
+          "a": 2.09
+        }
+      },
+      "fair": {
+        "h": 1.85,
+        "d": null,
+        "a": 2.17
+      },
+      "open": {
+        "h": 1.72,
+        "d": null,
+        "a": 2.17
+      },
+      "movement": [
+        1.72,
+        1.78
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 217.5,
+        "over": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.04
+      },
+      "newsItems": [
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910230",
+      "leagueId": "nba",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "homeAbbr": "MIN",
+      "awayAbbr": "DEN",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "startsIn": "12/31/2026, 9:00:00 PM",
+      "commenceISO": "2026-12-31T21:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.05,
+          "a": 1.8
+        }
+      },
+      "fair": {
+        "h": 2.14,
+        "d": null,
+        "a": 1.88
+      },
+      "open": {
+        "h": 2.03,
+        "d": null,
+        "a": 1.82
+      },
+      "movement": [
+        2.03,
+        2.05
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 230.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.98
+      },
+      "newsItems": [
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910231",
+      "leagueId": "nba",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "homeAbbr": "SAC",
+      "awayAbbr": "BKN",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "startsIn": "12/31/2026, 11:00:00 PM",
+      "commenceISO": "2026-12-31T23:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 2.64,
+          "a": 1.51
+        }
+      },
+      "fair": {
+        "h": 2.75,
+        "d": null,
+        "a": 1.57
+      },
+      "open": {
+        "h": 2.59,
+        "d": null,
+        "a": 1.52
+      },
+      "movement": [
+        2.59,
+        2.64
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.87,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.95,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.96
+      },
+      "newsItems": [
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910232",
+      "leagueId": "nba",
+      "home": "New Orleans Pelicans",
+      "away": "Los Angeles Lakers",
+      "homeAbbr": "NO",
+      "awayAbbr": "LAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "startsIn": "1/1/2027, 1:00:00 AM",
+      "commenceISO": "2027-01-01T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 5.06,
+          "a": 1.19
+        }
+      },
+      "fair": {
+        "h": 5.25,
+        "d": null,
+        "a": 1.24
+      },
+      "open": {
+        "h": 5.47,
+        "d": null,
+        "a": 1.16
+      },
+      "movement": [
+        5.47,
+        5.06
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 226.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
+      "newsItems": [
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+        },
+        {
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910233",
+      "leagueId": "nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Miami Heat",
+      "homeAbbr": "OKC",
+      "awayAbbr": "MIA",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "startsIn": "1/1/2027, 1:00:00 AM",
+      "commenceISO": "2027-01-01T01:00Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.77,
+          "a": 2.1
+        }
+      },
+      "fair": {
+        "h": 1.84,
+        "d": null,
+        "a": 2.19
+      },
+      "open": {
+        "h": 1.79,
+        "d": null,
+        "a": 2.06
+      },
+      "movement": [
+        1.79,
+        1.77
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 227.5,
+        "over": {
+          "o": 1.92,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.01
+      },
+      "newsItems": [
+        {
+          "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+          "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+          "published": "2026-12-31T14:14:25Z",
+          "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+        },
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910234",
       "leagueId": "nba",
       "home": "Phoenix Suns",
-      "away": "Philadelphia 76ers",
-      "homeAbbr": "PHX",
-      "awayAbbr": "PHI",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T02:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 123,
-        "away": 117
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
-          "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-          "published": "2026-12-31T08:16:43Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
-        },
-        {
-          "headline": "Phoenix plays New York in non-conference play",
-          "description": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
-          "published": "2026-12-31T07:03:42Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910234.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910234"
-        },
-        {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910224",
-      "leagueId": "nba",
-      "home": "Utah Jazz",
       "away": "New York Knicks",
-      "homeAbbr": "UTAH",
+      "homeAbbr": "PHX",
       "awayAbbr": "NY",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T02:00Z",
+      "startsIn": "1/1/2027, 2:00:00 AM",
+      "commenceISO": "2027-01-01T02:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 111,
-        "away": 115
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Boston plays Utah, seeks 6th straight road win",
-          "description": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
-          "published": "2026-12-31T07:04:32Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910240.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910240"
-        },
-        {
-          "headline": "Phoenix plays New York in non-conference play",
-          "description": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
-          "published": "2026-12-31T07:03:42Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910234.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910234"
-        },
-        {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
+      "prices": {
+        "DraftKings": {
+          "h": 2.14,
+          "a": 1.74
         }
-      ]
-    },
-    {
-      "id": "esp-401910225",
-      "leagueId": "nba",
-      "home": "Golden State Warriors",
-      "away": "Houston Rockets",
-      "homeAbbr": "GS",
-      "awayAbbr": "HOU",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T03:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 106,
-        "away": 105
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "fair": {
+        "h": 2.23,
+        "d": null,
+        "a": 1.81
+      },
+      "open": {
+        "h": 2.11,
+        "d": null,
+        "a": 1.76
+      },
+      "movement": [
+        2.11,
+        2.14
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 213.5,
+        "over": {
+          "o": 1.9,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.92,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.99
+      },
       "newsItems": [
-        {
-          "headline": "Houston faces Dallas, seeks to end 3-game slide",
-          "description": "Dallas Mavericks (20-11, fifth in the Western Conference) vs. Houston Rockets (22-11, third in the Western Conference)",
-          "published": "2026-12-31T07:03:41Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910239.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910239"
-        },
-        {
-          "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-          "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-          "published": "2026-12-31T09:34:24Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom"
-        },
         {
           "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
           "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
           "published": "2026-12-31T08:16:43Z",
           "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
           "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe"
+        },
+        {
+          "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+          "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+          "published": "2026-12-31T18:29:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+          "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2026-12-31T15:53:10Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
@@ -696,15 +1046,15 @@
       "score": null,
       "minute": null,
       "prices": {
-        "Draft Kings": {
-          "h": 1.17,
-          "a": 5.35
+        "DraftKings": {
+          "h": 1.16,
+          "a": 5.52
         }
       },
       "fair": {
-        "h": 1.22,
+        "h": 1.21,
         "d": null,
-        "a": 5.57
+        "a": 5.76
       },
       "open": {
         "h": 1.77,
@@ -713,45 +1063,45 @@
       },
       "movement": [
         1.77,
-        1.17
+        1.16
       ],
-      "news": "Real odds via ESPN (Draft Kings feed) — fair devigged from the same book.",
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
         "line": 51.5,
         "over": {
-          "o": 1.89,
-          "b": "Draft Kings"
+          "o": 1.88,
+          "b": "DraftKings"
         },
         "under": {
-          "o": 1.93,
-          "b": "Draft Kings"
+          "o": 1.94,
+          "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 1.97
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -808,25 +1158,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "Jaguars host Commanders with playoff implications and a franchise first at stake",
+          "description": "— The Jacksonville Jaguars have a chance to accomplish something they failed to do in their previous 31 seasons: finish undefeated at...",
+          "published": "2026-12-31T17:27:36Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873160.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873160"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         }
       ]
     },
@@ -847,12 +1197,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.16,
+          "h": 4.18,
           "a": 1.25
         }
       },
       "fair": {
-        "h": 4.33,
+        "h": 4.34,
         "d": null,
         "a": 1.3
       },
@@ -863,45 +1213,45 @@
       },
       "movement": [
         1.8,
-        4.16
+        4.18
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 43.5,
+        "line": 44.5,
         "over": {
-          "o": 1.91,
+          "o": 1.98,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.92,
+          "o": 1.85,
           "b": "DraftKings"
         },
-        "fairOver": 1.99
+        "fairOver": 2.07
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -922,14 +1272,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.19,
-          "a": 1.71
+          "h": 2.12,
+          "a": 1.76
         }
       },
       "fair": {
-        "h": 2.28,
+        "h": 2.2,
         "d": null,
-        "a": 1.78
+        "a": 1.83
       },
       "open": {
         "h": 1.8,
@@ -938,7 +1288,7 @@
       },
       "movement": [
         1.8,
-        2.19
+        2.12
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -958,25 +1308,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         }
       ]
     },
@@ -997,14 +1347,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.36,
-          "a": 3.25
+          "h": 1.33,
+          "a": 3.44
         }
       },
       "fair": {
-        "h": 1.42,
+        "h": 1.39,
         "d": null,
-        "a": 3.39
+        "a": 3.59
       },
       "open": {
         "h": 2.02,
@@ -1013,7 +1363,7 @@
       },
       "movement": [
         2.02,
-        1.36
+        1.33
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1022,36 +1372,36 @@
       "totals": {
         "line": 41.5,
         "over": {
-          "o": 1.97,
+          "o": 1.91,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.85,
+          "o": 1.92,
           "b": "DraftKings"
         },
-        "fairOver": 2.06
+        "fairOver": 1.99
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "No margin for error as the Browns need a win over the Colts and help to reach playoffs",
+          "description": "— Denzel Ward knows the scenario for the Cleveland Browns if they want to keep their playoff hopes alive.",
+          "published": "2026-12-31T17:18:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873162.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873162"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         }
       ]
     },
@@ -1072,14 +1422,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.63,
-          "a": 2.33
+          "h": 1.62,
+          "a": 2.37
         }
       },
       "fair": {
-        "h": 1.7,
+        "h": 1.68,
         "d": null,
-        "a": 2.43
+        "a": 2.46
       },
       "open": {
         "h": 1.46,
@@ -1088,7 +1438,7 @@
       },
       "movement": [
         1.46,
-        1.63
+        1.62
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1108,25 +1458,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys",
+          "description": "— Jameis Winston's on-again, off-again time of leading the offense for the New York Giants is back on, and figures to stay that way for the final two...",
+          "published": "2026-12-31T17:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873165.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873165"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         }
       ]
     },
@@ -1147,14 +1497,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.14,
-          "a": 1.74
+          "h": 2.24,
+          "a": 1.68
         }
       },
       "fair": {
-        "h": 2.23,
+        "h": 2.33,
         "d": null,
-        "a": 1.81
+        "a": 1.75
       },
       "open": {
         "h": 2.05,
@@ -1163,7 +1513,7 @@
       },
       "movement": [
         2.05,
-        2.14
+        2.24
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1183,25 +1533,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1222,12 +1572,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 10.1,
+          "h": 10.4,
           "a": 1.06
         }
       },
       "fair": {
-        "h": 10.53,
+        "h": 10.81,
         "d": null,
         "a": 1.1
       },
@@ -1238,7 +1588,7 @@
       },
       "movement": [
         3.8,
-        10.1
+        10.4
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1247,36 +1597,36 @@
       "totals": {
         "line": 43.5,
         "over": {
-          "o": 1.9,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.93,
+          "o": 1.96,
           "b": "DraftKings"
         },
-        "fairOver": 1.98
+        "fairOver": 1.95
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1297,14 +1647,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.65,
-          "a": 1.51
+          "h": 2.68,
+          "a": 1.5
         }
       },
       "fair": {
-        "h": 2.75,
+        "h": 2.79,
         "d": null,
-        "a": 1.57
+        "a": 1.56
       },
       "open": {
         "h": 2.54,
@@ -1313,7 +1663,7 @@
       },
       "movement": [
         2.54,
-        2.65
+        2.68
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1333,25 +1683,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys",
+          "description": "— Jameis Winston's on-again, off-again time of leading the offense for the New York Giants is back on, and figures to stay that way for the final two...",
+          "published": "2026-12-31T17:38:33Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873165.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873165"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         }
       ]
     },
@@ -1372,12 +1722,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.63,
+          "h": 2.64,
           "a": 1.51
         }
       },
       "fair": {
-        "h": 2.74,
+        "h": 2.75,
         "d": null,
         "a": 1.57
       },
@@ -1388,7 +1738,7 @@
       },
       "movement": [
         2.54,
-        2.63
+        2.64
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1408,25 +1758,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1447,14 +1797,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.63,
-          "a": 1.51
+          "h": 2.59,
+          "a": 1.53
         }
       },
       "fair": {
-        "h": 2.74,
+        "h": 2.69,
         "d": null,
-        "a": 1.57
+        "a": 1.59
       },
       "open": {
         "h": 3,
@@ -1463,7 +1813,7 @@
       },
       "movement": [
         3,
-        2.63
+        2.59
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1483,25 +1833,25 @@
       },
       "newsItems": [
         {
-          "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-          "description": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-          "published": "2026-12-31T03:43:50Z",
-          "image": "https://a.espncdn.com/photo/2025/1209/r1587400_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1522,14 +1872,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.21,
-          "a": 1.37
+          "h": 3.08,
+          "a": 1.4
         }
       },
       "fair": {
-        "h": 3.34,
+        "h": 3.2,
         "d": null,
-        "a": 1.43
+        "a": 1.45
       },
       "open": {
         "h": 2.05,
@@ -1538,7 +1888,7 @@
       },
       "movement": [
         2.05,
-        3.21
+        3.08
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1558,25 +1908,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1597,14 +1947,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.43,
-          "a": 2.94
+          "h": 1.42,
+          "a": 2.98
         }
       },
       "fair": {
-        "h": 1.49,
+        "h": 1.48,
         "d": null,
-        "a": 3.06
+        "a": 3.1
       },
       "open": {
         "h": 1.8,
@@ -1613,45 +1963,45 @@
       },
       "movement": [
         1.8,
-        1.43
+        1.42
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 50.5,
+        "line": 49.5,
         "over": {
-          "o": 1.97,
+          "o": 1.9,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.85,
+          "o": 1.93,
           "b": "DraftKings"
         },
-        "fairOver": 2.06
+        "fairOver": 1.98
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1697,36 +2047,36 @@
       "totals": {
         "line": 41.5,
         "over": {
-          "o": 1.93,
+          "o": 1.92,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.89,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 2.02
+        "fairOver": 2.01
       },
       "newsItems": [
         {
-          "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-          "description": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-          "published": "2026-12-31T03:43:50Z",
-          "image": "https://a.espncdn.com/photo/2025/1209/r1587400_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1747,14 +2097,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.22,
-          "a": 1.69
+          "h": 2.2,
+          "a": 1.7
         }
       },
       "fair": {
-        "h": 2.31,
+        "h": 2.29,
         "d": null,
-        "a": 1.76
+        "a": 1.77
       },
       "open": {
         "h": 1.74,
@@ -1763,7 +2113,7 @@
       },
       "movement": [
         1.74,
-        2.22
+        2.2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1772,36 +2122,36 @@
       "totals": {
         "line": 38.5,
         "over": {
-          "o": 1.88,
+          "o": 1.84,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.99,
           "b": "DraftKings"
         },
-        "fairOver": 1.96
+        "fairOver": 1.92
       },
       "newsItems": [
         {
-          "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-          "description": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-          "published": "2026-12-31T03:43:50Z",
-          "image": "https://a.espncdn.com/photo/2025/1209/r1587400_600x400_3-2.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1858,25 +2208,25 @@
       },
       "newsItems": [
         {
-          "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-          "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-          "published": "2026-12-31T05:05:37Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl"
+          "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
+          "description": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+          "published": "2026-12-31T18:29:45Z",
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1",
+          "url": "http://www.espn.com/nfl/preview?gameId=401873161"
         },
         {
-          "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-          "published": "2026-12-31T03:29:31Z",
-          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg",
-          "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor"
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+          "published": "2026-12-31T18:29:17Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17"
         },
         {
-          "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-          "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-          "published": "2026-12-31T03:42:50Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg",
-          "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+          "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+          "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-31T18:06:19Z",
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
         }
       ]
     },
@@ -1934,9 +2284,9 @@
       },
       "newsItems": [
         {
-          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-          "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-          "published": "2026-12-31T10:00:04Z",
+          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+          "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+          "published": "2026-12-31T12:50:49Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league"
         },
@@ -1999,20 +2349,20 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.59,
+          "o": 1.57,
           "b": "DraftKings"
         },
         "under": {
           "o": 2.35,
           "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "fairOver": 1.67
       },
       "newsItems": [
         {
-          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-          "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-          "published": "2026-12-31T10:00:04Z",
+          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+          "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+          "published": "2026-12-31T12:50:49Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league"
         },
@@ -2086,9 +2436,9 @@
       },
       "newsItems": [
         {
-          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-          "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-          "published": "2026-12-31T10:00:04Z",
+          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+          "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+          "published": "2026-12-31T12:50:49Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league"
         },
@@ -2162,9 +2512,9 @@
       },
       "newsItems": [
         {
-          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-          "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-          "published": "2026-12-31T10:00:04Z",
+          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+          "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+          "published": "2026-12-31T12:50:49Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league"
         },
@@ -2245,9 +2595,9 @@
           "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como"
         },
         {
-          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-          "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-          "published": "2026-12-31T10:00:04Z",
+          "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+          "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+          "published": "2026-12-31T12:50:49Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league"
         },
@@ -3037,15 +3387,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.7,
-          "a": 2.5,
+          "h": 2.75,
+          "a": 2.45,
           "d": 3.6
         }
       },
       "fair": {
-        "h": 2.83,
-        "d": 3.77,
-        "a": 2.62
+        "h": 2.89,
+        "d": 3.78,
+        "a": 2.57
       },
       "open": {
         "h": 2.6,
@@ -3054,7 +3404,7 @@
       },
       "movement": [
         2.6,
-        2.7
+        2.75
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3291,14 +3641,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.61,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.3,
+          "o": 2.25,
           "b": "DraftKings"
         },
-        "fairOver": 1.7
+        "fairOver": 1.72
       },
       "newsItems": [
         {
@@ -3417,15 +3767,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.4,
+          "h": 3.35,
           "a": 2.1,
           "d": 3.65
         }
       },
       "fair": {
-        "h": 3.55,
-        "d": 3.81,
-        "a": 2.19
+        "h": 3.51,
+        "d": 3.83,
+        "a": 2.2
       },
       "open": {
         "h": 3.6,
@@ -3434,7 +3784,7 @@
       },
       "movement": [
         3.6,
-        3.4
+        3.35
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3443,36 +3793,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.8,
+          "o": 1.83,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.95,
           "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "fairOver": 1.94
       },
       "newsItems": [
+        {
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
+        },
+        {
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+        },
         {
           "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
           "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
           "published": "2026-12-31T09:33:19Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
-        },
-        {
-          "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
-          "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
-          "published": "2026-12-30T17:48:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1016/r1731501_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
-        },
-        {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
         }
       ]
     },
@@ -3493,15 +3843,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.77,
-          "a": 4.6,
-          "d": 3.75
+          "h": 1.8,
+          "a": 4.5,
+          "d": 3.7
         }
       },
       "fair": {
-        "h": 1.86,
-        "d": 3.93,
-        "a": 4.83
+        "h": 1.89,
+        "d": 3.88,
+        "a": 4.72
       },
       "open": {
         "h": 1.77,
@@ -3510,7 +3860,7 @@
       },
       "movement": [
         1.77,
-        1.77
+        1.8
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3537,18 +3887,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -3569,15 +3919,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 5.25,
-          "a": 1.63,
-          "d": 4.2
+          "h": 5,
+          "a": 1.67,
+          "d": 4.1
         }
       },
       "fair": {
-        "h": 5.47,
-        "d": 4.38,
-        "a": 1.7
+        "h": 5.21,
+        "d": 4.28,
+        "a": 1.74
       },
       "open": {
         "h": 5,
@@ -3586,7 +3936,7 @@
       },
       "movement": [
         5,
-        5.25
+        5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3595,14 +3945,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.77,
+          "o": 1.8,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.05,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.86
+        "fairOver": 1.9
       },
       "newsItems": [
         {
@@ -3613,18 +3963,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -3645,15 +3995,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.3,
-          "a": 3,
-          "d": 3.6
+          "h": 2.35,
+          "a": 2.95,
+          "d": 3.5
         }
       },
       "fair": {
-        "h": 2.41,
-        "d": 3.77,
-        "a": 3.14
+        "h": 2.47,
+        "d": 3.68,
+        "a": 3.1
       },
       "open": {
         "h": 2.3,
@@ -3662,7 +4012,7 @@
       },
       "movement": [
         2.3,
-        2.3
+        2.35
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3682,6 +4032,13 @@
       },
       "newsItems": [
         {
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
+        },
+        {
           "headline": "Wrexham dealt blow to playoff hopes after 1-0 defeat to Blackburn Rovers",
           "description": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Championship victory that halted the Red Dragons' playoff charge.",
           "published": "2026-12-29T20:18:18Z",
@@ -3689,18 +4046,11 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401879666"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
-        },
-        {
-          "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
-          "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
-          "published": "2026-12-30T17:48:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1016/r1731501_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -3721,15 +4071,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.29,
-          "a": 9.5,
+          "h": 1.31,
+          "a": 8.5,
           "d": 6
         }
       },
       "fair": {
-        "h": 1.35,
-        "d": 6.28,
-        "a": 9.95
+        "h": 1.37,
+        "d": 6.29,
+        "a": 8.91
       },
       "open": {
         "h": 1.29,
@@ -3738,7 +4088,7 @@
       },
       "movement": [
         1.29,
-        1.29
+        1.31
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3747,36 +4097,36 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.2,
+          "o": 2.25,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.67,
+          "o": 1.63,
           "b": "DraftKings"
         },
-        "fairOver": 2.32
+        "fairOver": 2.38
       },
       "newsItems": [
+        {
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
+        },
+        {
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+        },
         {
           "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
           "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
           "published": "2026-12-31T09:33:19Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
-        },
-        {
-          "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
-          "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
-          "published": "2026-12-30T17:48:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1016/r1731501_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
-        },
-        {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
         }
       ]
     },
@@ -3797,15 +4147,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.69,
-          "a": 4.6,
-          "d": 4.2
+          "h": 1.65,
+          "a": 4.9,
+          "d": 4.3
         }
       },
       "fair": {
-        "h": 1.77,
-        "d": 4.4,
-        "a": 4.82
+        "h": 1.72,
+        "d": 4.48,
+        "a": 5.11
       },
       "open": {
         "h": 1.69,
@@ -3814,7 +4164,7 @@
       },
       "movement": [
         1.69,
-        1.69
+        1.65
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3823,14 +4173,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.71,
+          "o": 1.74,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.1,
+          "o": 2.05,
           "b": "DraftKings"
         },
-        "fairOver": 1.81
+        "fairOver": 1.85
       },
       "newsItems": [
         {
@@ -3841,18 +4191,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -3873,15 +4223,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.95,
+          "h": 2,
           "a": 3.25,
           "d": 4.2
         }
       },
       "fair": {
-        "h": 2.06,
-        "d": 4.45,
-        "a": 3.44
+        "h": 2.09,
+        "d": 4.39,
+        "a": 3.4
       },
       "open": {
         "h": 2,
@@ -3890,7 +4240,7 @@
       },
       "movement": [
         2,
-        1.95
+        2
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3917,18 +4267,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -3993,18 +4343,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -4025,15 +4375,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.9,
-          "a": 2.35,
+          "h": 2.85,
+          "a": 2.4,
           "d": 3.55
         }
       },
       "fair": {
-        "h": 3.05,
-        "d": 3.73,
-        "a": 2.47
+        "h": 2.99,
+        "d": 3.72,
+        "a": 2.52
       },
       "open": {
         "h": 2.85,
@@ -4042,7 +4392,7 @@
       },
       "movement": [
         2.85,
-        2.9
+        2.85
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -4062,6 +4412,13 @@
       },
       "newsItems": [
         {
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+        },
+        {
           "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
           "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
           "published": "2026-12-30T00:20:48Z",
@@ -4069,18 +4426,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
         },
         {
-          "headline": "Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places",
-          "description": "Delighted Phil Parkinson believes Wrexham are heading into the new year in a good place after their 2-1 win at Stoke.",
-          "published": "2026-12-26T18:45:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764381_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50885528/wrexham-phil-parkinson-championship-stoke"
-        },
-        {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         }
       ]
     },
@@ -4102,14 +4452,14 @@
       "prices": {
         "DraftKings": {
           "h": 2.25,
-          "a": 3.25,
+          "a": 3.2,
           "d": 3.4
         }
       },
       "fair": {
-        "h": 2.35,
-        "d": 3.56,
-        "a": 3.4
+        "h": 2.36,
+        "d": 3.57,
+        "a": 3.36
       },
       "open": {
         "h": 2,
@@ -4145,18 +4495,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places",
-          "description": "Delighted Phil Parkinson believes Wrexham are heading into the new year in a good place after their 2-1 win at Stoke.",
-          "published": "2026-12-26T18:45:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764381_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50885528/wrexham-phil-parkinson-championship-stoke"
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham boost playoff chances with battling 2-1 win over Stoke",
-          "description": "In-form Wrexham bolstered their play-off hopes with a battling 2-1 win at fellow promotion hopefuls Stoke in the Championship.",
-          "published": "2026-12-26T17:22:30Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764344_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879680"
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         }
       ]
     },
@@ -4178,14 +4528,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.95,
-          "a": 3.85,
-          "d": 3.6
+          "a": 3.9,
+          "d": 3.55
         }
       },
       "fair": {
         "h": 2.05,
-        "d": 3.78,
-        "a": 4.04
+        "d": 3.73,
+        "a": 4.1
       },
       "open": {
         "h": 1.91,
@@ -4203,16 +4553,23 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 2,
+          "o": 1.95,
           "b": "DraftKings"
         },
         "under": {
           "o": 1.8,
           "b": "DraftKings"
         },
-        "fairOver": 2.11
+        "fairOver": 2.08
       },
       "newsItems": [
+        {
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+        },
         {
           "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
           "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
@@ -4226,13 +4583,6 @@
           "published": "2026-12-29T20:18:18Z",
           "image": "https://a.espncdn.com/photo/2026/1229/r1765354_1296x729_16-9.jpg",
           "url": "http://www.espn.com/soccer/report/_/gameId/401879666"
-        },
-        {
-          "headline": "Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places",
-          "description": "Delighted Phil Parkinson believes Wrexham are heading into the new year in a good place after their 2-1 win at Stoke.",
-          "published": "2026-12-26T18:45:36Z",
-          "image": "https://a.espncdn.com/photo/2026/1226/r1764381_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50885528/wrexham-phil-parkinson-championship-stoke"
         }
       ]
     },
@@ -4255,13 +4605,13 @@
         "DraftKings": {
           "h": 3.15,
           "a": 2.25,
-          "d": 3.5
+          "d": 3.45
         }
       },
       "fair": {
-        "h": 3.3,
-        "d": 3.67,
-        "a": 2.36
+        "h": 3.31,
+        "d": 3.63,
+        "a": 2.37
       },
       "open": {
         "h": 3.15,
@@ -4279,36 +4629,36 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.83,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 1.98
       },
       "newsItems": [
+        {
+          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+          "published": "2026-12-31T16:11:50Z",
+          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
+        },
+        {
+          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
+          "published": "2026-12-31T13:30:33Z",
+          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+        },
         {
           "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
           "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
           "published": "2026-12-31T09:33:19Z",
           "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
           "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
-        },
-        {
-          "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
-          "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
-          "published": "2026-12-30T17:48:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1016/r1731501_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
-        },
-        {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
         }
       ]
     },
@@ -4479,28 +4829,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2026-12-31T10:31:20.129Z",
-  "generatedAt": "2026-12-31T10:31:20.129Z",
+  "updatedAt": "2026-12-31T18:31:22.637Z",
+  "generatedAt": "2026-12-31T18:31:22.637Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2026-12-31T10:31:20.129Z",
-    "scoresUpdatedAt": "2026-12-31T10:31:20.129Z",
+    "oddsUpdatedAt": "2026-12-31T18:31:22.637Z",
+    "scoresUpdatedAt": "2026-12-31T18:31:22.637Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 60
+      "real": 63
     },
-    "historyPoints": 6240,
+    "historyPoints": 6256,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2026-12-31T10:31:20.129Z",
+        "updatedAt": "2026-12-31T18:31:22.637Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -4542,19 +4892,15 @@
       "Betika": {
         "updatedAt": null,
         "source": "not in feed"
-      },
-      "Draft Kings": {
-        "updatedAt": "2026-12-31T10:31:20.129Z",
-        "source": "live feed"
       }
     },
     "health": {
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-31T10:31:20.731Z",
+        "lastOk": "2026-12-31T18:31:23.183Z",
         "lastError": null,
-        "count": 60
+        "count": 63
       },
       "sportybet": {
         "ok": false,
@@ -4566,21 +4912,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-31T10:31:29.300Z",
+        "lastOk": "2026-12-31T18:31:31.293Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-31T10:31:30.782Z",
+        "lastOk": "2026-12-31T18:31:31.799Z",
         "lastError": null,
-        "count": 60
+        "count": 63
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2026-12-31T10:31:30.783Z",
+        "lastOk": "2026-12-31T18:31:31.800Z",
         "lastError": null,
         "count": 0
       }
