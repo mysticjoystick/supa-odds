@@ -9,50 +9,31 @@
       "awayAbbr": "EVE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "startsIn": "1/1/2027, 8:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T20:00Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 1.83,
-          "a": 4.6,
-          "d": 3.5
-        }
-      },
-      "fair": {
-        "h": 1.92,
-        "d": 3.67,
-        "a": 4.83
-      },
-      "open": {
-        "h": 1.87,
-        "d": 3.45,
-        "a": 4.2
-      },
-      "movement": [
-        1.87,
-        1.83
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.15,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.69,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.27
-      },
       "newsItems": [
+        {
+          "headline": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
+          "description": "Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road.",
+          "published": "2027-01-01T22:01:51Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766332_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401879182"
+        },
         {
           "headline": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
           "description": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
@@ -66,13 +47,6 @@
           "published": "2027-01-01T13:00:57Z",
           "image": "https://a.espncdn.com/photo/2027/0101/r1766206_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology"
-        },
-        {
-          "headline": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
-          "description": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
-          "published": "2027-01-01T10:24:28Z",
-          "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids"
         }
       ]
     },
@@ -170,14 +144,14 @@
       "prices": {
         "DraftKings": {
           "h": 2.65,
-          "a": 2.7,
-          "d": 3.3
+          "a": 2.8,
+          "d": 3.25
         }
       },
       "fair": {
-        "h": 2.78,
-        "d": 3.47,
-        "a": 2.84
+        "h": 2.76,
+        "d": 3.39,
+        "a": 2.92
       },
       "open": {
         "h": 2.55,
@@ -275,10 +249,10 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.4,
           "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "fairOver": 1.66
       },
       "newsItems": [
         {
@@ -321,15 +295,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 14,
-          "a": 1.17,
-          "d": 8
+          "h": 15,
+          "a": 1.15,
+          "d": 9
         }
       },
       "fair": {
-        "h": 14.72,
-        "d": 8.41,
-        "a": 1.23
+        "h": 15.71,
+        "d": 9.43,
+        "a": 1.2
       },
       "open": {
         "h": 7.5,
@@ -338,7 +312,7 @@
       },
       "movement": [
         7.5,
-        14
+        15
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -347,14 +321,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.71,
+          "o": 1.63,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.15,
+          "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.8
+        "fairOver": 1.71
       },
       "newsItems": [
         {
@@ -381,439 +355,282 @@
       ]
     },
     {
-      "id": "esp-401910226",
+      "id": "esp-401910235",
       "leagueId": "nba",
-      "home": "Charlotte Hornets",
+      "home": "Washington Wizards",
       "away": "San Antonio Spurs",
-      "homeAbbr": "CHA",
+      "homeAbbr": "WSH",
       "awayAbbr": "SA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T18:00Z",
+      "startsIn": "1/1/2027, 10:00:00 PM",
+      "commenceISO": "2027-01-01T22:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 93,
-        "away": 115
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 5.24,
+          "a": 1.18
+        }
+      },
+      "fair": {
+        "h": 5.44,
+        "d": null,
+        "a": 1.23
+      },
+      "open": {
+        "h": 7.3,
+        "d": null,
+        "a": 1.11
+      },
+      "movement": [
+        7.3,
+        5.24
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 216.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
       "newsItems": [
         {
-          "headline": "Charlotte hosts Cleveland after Mitchell's 42-point game",
-          "description": "Cleveland Cavaliers (16-18, eighth in the Eastern Conference) vs. Charlotte Hornets (14-19, 10th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:39Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910241"
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
         },
         {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
         },
         {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
+          "headline": "Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
+          "description": "Andre Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2027-01-01T17:29:10Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766261_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50935472/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
     {
-      "id": "esp-401910227",
+      "id": "esp-401910236",
       "leagueId": "nba",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "homeAbbr": "ATL",
-      "awayAbbr": "MIL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T20:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 128,
-        "away": 111
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
-        },
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        },
-        {
-          "headline": "Miami takes on New Orleans on 5-game slide",
-          "description": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
-          "published": "2027-01-01T07:04:43Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910244"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910228",
-      "leagueId": "nba",
-      "home": "Cleveland Cavaliers",
-      "away": "LA Clippers",
-      "homeAbbr": "CLE",
-      "awayAbbr": "LAC",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T20:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 135,
-        "away": 123
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Charlotte hosts Cleveland after Mitchell's 42-point game",
-          "description": "Cleveland Cavaliers (16-18, eighth in the Eastern Conference) vs. Charlotte Hornets (14-19, 10th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:39Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910241"
-        },
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        },
-        {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910229",
-      "leagueId": "nba",
-      "home": "Indiana Pacers",
+      "home": "Detroit Pistons",
       "away": "Orlando Magic",
-      "homeAbbr": "IND",
+      "homeAbbr": "DET",
       "awayAbbr": "ORL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T20:00Z",
+      "startsIn": "1/2/2027, 12:30:00 AM",
+      "commenceISO": "2027-01-02T00:30Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 110,
-        "away": 135
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.39,
+          "a": 3.12
+        }
+      },
+      "fair": {
+        "h": 1.45,
+        "d": null,
+        "a": 3.24
+      },
+      "open": {
+        "h": 1.38,
+        "d": null,
+        "a": 3.14
+      },
+      "movement": [
+        1.38,
+        1.39
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 213.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.03
+      },
       "newsItems": [
         {
-          "headline": "Pacers host the Timberwolves for cross-conference matchup",
-          "description": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
-          "published": "2027-01-01T07:04:40Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910243"
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
         },
         {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
         },
         {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
+          "headline": "Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
+          "description": "Andre Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2027-01-01T17:29:10Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766261_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50935472/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
     {
-      "id": "esp-401910230",
+      "id": "esp-401910237",
       "leagueId": "nba",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets",
-      "homeAbbr": "MIN",
-      "awayAbbr": "DEN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T21:00Z",
+      "home": "Toronto Raptors",
+      "away": "LA Clippers",
+      "homeAbbr": "TOR",
+      "awayAbbr": "LAC",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "startsIn": "1/2/2027, 12:30:00 AM",
+      "commenceISO": "2027-01-02T00:30Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 114,
-        "away": 123
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "prices": {
+        "DraftKings": {
+          "h": 1.26,
+          "a": 4.02
+        }
+      },
+      "fair": {
+        "h": 1.31,
+        "d": null,
+        "a": 4.19
+      },
+      "open": {
+        "h": 1.3,
+        "d": null,
+        "a": 3.7
+      },
+      "movement": [
+        1.3,
+        1.26
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
+      "totals": {
+        "line": 217.5,
+        "over": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.94,
+          "b": "DraftKings"
+        },
+        "fairOver": 1.97
+      },
       "newsItems": [
         {
-          "headline": "Pacers host the Timberwolves for cross-conference matchup",
-          "description": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
-          "published": "2027-01-01T07:04:40Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910243.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910243"
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
         },
         {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
         },
         {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
+          "headline": "Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
+          "description": "Andre Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2027-01-01T17:29:10Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766261_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50935472/fantasy-basketball-tips-nba-betting-picks-today"
         }
       ]
     },
     {
-      "id": "esp-401910231",
+      "id": "esp-401910238",
       "leagueId": "nba",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "homeAbbr": "SAC",
-      "awayAbbr": "BKN",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "startsIn": "Final",
-      "commenceISO": "2026-12-31T23:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "homeAbbr": "MIL",
+      "awayAbbr": "PHI",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "startsIn": "1/2/2027, 1:00:00 AM",
+      "commenceISO": "2027-01-02T01:00Z",
       "live": false,
-      "status": "final",
-      "score": {
-        "home": 105,
-        "away": 129
-      },
+      "status": "upcoming",
+      "score": null,
       "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Charlotte hosts Cleveland after Mitchell's 42-point game",
-          "description": "Cleveland Cavaliers (16-18, eighth in the Eastern Conference) vs. Charlotte Hornets (14-19, 10th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:39Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910241.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910241"
-        },
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        },
-        {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
+      "prices": {
+        "DraftKings": {
+          "h": 5.11,
+          "a": 1.18
         }
-      ]
-    },
-    {
-      "id": "esp-401910232",
-      "leagueId": "nba",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "homeAbbr": "NO",
-      "awayAbbr": "LAL",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "startsIn": "Final",
-      "commenceISO": "2027-01-01T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 111,
-        "away": 116
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
+      "fair": {
+        "h": 5.33,
+        "d": null,
+        "a": 1.23
+      },
+      "open": {
+        "h": 5.47,
+        "d": null,
+        "a": 1.16
+      },
+      "movement": [
+        5.47,
+        5.11
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
       "real": true,
       "sample": false,
-      "newsItems": [
-        {
-          "headline": "Miami takes on New Orleans on 5-game slide",
-          "description": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
-          "published": "2027-01-01T07:04:43Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910244"
+      "totals": {
+        "line": 229.5,
+        "over": {
+          "o": 1.89,
+          "b": "DraftKings"
         },
-        {
-          "headline": "Los Angeles takes road win streak into matchup with Chicago",
-          "description": "Los Angeles Lakers (26-8, second in the Western Conference) vs. Chicago Bulls (13-20, 12th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:41Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910246.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910246"
+        "under": {
+          "o": 1.93,
+          "b": "DraftKings"
         },
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910233",
-      "leagueId": "nba",
-      "home": "Oklahoma City Thunder",
-      "away": "Miami Heat",
-      "homeAbbr": "OKC",
-      "awayAbbr": "MIA",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "startsIn": "Final",
-      "commenceISO": "2027-01-01T01:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 114,
-        "away": 109
+        "fairOver": 1.98
       },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
       "newsItems": [
-        {
-          "headline": "Miami takes on New Orleans on 5-game slide",
-          "description": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
-          "published": "2027-01-01T07:04:43Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910244"
-        },
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        },
-        {
-          "headline": "Milwaukee plays Philadelphia on 4-game home skid",
-          "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
-          "published": "2027-01-01T07:04:44Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910238.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910238"
-        }
-      ]
-    },
-    {
-      "id": "esp-401910234",
-      "leagueId": "nba",
-      "home": "Phoenix Suns",
-      "away": "New York Knicks",
-      "homeAbbr": "PHX",
-      "awayAbbr": "NY",
-      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "startsIn": "Final",
-      "commenceISO": "2027-01-01T02:00Z",
-      "live": false,
-      "status": "final",
-      "score": {
-        "home": 121,
-        "away": 102
-      },
-      "minute": null,
-      "prices": {},
-      "fair": null,
-      "open": null,
-      "movement": [],
-      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
-      "oddsStatus": "needs-key",
-      "real": true,
-      "sample": false,
-      "newsItems": [
-        {
-          "headline": "Seven big questions that will shape the NBA season in 2027",
-          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
-          "published": "2027-01-01T12:38:33Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
-        },
         {
           "headline": "Milwaukee plays Philadelphia on 4-game home skid",
           "description": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
@@ -822,11 +639,168 @@
           "url": "http://www.espn.com/nba/preview?gameId=401910238"
         },
         {
-          "headline": "Miami takes on New Orleans on 5-game slide",
-          "description": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
-          "published": "2027-01-01T07:04:43Z",
-          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910244.png?templateId=espn.applewatch.awayhome.1",
-          "url": "http://www.espn.com/nba/preview?gameId=401910244"
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+        },
+        {
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910239",
+      "leagueId": "nba",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "homeAbbr": "HOU",
+      "awayAbbr": "DAL",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "startsIn": "1/2/2027, 1:30:00 AM",
+      "commenceISO": "2027-01-02T01:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 1.14,
+          "a": 6.1
+        }
+      },
+      "fair": {
+        "h": 1.19,
+        "d": null,
+        "a": 6.35
+      },
+      "open": {
+        "h": 1.08,
+        "d": null,
+        "a": 8.4
+      },
+      "movement": [
+        1.08,
+        1.14
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 219.5,
+        "over": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.91,
+          "b": "DraftKings"
+        },
+        "fairOver": 2
+      },
+      "newsItems": [
+        {
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+        },
+        {
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
+        },
+        {
+          "headline": "Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
+          "description": "Andre Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+          "published": "2027-01-01T17:29:10Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766261_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50935472/fantasy-basketball-tips-nba-betting-picks-today"
+        }
+      ]
+    },
+    {
+      "id": "esp-401910240",
+      "leagueId": "nba",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "homeAbbr": "UTAH",
+      "awayAbbr": "BOS",
+      "crestHome": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "crestAway": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "startsIn": "1/2/2027, 2:30:00 AM",
+      "commenceISO": "2027-01-02T02:30Z",
+      "live": false,
+      "status": "upcoming",
+      "score": null,
+      "minute": null,
+      "prices": {
+        "DraftKings": {
+          "h": 3.5,
+          "a": 1.32
+        }
+      },
+      "fair": {
+        "h": 3.65,
+        "d": null,
+        "a": 1.38
+      },
+      "open": {
+        "h": 3.36,
+        "d": null,
+        "a": 1.34
+      },
+      "movement": [
+        3.36,
+        3.5
+      ],
+      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
+      "oddsStatus": "live",
+      "real": true,
+      "sample": false,
+      "totals": {
+        "line": 224.5,
+        "over": {
+          "o": 1.93,
+          "b": "DraftKings"
+        },
+        "under": {
+          "o": 1.88,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.03
+      },
+      "newsItems": [
+        {
+          "headline": "Seven big questions that will shape the NBA season in 2027",
+          "description": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
+          "published": "2027-01-01T16:32:24Z",
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765648_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+        },
+        {
+          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'low-brow move'",
+          "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+          "published": "2027-01-01T22:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/0928/r1722984_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+        },
+        {
+          "headline": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "description": "Warriors GM Mike Dunleavy Jr. says Porzingis left them 'high and dry'",
+          "published": "2027-01-01T21:31:01Z",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Dunleavy_on_Porzingis/dm_270101_Dunleavy_on_Porzingis.jpg",
+          "url": "https://www.espn.com/video/clip/_/id/50940321/warriors-gm-mike-dunleavy-jr-says-porzingis-left-high-dry"
         }
       ]
     },
@@ -858,25 +832,25 @@
       "sample": false,
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+          "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+          "published": "2027-01-01T19:47:50Z",
+          "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         }
       ]
     },
@@ -897,14 +871,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.33,
-          "a": 3.49
+          "h": 1.32,
+          "a": 3.54
         }
       },
       "fair": {
-        "h": 1.38,
+        "h": 1.37,
         "d": null,
-        "a": 3.62
+        "a": 3.68
       },
       "open": {
         "h": 1.52,
@@ -913,7 +887,7 @@
       },
       "movement": [
         1.52,
-        1.33
+        1.32
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -933,25 +907,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -972,14 +946,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.22,
-          "a": 1.24
+          "h": 4.11,
+          "a": 1.26
         }
       },
       "fair": {
-        "h": 4.4,
+        "h": 4.26,
         "d": null,
-        "a": 1.29
+        "a": 1.31
       },
       "open": {
         "h": 1.8,
@@ -988,7 +962,7 @@
       },
       "movement": [
         1.8,
-        4.22
+        4.11
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -997,7 +971,7 @@
       "totals": {
         "line": 43.5,
         "over": {
-          "o": 1.81,
+          "o": 1.82,
           "b": "DraftKings"
         },
         "under": {
@@ -1008,25 +982,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1047,7 +1021,7 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.12,
+          "h": 2.11,
           "a": 1.76
         }
       },
@@ -1063,7 +1037,7 @@
       },
       "movement": [
         1.8,
-        2.12
+        2.11
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1083,25 +1057,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1122,14 +1096,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.33,
-          "a": 3.48
+          "h": 1.34,
+          "a": 3.38
         }
       },
       "fair": {
-        "h": 1.38,
+        "h": 1.4,
         "d": null,
-        "a": 3.62
+        "a": 3.52
       },
       "open": {
         "h": 2.02,
@@ -1138,7 +1112,7 @@
       },
       "movement": [
         2.02,
-        1.33
+        1.34
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1158,25 +1132,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1197,14 +1171,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.61,
-          "a": 2.37
+          "h": 1.63,
+          "a": 2.33
         }
       },
       "fair": {
-        "h": 1.68,
+        "h": 1.7,
         "d": null,
-        "a": 2.47
+        "a": 2.43
       },
       "open": {
         "h": 1.46,
@@ -1213,7 +1187,7 @@
       },
       "movement": [
         1.46,
-        1.61
+        1.63
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1222,36 +1196,36 @@
       "totals": {
         "line": 53.5,
         "over": {
-          "o": 1.93,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.89,
+          "o": 1.83,
           "b": "DraftKings"
         },
-        "fairOver": 2.02
+        "fairOver": 2.09
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1272,14 +1246,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.24,
-          "a": 1.68
+          "h": 2.23,
+          "a": 1.69
         }
       },
       "fair": {
-        "h": 2.33,
+        "h": 2.32,
         "d": null,
-        "a": 1.75
+        "a": 1.76
       },
       "open": {
         "h": 2.05,
@@ -1288,7 +1262,7 @@
       },
       "movement": [
         2.05,
-        2.24
+        2.23
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1308,25 +1282,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1347,12 +1321,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 10.9,
-          "a": 1.05
+          "h": 10.6,
+          "a": 1.06
         }
       },
       "fair": {
-        "h": 11.38,
+        "h": 11,
         "d": null,
         "a": 1.1
       },
@@ -1363,7 +1337,7 @@
       },
       "movement": [
         3.8,
-        10.9
+        10.6
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1383,25 +1357,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+          "description": "The Bills will be without DJ Moore and Dawson Knox against the Dolphins.",
+          "published": "2027-01-01T21:09:09Z",
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765786_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         }
       ]
     },
@@ -1422,14 +1396,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.62,
-          "a": 1.52
+          "h": 2.59,
+          "a": 1.53
         }
       },
       "fair": {
-        "h": 2.72,
+        "h": 2.69,
         "d": null,
-        "a": 1.58
+        "a": 1.59
       },
       "open": {
         "h": 2.54,
@@ -1438,7 +1412,7 @@
       },
       "movement": [
         2.54,
-        2.62
+        2.59
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1458,25 +1432,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1497,12 +1471,12 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.6,
+          "h": 2.61,
           "a": 1.52
         }
       },
       "fair": {
-        "h": 2.71,
+        "h": 2.72,
         "d": null,
         "a": 1.58
       },
@@ -1513,7 +1487,7 @@
       },
       "movement": [
         2.54,
-        2.6
+        2.61
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1533,25 +1507,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         }
       ]
     },
@@ -1572,14 +1546,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.68,
-          "a": 1.5
+          "h": 2.66,
+          "a": 1.51
         }
       },
       "fair": {
-        "h": 2.79,
+        "h": 2.76,
         "d": null,
-        "a": 1.56
+        "a": 1.57
       },
       "open": {
         "h": 3,
@@ -1588,7 +1562,7 @@
       },
       "movement": [
         3,
-        2.68
+        2.66
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1608,25 +1582,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1683,25 +1657,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1722,14 +1696,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.43,
-          "a": 2.94
+          "h": 1.45,
+          "a": 2.85
         }
       },
       "fair": {
-        "h": 1.49,
+        "h": 1.51,
         "d": null,
-        "a": 3.06
+        "a": 2.97
       },
       "open": {
         "h": 1.8,
@@ -1738,7 +1712,7 @@
       },
       "movement": [
         1.8,
-        1.43
+        1.45
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -1758,25 +1732,25 @@
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+          "description": "Lions star RB Jahmyr Gibbs will play Sunday against the Bears, but starting safeties Brian Branch and Kerby Joseph have been ruled out for the NFC North clash.",
+          "published": "2027-01-01T22:05:30Z",
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765322_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         }
       ]
     },
@@ -1798,13 +1772,13 @@
       "prices": {
         "DraftKings": {
           "h": 1.07,
-          "a": 9.1
+          "a": 9.5
         }
       },
       "fair": {
-        "h": 1.12,
+        "h": 1.11,
         "d": null,
-        "a": 9.5
+        "a": 9.88
       },
       "open": {
         "h": 1.8,
@@ -1822,36 +1796,36 @@
       "totals": {
         "line": 38.5,
         "over": {
-          "o": 1.88,
+          "o": 1.92,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.94,
+          "o": 1.91,
           "b": "DraftKings"
         },
-        "fairOver": 1.97
+        "fairOver": 2.01
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1897,36 +1871,36 @@
       "totals": {
         "line": 38.5,
         "over": {
-          "o": 1.84,
+          "o": 1.87,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.99,
+          "o": 1.96,
           "b": "DraftKings"
         },
-        "fairOver": 1.92
+        "fairOver": 1.95
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -1947,14 +1921,14 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.57,
-          "a": 2.48
+          "h": 1.56,
+          "a": 2.51
         }
       },
       "fair": {
-        "h": 1.63,
+        "h": 1.62,
         "d": null,
-        "a": 2.58
+        "a": 2.61
       },
       "open": {
         "h": 1.74,
@@ -1963,45 +1937,45 @@
       },
       "movement": [
         1.74,
-        1.57
+        1.56
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 40.5,
+        "line": 41.5,
         "over": {
-          "o": 1.85,
+          "o": 1.95,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.97,
+          "o": 1.87,
           "b": "DraftKings"
         },
-        "fairOver": 1.94
+        "fairOver": 2.04
       },
       "newsItems": [
         {
-          "headline": "Fantasy football rankings for Week 17: Wide receiver",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:34Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver"
+          "headline": "Giants claim QB Carson Wentz off waivers from Vikings",
+          "description": "The Giants claimed quarterback Carson Wentz off waivers Friday, a day after he was released by the Vikings.",
+          "published": "2027-01-01T21:55:41Z",
+          "image": "https://a.espncdn.com/photo/2026/1110/r1743751_600x600_1-1.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Tight end",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:14Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902844/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+          "description": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+          "published": "2027-01-01T21:00:01Z",
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762108_608x342_16-9.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers"
         },
         {
-          "headline": "Fantasy football rankings for Week 17: Running back",
-          "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "published": "2027-01-01T14:49:56Z",
-          "image": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902639/nfl-fantasy-football-rankings-2026-rb-running-back"
+          "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+          "description": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+          "published": "2027-01-01T20:29:24Z",
+          "image": "https://a.espncdn.com/photo/2026/0914/r1716595_600x400_3-2.jpg",
+          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs"
         }
       ]
     },
@@ -2059,6 +2033,13 @@
       },
       "newsItems": [
         {
+          "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+          "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+          "published": "2027-01-01T16:19:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
+        },
+        {
           "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
           "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
           "published": "2026-12-31T12:50:49Z",
@@ -2071,13 +2052,6 @@
           "published": "2026-12-30T10:57:55Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Which summer free agents should top clubs look to sign in January?",
-          "description": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which teams would fit them best?",
-          "published": "2026-12-28T09:42:31Z",
-          "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
         }
       ]
     },
@@ -2098,15 +2072,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.2,
+          "h": 3.25,
           "a": 2,
           "d": 3.7
         }
       },
       "fair": {
-        "h": 3.46,
-        "d": 4.01,
-        "a": 2.17
+        "h": 3.5,
+        "d": 3.99,
+        "a": 2.16
       },
       "open": {
         "h": 2.55,
@@ -2115,7 +2089,7 @@
       },
       "movement": [
         2.55,
-        3.2
+        3.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2135,6 +2109,13 @@
       },
       "newsItems": [
         {
+          "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+          "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+          "published": "2027-01-01T16:19:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
+        },
+        {
           "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
           "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
           "published": "2026-12-31T12:50:49Z",
@@ -2147,13 +2128,6 @@
           "published": "2026-12-30T10:57:55Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Which summer free agents should top clubs look to sign in January?",
-          "description": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which teams would fit them best?",
-          "published": "2026-12-28T09:42:31Z",
-          "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
         }
       ]
     },
@@ -2211,6 +2185,13 @@
       },
       "newsItems": [
         {
+          "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+          "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+          "published": "2027-01-01T16:19:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
+        },
+        {
           "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
           "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
           "published": "2026-12-31T12:50:49Z",
@@ -2223,13 +2204,6 @@
           "published": "2026-12-30T10:57:55Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Which summer free agents should top clubs look to sign in January?",
-          "description": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which teams would fit them best?",
-          "published": "2026-12-28T09:42:31Z",
-          "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
         }
       ]
     },
@@ -2280,12 +2254,19 @@
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.74,
+          "o": 1.77,
           "b": "DraftKings"
         },
-        "fairOver": 2.18
+        "fairOver": 2.16
       },
       "newsItems": [
+        {
+          "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+          "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+          "published": "2027-01-01T16:19:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
+        },
         {
           "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
           "description": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
@@ -2299,13 +2280,6 @@
           "published": "2026-12-30T10:57:55Z",
           "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
-        },
-        {
-          "headline": "Which summer free agents should top clubs look to sign in January?",
-          "description": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which teams would fit them best?",
-          "published": "2026-12-28T09:42:31Z",
-          "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window"
         }
       ]
     },
@@ -2326,15 +2300,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 4.1,
-          "a": 1.77,
-          "d": 3.7
+          "h": 4,
+          "a": 1.8,
+          "d": 3.65
         }
       },
       "fair": {
-        "h": 4.42,
-        "d": 3.99,
-        "a": 1.91
+        "h": 4.32,
+        "d": 3.94,
+        "a": 1.94
       },
       "open": {
         "h": 4.4,
@@ -2343,7 +2317,7 @@
       },
       "movement": [
         4.4,
-        4.1
+        4
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2363,11 +2337,11 @@
       },
       "newsItems": [
         {
-          "headline": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
-          "description": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
-          "published": "2026-12-19T23:43:40Z",
-          "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como"
+          "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+          "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+          "published": "2027-01-01T16:19:58Z",
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
         },
         {
           "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
@@ -2504,14 +2478,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.2,
+          "o": 2.3,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.61,
+          "o": 1.57,
           "b": "DraftKings"
         },
-        "fairOver": 2.37
+        "fairOver": 2.46
       },
       "newsItems": [
         {
@@ -2706,15 +2680,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2,
-          "a": 3.35,
-          "d": 3.7
+          "h": 1.95,
+          "a": 3.4,
+          "d": 3.8
         }
       },
       "fair": {
-        "h": 2.14,
-        "d": 3.95,
-        "a": 3.58
+        "h": 2.09,
+        "d": 4.07,
+        "a": 3.64
       },
       "open": {
         "h": 1.95,
@@ -2723,23 +2697,23 @@
       },
       "movement": [
         1.95,
-        2
+        1.95
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
       "real": true,
       "sample": false,
       "totals": {
-        "line": 2.5,
+        "line": 3.5,
         "over": {
-          "o": 1.56,
-          "b": "DraftKings"
-        },
-        "under": {
           "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.68
+        "under": {
+          "o": 1.56,
+          "b": "DraftKings"
+        },
+        "fairOver": 2.47
       },
       "newsItems": [
         {
@@ -2808,14 +2782,14 @@
       "totals": {
         "line": 2.5,
         "over": {
-          "o": 1.54,
+          "o": 1.56,
           "b": "DraftKings"
         },
         "under": {
-          "o": 2.35,
+          "o": 2.3,
           "b": "DraftKings"
         },
-        "fairOver": 1.66
+        "fairOver": 1.68
       },
       "newsItems": [
         {
@@ -2858,15 +2832,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 2.3,
+          "h": 2.25,
           "a": 2.7,
-          "d": 3.8
+          "d": 3.9
         }
       },
       "fair": {
-        "h": 2.46,
-        "d": 4.06,
-        "a": 2.88
+        "h": 2.41,
+        "d": 4.18,
+        "a": 2.89
       },
       "open": {
         "h": 2.2,
@@ -2875,7 +2849,7 @@
       },
       "movement": [
         2.2,
-        2.3
+        2.25
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2884,14 +2858,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2.05,
+          "o": 2,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.69,
+          "o": 1.74,
           "b": "DraftKings"
         },
-        "fairOver": 2.21
+        "fairOver": 2.15
       },
       "newsItems": [
         {
@@ -2934,15 +2908,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 1.13,
-          "a": 16,
-          "d": 8.5
+          "h": 1.14,
+          "a": 15,
+          "d": 8
         }
       },
       "fair": {
-        "h": 1.2,
-        "d": 9.05,
-        "a": 17.04
+        "h": 1.22,
+        "d": 8.55,
+        "a": 16.03
       },
       "open": {
         "h": 1.17,
@@ -2951,7 +2925,7 @@
       },
       "movement": [
         1.17,
-        1.13
+        1.14
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -2960,14 +2934,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 2,
+          "o": 2.1,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.74,
+          "o": 1.67,
           "b": "DraftKings"
         },
-        "fairOver": 2.15
+        "fairOver": 2.26
       },
       "newsItems": [
         {
@@ -3087,14 +3061,14 @@
       "prices": {
         "DraftKings": {
           "h": 1.91,
-          "a": 3.25,
+          "a": 3.35,
           "d": 4.1
         }
       },
       "fair": {
-        "h": 2.05,
-        "d": 4.41,
-        "a": 3.49
+        "h": 2.04,
+        "d": 4.37,
+        "a": 3.57
       },
       "open": {
         "h": 1.91,
@@ -3112,14 +3086,14 @@
       "totals": {
         "line": 3.5,
         "over": {
-          "o": 1.77,
+          "o": 1.74,
           "b": "DraftKings"
         },
         "under": {
-          "o": 1.95,
+          "o": 2,
           "b": "DraftKings"
         },
-        "fairOver": 1.91
+        "fairOver": 1.87
       },
       "newsItems": [
         {
@@ -3466,15 +3440,15 @@
       "minute": null,
       "prices": {
         "DraftKings": {
-          "h": 3.45,
-          "a": 2,
+          "h": 3.5,
+          "a": 1.95,
           "d": 3.9
         }
       },
       "fair": {
-        "h": 3.61,
-        "d": 4.08,
-        "a": 2.09
+        "h": 3.69,
+        "d": 4.11,
+        "a": 2.06
       },
       "open": {
         "h": 3.35,
@@ -3483,7 +3457,7 @@
       },
       "movement": [
         3.35,
-        3.45
+        3.5
       ],
       "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
       "oddsStatus": "live",
@@ -3553,25 +3527,25 @@
       "sample": false,
       "newsItems": [
         {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
+        {
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
+        },
+        {
           "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
           "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
           "published": "2026-12-31T16:11:50Z",
           "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
-        },
-        {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
         }
       ]
     },
@@ -3584,53 +3558,31 @@
       "awayAbbr": "POR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 1
       },
-      "minute": "45'+6'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.65,
-          "a": 5.25,
-          "d": 4.1
-        }
-      },
-      "fair": {
-        "h": 1.72,
-        "d": 4.27,
-        "a": 5.46
-      },
-      "open": {
-        "h": 1.77,
-        "d": 3.75,
-        "a": 4.6
-      },
-      "movement": [
-        1.77,
-        1.65
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.89
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -3639,18 +3591,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -3663,53 +3608,31 @@
       "awayAbbr": "WHU",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 2
       },
-      "minute": "45'+2'",
-      "prices": {
-        "DraftKings": {
-          "h": 5.5,
-          "a": 1.59,
-          "d": 4.2
-        }
-      },
-      "fair": {
-        "h": 5.77,
-        "d": 4.41,
-        "a": 1.67
-      },
-      "open": {
-        "h": 5,
-        "d": 4.2,
-        "a": 1.65
-      },
-      "movement": [
-        5,
-        5.5
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.83,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.91,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.96
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -3718,18 +3641,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -3742,52 +3658,23 @@
       "awayAbbr": "BLK",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
-      "minute": "45'+8'",
-      "prices": {
-        "DraftKings": {
-          "h": 2.35,
-          "a": 3.1,
-          "d": 3.35
-        }
-      },
-      "fair": {
-        "h": 2.46,
-        "d": 3.51,
-        "a": 3.24
-      },
-      "open": {
-        "h": 2.3,
-        "d": 3.6,
-        "a": 3
-      },
-      "movement": [
-        2.3,
-        2.35
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.13
-      },
       "newsItems": [
         {
           "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
@@ -3797,18 +3684,18 @@
           "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
         },
         {
-          "headline": "Wrexham dealt blow to playoff hopes after 1-0 defeat to Blackburn Rovers",
-          "description": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Championship victory that halted the Red Dragons' playoff charge.",
-          "published": "2026-12-29T20:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765354_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879666"
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
         },
         {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -3821,73 +3708,44 @@
       "awayAbbr": "PNE",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 4,
-        "away": 0
+        "home": 7,
+        "away": 1
       },
-      "minute": "45'+2'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.35,
-          "a": 8,
-          "d": 5.5
-        }
-      },
-      "fair": {
-        "h": 1.41,
-        "d": 5.76,
-        "a": 8.38
-      },
-      "open": {
-        "h": 1.29,
-        "d": 6,
-        "a": 9
-      },
-      "movement": [
-        1.29,
-        1.35
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 2.2,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.67,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.32
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
+        {
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
+        },
         {
           "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
           "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
           "published": "2026-12-31T16:11:50Z",
           "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
-        },
-        {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
         }
       ]
     },
@@ -3900,53 +3758,31 @@
       "awayAbbr": "LCN",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 1,
+        "home": 3,
         "away": 0
       },
-      "minute": "45'+2'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.61,
-          "a": 5.5,
-          "d": 4.2
-        }
-      },
-      "fair": {
-        "h": 1.68,
-        "d": 4.37,
-        "a": 5.73
-      },
-      "open": {
-        "h": 1.69,
-        "d": 4.2,
-        "a": 4.6
-      },
-      "movement": [
-        1.69,
-        1.61
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.89
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -3955,18 +3791,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -3979,53 +3808,31 @@
       "awayAbbr": "CAR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
-      "minute": "45'+1'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.83,
-          "a": 3.65,
-          "d": 4.3
-        }
-      },
-      "fair": {
-        "h": 1.93,
-        "d": 4.53,
-        "a": 3.84
-      },
-      "open": {
-        "h": 2,
-        "d": 4.2,
-        "a": 3.2
-      },
-      "movement": [
-        2,
-        1.83
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 3.5,
-        "over": {
-          "o": 1.74,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.85
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -4034,18 +3841,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -4058,53 +3858,31 @@
       "awayAbbr": "CHA",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
         "home": 3,
         "away": 1
       },
-      "minute": "45'+5'",
-      "prices": {
-        "DraftKings": {
-          "h": 1.67,
-          "a": 5,
-          "d": 4
-        }
-      },
-      "fair": {
-        "h": 1.75,
-        "d": 4.2,
-        "a": 5.24
-      },
-      "open": {
-        "h": 1.56,
-        "d": 4.4,
-        "a": 5.5
-      },
-      "movement": [
-        1.56,
-        1.67
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.74,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.85
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -4113,18 +3891,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -4137,53 +3908,31 @@
       "awayAbbr": "QPR",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
         "home": 0,
         "away": 1
       },
-      "minute": "45'+5'",
-      "prices": {
-        "DraftKings": {
-          "h": 3.2,
-          "a": 2.2,
-          "d": 3.6
-        }
-      },
-      "fair": {
-        "h": 3.34,
-        "d": 3.76,
-        "a": 2.3
-      },
-      "open": {
-        "h": 2.85,
-        "d": 3.6,
-        "a": 2.4
-      },
-      "movement": [
-        2.85,
-        3.2
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.77,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 2.05,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.86
-      },
       "newsItems": [
+        {
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
+        },
         {
           "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
           "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
@@ -4192,18 +3941,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
-        },
-        {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
         }
       ]
     },
@@ -4216,53 +3958,31 @@
       "awayAbbr": "STK",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
-      "minute": "45'+2'",
-      "prices": {
-        "DraftKings": {
-          "h": 2.25,
-          "a": 3.3,
-          "d": 3.3
-        }
-      },
-      "fair": {
-        "h": 2.36,
-        "d": 3.47,
-        "a": 3.47
-      },
-      "open": {
-        "h": 2,
-        "d": 3.4,
-        "a": 3.9
-      },
-      "movement": [
-        2,
-        2.25
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.15,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.69,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.27
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
         {
           "headline": "Aaron Ramsey leaves Oxford dugout for Bristol City",
           "description": "Aaron Ramsey has been appointed the new head coach of Bristol City, the Championship club have announced.",
@@ -4271,18 +3991,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50900750/aaron-ramsey-oxford-bristol-city"
         },
         {
-          "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-          "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
-          "published": "2026-12-31T16:11:50Z",
-          "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
         }
       ]
     },
@@ -4295,53 +4008,31 @@
       "awayAbbr": "BOL",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-      "startsIn": "1/1/2027, 3:00:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T15:00Z",
-      "live": true,
-      "status": "inplay",
+      "live": false,
+      "status": "final",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 2
       },
-      "minute": "45'+7'",
-      "prices": {
-        "DraftKings": {
-          "h": 2.2,
-          "a": 3.45,
-          "d": 3.35
-        }
-      },
-      "fair": {
-        "h": 2.29,
-        "d": 3.49,
-        "a": 3.6
-      },
-      "open": {
-        "h": 1.91,
-        "d": 3.75,
-        "a": 3.8
-      },
-      "movement": [
-        1.91,
-        2.2
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "minute": null,
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 2.1,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.74,
-          "b": "DraftKings"
-        },
-        "fairOver": 2.21
-      },
       "newsItems": [
+        {
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
+        },
         {
           "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
           "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
@@ -4350,18 +4041,11 @@
           "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
         },
         {
-          "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-          "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-          "published": "2026-12-30T00:20:48Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion"
-        },
-        {
-          "headline": "Wrexham dealt blow to playoff hopes after 1-0 defeat to Blackburn Rovers",
-          "description": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Championship victory that halted the Red Dragons' playoff charge.",
-          "published": "2026-12-29T20:18:18Z",
-          "image": "https://a.espncdn.com/photo/2026/1229/r1765354_1296x729_16-9.jpg",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879666"
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
         }
       ]
     },
@@ -4374,70 +4058,44 @@
       "awayAbbr": "SHU",
       "crestHome": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
       "crestAway": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-      "startsIn": "1/1/2027, 5:30:00 PM",
+      "startsIn": "Final",
       "commenceISO": "2027-01-01T17:30Z",
       "live": false,
-      "status": "upcoming",
-      "score": null,
+      "status": "final",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
       "minute": null,
-      "prices": {
-        "DraftKings": {
-          "h": 3,
-          "a": 2.4,
-          "d": 3.35
-        }
-      },
-      "fair": {
-        "h": 3.15,
-        "d": 3.51,
-        "a": 2.52
-      },
-      "open": {
-        "h": 3.15,
-        "d": 3.5,
-        "a": 2.25
-      },
-      "movement": [
-        3.15,
-        3
-      ],
-      "news": "Real odds via ESPN (DraftKings feed) — fair devigged from the same book.",
-      "oddsStatus": "live",
+      "prices": {},
+      "fair": null,
+      "open": null,
+      "movement": [],
+      "news": "Real fixture via ESPN scoreboard. Prices need ODDS_API_KEY.",
+      "oddsStatus": "needs-key",
       "real": true,
       "sample": false,
-      "totals": {
-        "line": 2.5,
-        "over": {
-          "o": 1.83,
-          "b": "DraftKings"
-        },
-        "under": {
-          "o": 1.95,
-          "b": "DraftKings"
-        },
-        "fairOver": 1.94
-      },
       "newsItems": [
+        {
+          "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+          "published": "2027-01-01T17:23:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+        },
+        {
+          "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+          "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+          "published": "2027-01-01T17:16:24Z",
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401880564"
+        },
         {
           "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
           "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
           "published": "2026-12-31T16:11:50Z",
           "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
           "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover"
-        },
-        {
-          "headline": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-          "description": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club.",
-          "published": "2026-12-31T13:30:33Z",
-          "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club"
-        },
-        {
-          "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion r",
-          "published": "2026-12-31T09:33:19Z",
-          "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league"
         }
       ]
     },
@@ -4608,28 +4266,28 @@
     "Betika"
   ],
   "tips": [],
-  "updatedAt": "2027-01-01T15:59:50.384Z",
-  "generatedAt": "2027-01-01T15:59:50.384Z",
+  "updatedAt": "2027-01-01T22:08:51.762Z",
+  "generatedAt": "2027-01-01T22:08:51.762Z",
   "metadata": {
     "mode": "hybrid",
-    "oddsUpdatedAt": "2027-01-01T15:59:50.384Z",
-    "scoresUpdatedAt": "2027-01-01T15:59:50.384Z",
+    "oddsUpdatedAt": "2027-01-01T22:08:51.762Z",
+    "scoresUpdatedAt": "2027-01-01T22:08:51.762Z",
     "dataSources": [
       "ESPN scoreboards + odds (free)",
       "SportyBet odds feed (free)"
     ],
     "leagues": "all",
     "counts": {
-      "real": 63
+      "real": 60
     },
-    "historyPoints": 6235,
+    "historyPoints": 6211,
     "books": {
       "Pinnacle": {
         "updatedAt": null,
         "source": "not in feed"
       },
       "DraftKings": {
-        "updatedAt": "2027-01-01T15:59:50.384Z",
+        "updatedAt": "2027-01-01T22:08:51.762Z",
         "source": "live feed"
       },
       "SportyBet": {
@@ -4677,9 +4335,9 @@
       "espn": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2027-01-01T15:59:51.005Z",
+        "lastOk": "2027-01-01T22:08:52.190Z",
         "lastError": null,
-        "count": 63
+        "count": 60
       },
       "sportybet": {
         "ok": false,
@@ -4691,21 +4349,21 @@
       "fotmob": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2027-01-01T16:00:02.104Z",
+        "lastOk": "2027-01-01T22:08:58.839Z",
         "lastError": null,
         "count": 0
       },
       "espn-news": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2027-01-01T16:00:03.096Z",
+        "lastOk": "2027-01-01T22:08:59.222Z",
         "lastError": null,
-        "count": 63
+        "count": 60
       },
       "oddsapi": {
         "ok": true,
         "fails": 0,
-        "lastOk": "2027-01-01T16:00:03.097Z",
+        "lastOk": "2027-01-01T22:08:59.223Z",
         "lastError": null,
         "count": 0
       }
